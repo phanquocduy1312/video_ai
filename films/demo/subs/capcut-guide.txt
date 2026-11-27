@@ -1,0 +1,8 @@
+HƯỚNG DẪN LỒNG GIỌNG TRONG CAPCUT
+
+Kéo video vào timeline tại 0:00, rồi với từng file dưới đây: nhập phụ đề -> chọn hết dòng của rãnh đó
+-> Văn bản thành giọng nói -> chọn đúng giọng và tốc độ ghi bên cạnh. Không kéo/cắt đoạn giọng.
+
+- voice-narrator.srt: giọng "GIỌNG DEMO (không phải giọng thật)" (hồ sơ giả lập để chạy thử, hãy hiệu chỉnh giọng CapCut thật)
+- voice-tong-tai.srt: giọng "GIỌNG DEMO (không phải giọng thật)" (hồ sơ giả lập để chạy thử, hãy hiệu chỉnh giọng CapCut thật)
+- voice-tieu-thu.srt: giọng "GIỌNG DEMO (không phải giọng thật)" (hồ sơ giả lập để chạy thử, hãy hiệu chỉnh giọng CapCut thật)

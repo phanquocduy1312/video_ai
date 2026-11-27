@@ -1,0 +1,55 @@
+{
+  "duration_sec": 600.0,
+  "sample_rate": 48000,
+  "channels": 2,
+  "targets": {
+    "lufs": -16.0,
+    "max_aac_tp_dbtp": -1.5,
+    "pcm_tp_target_dbtp": -1.8
+  },
+  "stems": [
+    "narration.wav",
+    "dialogue.wav",
+    "music.wav",
+    "sfx.wav",
+    "final-mix.wav"
+  ],
+  "raw_mix_stats": {
+    "input_i": "-15.79",
+    "input_tp": "-0.35",
+    "input_lra": "1.60",
+    "input_thresh": "-26.07",
+    "output_i": "-16.04",
+    "output_tp": "-1.80",
+    "output_lra": "1.60",
+    "output_thresh": "-26.30",
+    "normalization_type": "dynamic",
+    "target_offset": "0.04"
+  },
+  "final_mix_wav_stats": {
+    "input_i": "-16.00",
+    "input_tp": "-1.80",
+    "input_lra": "1.60",
+    "input_thresh": "-26.28",
+    "output_i": "-15.92",
+    "output_tp": "-1.80",
+    "output_lra": "1.50",
+    "output_thresh": "-26.18",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.08"
+  },
+  "muxed_mp4": "/home/mbws-admin/Downloads/skill/film-kit/films/tong-tai-movie-01/out/tong-tai-movie-01-final-master.mp4",
+  "post_aac_stats": {
+    "input_i": "-16.02",
+    "input_tp": "-1.80",
+    "input_lra": "1.60",
+    "input_thresh": "-26.30",
+    "output_i": "-15.92",
+    "output_tp": "-1.58",
+    "output_lra": "1.60",
+    "output_thresh": "-26.18",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.08"
+  },
+  "duration_delta_sec": 0.0
+}

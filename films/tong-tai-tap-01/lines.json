@@ -1,0 +1,488 @@
+{
+  "fps": 30,
+  "lines": [
+    {
+      "scene": "s01-hook-spill",
+      "speaker": "narrator",
+      "pause_before": 0.2,
+      "text": "Tám giờ sáng ngày đầu đi làm, tôi đã đổ nguyên ly cà phê lên hợp đồng mười tỷ của tổng giám đốc.",
+      "sfx": [{"name": "whoosh", "at": 0.0, "volume": 0.55}]
+    },
+    {
+      "scene": "s02-walk-bump",
+      "speaker": "narrator",
+      "min_duration": 4.0,
+      "text": "Tôi chỉ muốn giấu thân phận tiểu thư nhà họ Lê, tự xin làm thực tập sinh ba tháng để chứng minh với bố."
+    },
+    {
+      "scene": "s03-ots-ha-my-sorry",
+      "speaker": "narrator",
+      "character": "ha-my",
+      "emotion": "so",
+      "text": "Ái chà! Tôi xin lỗi, tôi vội quá nên đụng trúng anh!",
+      "effects": [{"name": "giot-mo-hoi", "size": 0.13}],
+      "actions": {"ha-my": "startle"}
+    },
+    {
+      "scene": "s04-cu-minh-luan-angry",
+      "speaker": "narrator",
+      "character": "minh-luan",
+      "emotion": "gian",
+      "text": "Cô mắt để trên trán à? Nhìn tập hồ sơ này xem!",
+      "effects": [{"name": "tia-set", "size": 0.15}],
+      "shake": true,
+      "speedLines": {"style": "radial", "intensity": 0.8, "duration": 1.0},
+      "actions": {"minh-luan": "lean-in"},
+      "sfx": [{"name": "whoosh", "at": 0.0, "volume": 0.65}]
+    },
+    {
+      "scene": "s05-reveal-ceo",
+      "speaker": "narrator",
+      "text": "Tôi ngẩng đầu lên và chết lặng. Trước mặt tôi chính là Trần Minh Luân, vị tổng tài nổi tiếng lạnh lùng nhất thành phố."
+    },
+    {
+      "scene": "s06-wipe-sleeve",
+      "speaker": "narrator",
+      "character": "ha-my",
+      "emotion": "so",
+      "text": "Để tôi lau ngay! Khăn giấy của tôi sạch lắm!",
+      "actions": {"ha-my": "step-forward"}
+    },
+    {
+      "scene": "s06-wipe-sleeve",
+      "speaker": "narrator",
+      "text": "Ai ngờ càng cuống, tôi càng quệt vệt cà phê loang thẳng sang cổ tay áo sơ mi trắng tinh của anh.",
+      "actions": {"minh-luan": "flinch"}
+    },
+    {
+      "scene": "s07-lobby-ultimatum",
+      "speaker": "narrator",
+      "character": "minh-luan",
+      "emotion": "lanh-lung",
+      "text": "Bỏ tay ra. Cô càng lau, tiền đền áo càng tăng thêm đấy.",
+      "focus": "speaker",
+      "zoom": 1.14,
+      "reactions": {"ha-my": "phung-phiu"}
+    },
+    {
+      "scene": "s07-lobby-ultimatum",
+      "speaker": "narrator",
+      "character": "minh-luan",
+      "emotion": "lanh-lung",
+      "text": "Cầm đống giấy ướt này lên phòng tôi ngay lập tức.",
+      "pause_after": 0.6,
+      "reactions": {"ha-my": "so"},
+      "actions": {"ha-my": "bow"}
+    },
+
+    {
+      "scene": "s08-office-enter",
+      "speaker": "narrator",
+      "pause_before": 0.25,
+      "text": "Vừa bước vào phòng tổng giám đốc, tôi thấy lạnh sống lưng như đứng giữa phòng đông lạnh."
+    },
+    {
+      "scene": "s09-office-interrogate",
+      "speaker": "narrator",
+      "character": "minh-luan",
+      "emotion": "lanh-lung",
+      "text": "Lê Hạ My, tốt nghiệp loại giỏi thiết kế, lại xin làm thực tập sinh hành chính?",
+      "focus": "speaker",
+      "zoom": 1.12,
+      "reactions": {"ha-my": "so"}
+    },
+    {
+      "scene": "s09-office-interrogate",
+      "speaker": "narrator",
+      "character": "ha-my",
+      "emotion": "binh-thuong",
+      "text": "Dạ, tôi muốn học việc từ những khâu cơ bản nhất ạ.",
+      "actions": {"ha-my": "nod"}
+    },
+    {
+      "scene": "s09-office-interrogate",
+      "speaker": "narrator",
+      "text": "Chẳng lẽ tôi lại khai thật rằng nếu thất bại, bố sẽ bắt tôi đi xem mắt ngay tháng sau."
+    },
+    {
+      "scene": "s10-office-contract-cu",
+      "speaker": "narrator",
+      "character": "minh-luan",
+      "emotion": "nhech-mep",
+      "text": "Hợp đồng mười tỷ này chiều nay phải ký. Trước buổi trưa, cô gõ lại toàn bộ và đền tôi ly cà phê mới.",
+      "actions": {"minh-luan": "smirk-tilt"},
+      "sfx": [{"name": "lat-giay", "at": 0.1, "volume": 0.65}]
+    },
+    {
+      "scene": "s10-office-contract-cu",
+      "speaker": "narrator",
+      "character": "minh-luan",
+      "emotion": "lanh-lung",
+      "text": "Sai một chữ trừ nửa tháng lương. Trễ một phút, tự viết đơn nghỉ việc.",
+      "pause_after": 0.55
+    },
+    {
+      "scene": "s11-office-pout-reaction",
+      "speaker": "narrator",
+      "character": "ha-my",
+      "emotion": "phung-phiu",
+      "text": "Năm mươi trang trong một buổi sáng sao? Anh là tổng giám đốc hay địa chủ vậy?",
+      "effects": [{"name": "dau-gian", "size": 0.14}],
+      "actions": {"ha-my": "recoil"}
+    },
+    {
+      "scene": "s12-office-standoff",
+      "speaker": "narrator",
+      "character": "minh-luan",
+      "emotion": "nhech-mep",
+      "text": "Làm không nổi thì cửa thang máy ở ngay ngoài kia."
+    },
+    {
+      "scene": "s12-office-standoff",
+      "speaker": "narrator",
+      "character": "ha-my",
+      "emotion": "phung-phiu",
+      "text": "Ai nói tôi không làm được! Đừng hòng kiếm cớ đuổi tôi!",
+      "poses": {"ha-my": "dung"},
+      "actions": {"ha-my": "step-forward"},
+      "reactions": {"minh-luan": "binh-thuong"},
+      "pause_after": 0.45
+    },
+
+    {
+      "scene": "s13-rival-entrance",
+      "speaker": "narrator",
+      "character": "thao-vy",
+      "emotion": "nhech-mep",
+      "text": "Tổng giám đốc, tôi nghe dưới sảnh có thực tập sinh làm hỏng hợp đồng lớn nên lên xử lý ngay.",
+      "sfx": [{"name": "whoosh", "at": 0.0, "volume": 0.55}],
+      "reactions": {"ha-my": "gian", "minh-luan": "lanh-lung"}
+    },
+    {
+      "scene": "s13-rival-entrance",
+      "speaker": "narrator",
+      "text": "Đó là chị Đỗ Thảo Vy, trưởng phòng hành chính luôn kè kè bên tổng giám đốc."
+    },
+    {
+      "scene": "s14-rival-clash",
+      "speaker": "narrator",
+      "character": "thao-vy",
+      "emotion": "nhech-mep",
+      "text": "Mới ngày đầu đã hậu đậu thế này, để tôi làm thủ tục sa thải cô ta luôn nhé?",
+      "focus": "speaker",
+      "zoom": 1.14,
+      "reactions": {"ha-my": "gian"}
+    },
+    {
+      "scene": "s14-rival-clash",
+      "speaker": "narrator",
+      "character": "ha-my",
+      "emotion": "gian",
+      "text": "Khoan đã chị Thảo Vy! Tôi làm sai thì tôi tự sửa, sao chị vội đuổi tôi?",
+      "effects": [{"name": "dau-gian", "size": 0.14}],
+      "actions": {"ha-my": "step-forward"},
+      "reactions": {"thao-vy": "gian"}
+    },
+    {
+      "scene": "s14-rival-clash",
+      "speaker": "narrator",
+      "character": "thao-vy",
+      "emotion": "gian",
+      "text": "Cô dám cãi cấp trên à? Thứ vụng về như cô không xứng ở đây!",
+      "shake": true,
+      "actions": {"thao-vy": "lean-in"},
+      "reactions": {"ha-my": "phung-phiu"}
+    },
+    {
+      "scene": "s15-ceo-shutdown-cu",
+      "speaker": "narrator",
+      "character": "minh-luan",
+      "emotion": "lanh-lung",
+      "text": "Đủ rồi. Nhân sự bên cạnh tôi không đến lượt trưởng phòng Đỗ quyết định.",
+      "sfx": [{"name": "whoosh", "at": 0.0, "volume": 0.6}]
+    },
+    {
+      "scene": "s15-ceo-shutdown-cu",
+      "speaker": "narrator",
+      "character": "minh-luan",
+      "emotion": "nhech-mep",
+      "text": "Từ hôm nay, Lê Hạ My là trợ lý riêng của tôi. Cô ra ngoài đi.",
+      "actions": {"minh-luan": "smirk-tilt"},
+      "sfx": [{"name": "ding", "at": 0.15, "volume": 0.65}],
+      "pause_after": 0.55
+    },
+    {
+      "scene": "s16-rival-exit",
+      "speaker": "narrator",
+      "character": "thao-vy",
+      "emotion": "gian",
+      "text": "Trợ lý riêng sao? Tổng giám đốc, anh thật sự giữ cô ta lại ư!",
+      "actions": {"thao-vy": "recoil"},
+      "leave": ["thao-vy"]
+    },
+    {
+      "scene": "s17-assistant-order",
+      "speaker": "narrator",
+      "character": "ha-my",
+      "emotion": "ngac-nhien",
+      "text": "Tổng giám đốc, anh vừa thăng chức cho tôi thật sao?",
+      "effects": [{"name": "giot-mo-hoi", "size": 0.13}],
+      "actions": {"ha-my": "startle"}
+    },
+    {
+      "scene": "s17-assistant-order",
+      "speaker": "narrator",
+      "character": "minh-luan",
+      "emotion": "nhech-mep",
+      "text": "Lương cao hơn, nhưng phạt cũng gấp đôi. Đi mua cà phê không đường nhanh lên.",
+      "reactions": {"ha-my": "phung-phiu"},
+      "pause_after": 0.5
+    },
+
+    {
+      "scene": "s18-cafe-mutter",
+      "speaker": "narrator",
+      "pause_before": 0.3,
+      "text": "Giữa trưa, tôi sang quán cà phê đối diện mua đồ uống chuộc tội cho vị sếp khó chiều."
+    },
+    {
+      "scene": "s18-cafe-mutter",
+      "speaker": "narrator",
+      "character": "ha-my",
+      "emotion": "phung-phiu",
+      "text": "Cà phê không đường, hợp đồng không sai một dấu phẩy. Đúng là tảng băng di động!",
+      "actions": {"ha-my": "fidget"}
+    },
+    {
+      "scene": "s19-cafe-ceo-reveal",
+      "speaker": "narrator",
+      "character": "minh-luan",
+      "emotion": "nhech-mep",
+      "text": "Nói xấu sếp ngay trước cổng công ty, cô gan thật đấy.",
+      "enter": ["minh-luan"],
+      "sfx": [{"name": "whoosh", "at": 0.0, "volume": 0.5}],
+      "focus": "speaker",
+      "zoom": 1.12,
+      "reactions": {"ha-my": "ngac-nhien"}
+    },
+    {
+      "scene": "s19-cafe-ceo-reveal",
+      "speaker": "narrator",
+      "character": "ha-my",
+      "emotion": "ngac-nhien",
+      "text": "Trời ơi, tổng giám đốc! Sao anh xuất hiện không tiếng động vậy, suýt nữa tôi làm đổ lần hai!",
+      "effects": [{"name": "dau-than", "size": 0.14}],
+      "actions": {"ha-my": "startle"}
+    },
+    {
+      "scene": "s20-cafe-contract-insert",
+      "speaker": "narrator",
+      "character": "minh-luan",
+      "emotion": "lanh-lung",
+      "text": "Bản dự thảo tôi vừa xem rồi. Điều khoản thứ tư bị lệch ngày thanh toán, là cô tự đánh dấu lại phải không?",
+      "sfx": [{"name": "lat-giay", "at": 0.15, "volume": 0.6}]
+    },
+    {
+      "scene": "s20-cafe-contract-insert",
+      "speaker": "narrator",
+      "character": "ha-my",
+      "emotion": "vui",
+      "text": "Vâng ạ! Tôi thấy ngày giao hàng và ngày tất toán không khớp, nên ghi chú để anh kiểm tra lại.",
+      "actions": {"ha-my": "nod"}
+    },
+    {
+      "scene": "s21-cafe-praise-cu",
+      "speaker": "narrator",
+      "character": "minh-luan",
+      "emotion": "vui",
+      "text": "Cả phòng pháp chế cũng bỏ sót lỗi đó. Không ngờ cô nhóc hậu đậu lại tinh mắt thật.",
+      "sfx": [{"name": "ding", "at": 0.2, "volume": 0.6}],
+      "pause_after": 0.45
+    },
+    {
+      "scene": "s21-cafe-blush-cu",
+      "speaker": "narrator",
+      "character": "ha-my",
+      "emotion": "do-mat",
+      "text": "Ơ... anh vừa khen tôi thật sao? Nói khẽ thôi kẻo tôi tưởng mặt trời mọc đằng tây đấy!",
+      "effects": [{"name": "tim-hong", "size": 0.16}],
+      "actions": {"ha-my": "fidget"}
+    },
+    {
+      "scene": "s22-cafe-departure",
+      "speaker": "narrator",
+      "text": "Anh khẽ cười rồi cầm ly cà phê đi trước, để lại tôi đứng giữa quán mà tim đập loạn nhịp.",
+      "pause_after": 0.45
+    },
+
+    {
+      "scene": "s23-night-papercut",
+      "speaker": "narrator",
+      "pause_before": 0.3,
+      "text": "Tám giờ tối, tôi vẫn ở lại hoàn thiện bản in cuối thì vô tình bị mép giấy cứa vào tay."
+    },
+    {
+      "scene": "s23-night-papercut",
+      "speaker": "narrator",
+      "character": "ha-my",
+      "emotion": "phung-phiu",
+      "text": "Ui da, rát quá... lại còn đói meo nữa chứ.",
+      "actions": {"ha-my": "flinch"}
+    },
+    {
+      "scene": "s24-night-tray-insert",
+      "speaker": "narrator",
+      "character": "minh-luan",
+      "emotion": "binh-thuong",
+      "text": "Ăn tạm đi rồi về. Tôi không muốn mang tiếng bóc lột nhân viên mới đến mức ngất xỉu.",
+      "actions": {"minh-luan": "place"},
+      "reactions": {"ha-my": "ngac-nhien"}
+    },
+    {
+      "scene": "s24-night-tray-insert",
+      "speaker": "narrator",
+      "text": "Trên bàn là ly ca cao nóng, chiếc bánh kem dâu tây và một miếng băng cá nhân nhỏ xíu."
+    },
+    {
+      "scene": "s25-night-blush-ceo",
+      "speaker": "narrator",
+      "character": "ha-my",
+      "emotion": "vui",
+      "text": "Tổng giám đốc, sao anh biết tôi thích bánh dâu với ca cao nóng, lại còn chuẩn bị cả băng cá nhân?",
+      "effects": [{"name": "tim-hong", "size": 0.16}],
+      "sfx": [{"name": "ding", "at": 0.15, "volume": 0.55}],
+      "reactions": {"minh-luan": "do-mat"}
+    },
+    {
+      "scene": "s25-night-blush-ceo",
+      "speaker": "narrator",
+      "character": "minh-luan",
+      "emotion": "do-mat",
+      "text": "Đừng hiểu nhầm. Tiện đường mua thừa thôi, còn băng cá nhân trong tủ thuốc công ty có sẵn.",
+      "focus": "speaker",
+      "zoom": 1.15,
+      "actions": {"minh-luan": "sigh"},
+      "reactions": {"ha-my": "vui"},
+      "pause_after": 0.45
+    },
+    {
+      "scene": "s26-night-warmth-cliff",
+      "speaker": "narrator",
+      "character": "ha-my",
+      "emotion": "vui",
+      "text": "Cảm ơn anh nhé. Thì ra sau lớp vỏ lạnh lùng, anh cũng dịu dàng lắm đấy chứ.",
+      "reactions": {"minh-luan": "vui"}
+    },
+    {
+      "scene": "s26-night-warmth-cliff",
+      "speaker": "narrator",
+      "text": "Khoảnh khắc ấy tôi ngỡ mình đã che giấu thân phận hoàn hảo. Cho đến khi cánh cửa bật tung ra.",
+      "pause_after": 0.35
+    },
+
+    {
+      "scene": "s27-burst-accuse",
+      "speaker": "narrator",
+      "character": "thao-vy",
+      "emotion": "nhech-mep",
+      "text": "Bắt quả tang rồi nhé! Tổng giám đốc, anh biết cô trợ lý ngây thơ này thật ra là ai không?",
+      "shake": true,
+      "actions": {"ha-my": "startle"},
+      "reactions": {"ha-my": "ngac-nhien", "minh-luan": "lanh-lung"}
+    },
+    {
+      "scene": "s27-burst-accuse",
+      "speaker": "narrator",
+      "character": "thao-vy",
+      "emotion": "nhech-mep",
+      "text": "Tôi vừa tra hồ sơ hợp đồng mười tỷ sáng nay. Cô ta chính là con gái chủ tịch Tập đoàn Lê Thị!",
+      "effects": [{"name": "tia-set", "size": 0.16}],
+      "focus": "speaker",
+      "zoom": 1.16,
+      "shake": "strong",
+      "sfx": [{"name": "whoosh", "at": 0.0, "volume": 0.7}],
+      "pause_after": 0.65,
+      "reactions": {"ha-my": "ngac-nhien"}
+    },
+    {
+      "scene": "s27-burst-accuse",
+      "speaker": "narrator",
+      "character": "thao-vy",
+      "emotion": "gian",
+      "text": "Cô ta cố tình lẻn vào làm thực tập sinh để tiếp cận anh và đánh cắp bí mật công ty đấy!",
+      "actions": {"thao-vy": "lean-in"}
+    },
+    {
+      "scene": "s28-ha-my-defend",
+      "speaker": "narrator",
+      "character": "ha-my",
+      "emotion": "ngac-nhien",
+      "text": "Không phải đâu tổng giám đốc! Tôi đúng là con gái nhà họ Lê, nhưng tôi không hề có ý đồ xấu!",
+      "effects": [{"name": "dau-than", "size": 0.14}],
+      "actions": {"ha-my": "step-forward"}
+    },
+    {
+      "scene": "s28-ha-my-defend",
+      "speaker": "narrator",
+      "text": "Cả căn phòng đóng băng. Nhưng trên gương mặt Trần Minh Luân lại không hề có chút bất ngờ nào."
+    },
+    {
+      "scene": "s29-ceo-dismiss-rival",
+      "speaker": "narrator",
+      "character": "minh-luan",
+      "emotion": "lanh-lung",
+      "text": "Trưởng phòng Đỗ, cảm ơn cô vất vả điều tra chuyện tôi đã biết từ tuần trước. Mời cô về nghỉ.",
+      "focus": "speaker",
+      "zoom": 1.15,
+      "pause_after": 0.55,
+      "reactions": {"thao-vy": "ngac-nhien", "ha-my": "ngac-nhien"}
+    },
+    {
+      "scene": "s29-ceo-dismiss-rival",
+      "speaker": "narrator",
+      "character": "thao-vy",
+      "emotion": "ngac-nhien",
+      "text": "Sao cơ? Anh... anh biết hết từ đầu rồi ư!",
+      "actions": {"thao-vy": "recoil"},
+      "leave": ["thao-vy"]
+    },
+    {
+      "scene": "s30-twist-fiance",
+      "speaker": "narrator",
+      "character": "ha-my",
+      "emotion": "ngac-nhien",
+      "text": "Tổng giám đốc... anh thật sự đã biết thân phận của tôi từ trước sao?",
+      "effects": [{"name": "dau-than", "size": 0.14}]
+    },
+    {
+      "scene": "s30-twist-fiance",
+      "speaker": "narrator",
+      "character": "minh-luan",
+      "emotion": "nhech-mep",
+      "text": "Đúng vậy, tiểu thư Lê Hạ My. Bố cô gửi gắm cô cho tôi từ ba ngày trước, còn dặn đừng nói cho cô biết.",
+      "focus": "speaker",
+      "zoom": 1.18,
+      "sfx": [{"name": "ding", "at": 0.2, "volume": 0.65}],
+      "pause_after": 0.55,
+      "reactions": {"ha-my": "do-mat"}
+    },
+    {
+      "scene": "s30-twist-fiance",
+      "speaker": "narrator",
+      "character": "minh-luan",
+      "emotion": "nhech-mep",
+      "text": "Tôi giữ cô làm trợ lý riêng, một phần để xem cô giấu đến bao giờ, một phần vì hôn ước năm xưa giữa hai nhà.",
+      "focus": "speaker",
+      "zoom": 1.22,
+      "actions": {"minh-luan": "smirk-tilt"},
+      "pause_after": 0.75,
+      "reactions": {"ha-my": "ngac-nhien"}
+    },
+    {
+      "scene": "s31-ending-cliffhanger",
+      "speaker": "narrator",
+      "text": "Lúc đó tôi mới bàng hoàng nhận ra, người rơi vào bẫy từ đầu đến cuối... hóa ra lại là chính tôi.",
+      "pause_after": 1.0
+    }
+  ]
+}

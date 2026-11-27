@@ -1,0 +1,41 @@
+{
+  "schema": "film-kit-voice-config/3.0",
+  "mode": "single",
+  "default_voice": "Ngọc Huyền",
+  "speed": 1.0,
+  "sample_rate": 48000,
+  "target_rms_db": -17.5,
+  "cache_dir": "cache/tts",
+  "lock_file": "profiles/tts-lock.json",
+  "timing": {
+    "start": 0.25,
+    "gap": 0.26,
+    "pad_after": 0.16,
+    "min_duration": 0.9,
+    "tail": 0.9
+  },
+  "characters": {
+    "narrator": { "voice": "Ngọc Huyền", "speed": 1.0 },
+    "ha-my": { "voice": "Ngọc Huyền", "speed": 1.0 },
+    "minh-luan": { "voice": "Ngọc Huyền", "speed": 1.0 },
+    "thao-vy": { "voice": "Ngọc Huyền", "speed": 1.0 }
+  },
+  "pronunciation_map": {
+    "CEO": "tổng giám đốc",
+    "HR": "nhân sự",
+    "VIP": "khách quý",
+    "OK": "ô kê",
+    "vest": "vét",
+    "Vest": "Vét",
+    "email": "i meo",
+    "Email": "I meo",
+    "deadline": "hạn chót",
+    "Deadline": "Hạn chót",
+    "KPI": "chỉ tiêu",
+    "CV": "hồ sơ xin việc",
+    "PDF": "pê đê ép",
+    "cafe": "cà phê",
+    "Cafe": "Cà phê"
+  }
+}
+

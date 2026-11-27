@@ -1,0 +1,113 @@
+{
+  "voice": "GIỌNG DEMO (không phải giọng thật)",
+  "note": "hồ sơ giả lập để chạy thử, hãy hiệu chỉnh giọng CapCut thật",
+  "model": {
+    "base": 0.1151,
+    "per_syllable": 0.21,
+    "per_pause": 0.2439
+  },
+  "rmse": 0.043,
+  "max_abs_error": 0.076,
+  "syllables_per_second": 4.76,
+  "samples": [
+    {
+      "text": "Đêm nay trời lạnh quá.",
+      "syllables": 5,
+      "pauses": 0,
+      "duration": 1.116,
+      "onset": 0.08,
+      "error": 0.049
+    },
+    {
+      "text": "Cậu có nghe thấy tiếng gì không?",
+      "syllables": 7,
+      "pauses": 0,
+      "duration": 1.661,
+      "onset": 0.08,
+      "error": -0.076
+    },
+    {
+      "text": "Đi thôi.",
+      "syllables": 2,
+      "pauses": 0,
+      "duration": 0.572,
+      "onset": 0.08,
+      "error": -0.037
+    },
+    {
+      "text": "Tớ không biết, nhưng hình như có ai đó đang đi sau lưng mình.",
+      "syllables": 14,
+      "pauses": 1,
+      "duration": 3.271,
+      "onset": 0.08,
+      "error": 0.028
+    },
+    {
+      "text": "Căn nhà cuối hẻm đã bỏ hoang hơn mười năm, chẳng ai dám bước vào.",
+      "syllables": 15,
+      "pauses": 1,
+      "duration": 3.524,
+      "onset": 0.08,
+      "error": -0.015
+    },
+    {
+      "text": "Không sao đâu.",
+      "syllables": 3,
+      "pauses": 0,
+      "duration": 0.737,
+      "onset": 0.08,
+      "error": 0.008
+    },
+    {
+      "text": "Lan đứng im, tay run run, mắt nhìn chằm chằm vào cánh cửa đang hé mở.",
+      "syllables": 16,
+      "pauses": 2,
+      "duration": 3.964,
+      "onset": 0.08,
+      "error": -0.001
+    },
+    {
+      "text": "Ai đó?",
+      "syllables": 2,
+      "pauses": 0,
+      "duration": 0.576,
+      "onset": 0.08,
+      "error": -0.041
+    },
+    {
+      "text": "Nếu bây giờ quay lại thì vẫn còn kịp, nhưng tôi lại tò mò muốn biết bên trong có gì.",
+      "syllables": 20,
+      "pauses": 1,
+      "duration": 4.535,
+      "onset": 0.08,
+      "error": 0.024
+    },
+    {
+      "text": "Tiếng bước chân dừng lại. Rồi tất cả chìm vào im lặng.",
+      "syllables": 12,
+      "pauses": 1,
+      "duration": 2.805,
+      "onset": 0.08,
+      "error": 0.074
+    },
+    {
+      "text": "Bà ngoại từng dặn, đã qua mười hai giờ đêm thì tuyệt đối không được soi gương, không được gọi tên ai, và không được quay đầu lại.",
+      "syllables": 28,
+      "pauses": 3,
+      "duration": 6.774,
+      "onset": 0.08,
+      "error": -0.048
+    },
+    {
+      "text": "Tôi hiểu rồi, chúng ta về thôi.",
+      "syllables": 7,
+      "pauses": 1,
+      "duration": 1.794,
+      "onset": 0.08,
+      "error": 0.035
+    }
+  ],
+  "source_audio": "c.wav",
+  "created": "2026-11-27T03:07:03",
+  "demo_only": true
+}

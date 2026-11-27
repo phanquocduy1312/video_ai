@@ -1,0 +1,94 @@
+{
+  "schema": "film-kit-asset-registry/3.0",
+  "film_id": "tong-tai-tap-01",
+  "style_bible": ".agents/skills/character-kit/references/style-chibi-tong-tai.md",
+  "voice_lock": "profiles/tts-lock.json",
+  "voice_config": "profiles/voice-config.json",
+  "verified_ready": {
+    "backgrounds": [
+      { "id": "sanh-tap-doan", "file": "library/backgrounds/sanh-tap-doan.png", "size": "2752x1536", "use": "Hồi 1 — Sảnh Tập đoàn Trần Thị" },
+      { "id": "sanh-foreground", "file": "library/backgrounds/sanh-foreground.png", "size": "1920x1080 RGBA", "use": "Tiền cảnh parallax 1.35x sảnh" },
+      { "id": "insert-sanh-blur", "file": "library/backgrounds/insert-sanh-blur.png", "size": "2752x1536", "use": "Nền bokeh macro insert đổ cà phê" },
+      { "id": "van-phong-ngay", "file": "library/backgrounds/van-phong-ngay.png", "size": "2752x1536", "use": "Hồi 2 & 3 — Phòng Tổng giám đốc ban ngày" },
+      { "id": "van-phong-ngay-ghe", "file": "library/backgrounds/van-phong-ngay-ghe.png", "size": "2752x1536", "use": "Hồi 2 — Phòng Tổng giám đốc (bố cục ghế tiếp khách)" },
+      { "id": "quan-ca-phe", "file": "library/backgrounds/quan-ca-phe.png", "size": "2752x1536", "use": "Hồi 4 — Quán cà phê nắng chiều đối diện công ty" },
+      { "id": "quan-ca-phe-foreground", "file": "library/backgrounds/quan-ca-phe-foreground.png", "size": "1920x1080 RGBA", "use": "Tiền cảnh parallax 1.35x quán cà phê (86,2% tâm trong suốt)" },
+      { "id": "van-phong-dem", "file": "library/backgrounds/van-phong-dem.png", "size": "2752x1536", "use": "Hồi 5 & 6 — Phòng Tổng giám đốc 20:00 đêm (khớp 100% kiến trúc ngày)" }
+    ],
+    "props": [
+      { "id": "ly-ca-phe", "file": "library/props/ly-ca-phe.png", "use": "Hồi 1 & 4 — Ly cà phê đá nghiêng đổ / gắn tay" },
+      { "id": "ho-so-hop-dong", "file": "library/props/ho-so-hop-dong.png", "use": "Hồi 1 & 2 — Tập hợp đồng mười tỷ" },
+      { "id": "vet-ca-phe-vang", "file": "library/props/vet-ca-phe-vang.png", "use": "Hồi 1 — Sóng cà phê bắn tung tóe" },
+      { "id": "giay-bay", "file": "library/props/giay-bay.png", "use": "Hồi 1 — Tờ hợp đồng bay tung khi va chạm" },
+      { "id": "khan-giay-lau", "file": "library/props/khan-giay-lau.png", "use": "Hồi 1 — Khăn giấy dính vết cà phê gắn tay lau cổ áo" },
+      { "id": "hop-dong-danh-dau", "file": "library/props/hop-dong-danh-dau.png", "use": "Hồi 4 — Bản dự thảo đánh dấu lỗi điều khoản thứ tư bằng giấy nhớ" },
+      { "id": "ca-cao-banh-dau", "file": "library/props/ca-cao-banh-dau.png", "use": "Hồi 5 — Khay ca cao nóng + bánh kem dâu + băng cá nhân hồng" }
+    ],
+    "effects": [
+      { "id": "tia-set", "file": "library/effects-tong-tai/tia-set.png" },
+      { "id": "giot-mo-hoi", "file": "library/effects-tong-tai/giot-mo-hoi.png" },
+      { "id": "dau-than", "file": "library/effects-tong-tai/dau-than.png" },
+      { "id": "dau-gian", "file": "library/effects-tong-tai/dau-gian.png" },
+      { "id": "tim-hong", "file": "library/effects-tong-tai/tim-hong.png" }
+    ],
+    "characters": {
+      "ha-my": {
+        "dir": "characters/ha-my",
+        "ready_sprites": 10,
+        "poses": {
+          "dung": ["binh-thuong"],
+          "di-bo-ca-phe": ["f01", "f02", "f03", "f04"],
+          "om-ho-so": ["binh-thuong", "phung-phiu", "so (closed+mo-mieng+mo-rong)"]
+        }
+      },
+      "minh-luan": {
+        "dir": "characters/minh-luan",
+        "ready_sprites": 11,
+        "poses": {
+          "dung": ["binh-thuong", "ngac-nhien", "gian (closed+mo-mieng+mo-rong)"],
+          "cam-ho-so": ["binh-thuong"],
+          "nhin-tu-sau": ["binh-thuong"],
+          "khoanh-tay": ["binh-thuong", "lanh-lung (closed+mo-mieng+nham-mat)"]
+        }
+      },
+      "thao-vy": {
+        "dir": "characters/thao-vy",
+        "ready_sprites": 1,
+        "poses": {
+          "dung": ["binh-thuong"]
+        }
+      }
+    },
+    "sfx_and_ambience": [
+      "room-sanh.wav", "room-van-phong.wav", "room-ca-phe.wav", "room-dem.wav",
+      "buoc-chan.wav", "va-cham.wav", "ca-phe-do.wav", "giay-bay.wav",
+      "cua-mo.wav", "cua-bat-tung.wav", "dat-ly.wav", "lat-giay.wav",
+      "tieng-chuong-cua.wav", "tieng-suyt.wav", "whoosh.wav", "ding.wav"
+    ]
+  },
+  "pending_after_image_quota_reset": {
+    "reason": "Công cụ tạo ảnh AI đạt giới hạn quota tạm thời (HTTP 429 RESOURCE_EXHAUSTED, hồi sau ~1h10m kể từ 13:34 27/11/2026).",
+    "items": [
+      { "target": "characters/ha-my/raw/dung__phung-phiu.jpg", "ref": "characters/ha-my/raw/dung__binh-thuong.jpg", "plus_mouth_open": true },
+      { "target": "characters/ha-my/raw/dung__gian.jpg", "ref": "characters/ha-my/raw/dung__binh-thuong.jpg", "plus_mouth_open": true },
+      { "target": "characters/ha-my/raw/dung__ngac-nhien.jpg", "ref": "characters/ha-my/raw/dung__binh-thuong.jpg", "plus_mouth_open": true },
+      { "target": "characters/ha-my/raw/dung__vui.jpg", "ref": "characters/ha-my/raw/dung__binh-thuong.jpg", "plus_mouth_open": true },
+      { "target": "characters/ha-my/raw/dung__do-mat.jpg", "ref": "characters/ha-my/raw/dung__binh-thuong.jpg", "plus_mouth_open": true },
+      { "target": "characters/ha-my/raw/dung__binh-thuong__nham-mat.jpg", "ref": "characters/ha-my/raw/dung__binh-thuong.jpg" },
+      { "target": "characters/ha-my/raw/cam-ca-phe__binh-thuong.jpg", "ref": "characters/ha-my/raw/dung__binh-thuong.jpg", "note": "Hồi 4 quán cà phê" },
+      { "target": "characters/minh-luan/raw/khoanh-tay__nhech-mep.jpg", "ref": "characters/minh-luan/raw/khoanh-tay__binh-thuong.jpg", "plus_mouth_open": true },
+      { "target": "characters/minh-luan/raw/khoanh-tay__vui.jpg", "ref": "characters/minh-luan/raw/khoanh-tay__binh-thuong.jpg", "plus_mouth_open": true },
+      { "target": "characters/minh-luan/raw/khoanh-tay__do-mat.jpg", "ref": "characters/minh-luan/raw/khoanh-tay__binh-thuong.jpg", "plus_mouth_open": true },
+      { "target": "characters/minh-luan/raw/dung__nhech-mep.jpg", "ref": "characters/minh-luan/raw/dung__binh-thuong.jpg", "plus_mouth_open": true },
+      { "target": "characters/minh-luan/raw/dung__vui.jpg", "ref": "characters/minh-luan/raw/dung__binh-thuong.jpg", "plus_mouth_open": true },
+      { "target": "characters/minh-luan/raw/dung__do-mat.jpg", "ref": "characters/minh-luan/raw/dung__binh-thuong.jpg", "plus_mouth_open": true },
+      { "target": "characters/thao-vy/raw/dung__nhech-mep.jpg", "ref": "characters/thao-vy/raw/dung__binh-thuong.jpg", "plus_mouth_open": true },
+      { "target": "characters/thao-vy/raw/dung__gian.jpg", "ref": "characters/thao-vy/raw/dung__binh-thuong.jpg", "plus_mouth_open": true },
+      { "target": "characters/thao-vy/raw/dung__ngac-nhien.jpg", "ref": "characters/thao-vy/raw/dung__binh-thuong.jpg", "plus_mouth_open": true },
+      { "target": "characters/thao-vy/raw/dung__binh-thuong__nham-mat.jpg", "ref": "characters/thao-vy/raw/dung__binh-thuong.jpg" },
+      { "target": "library/effects-tong-tai/raw/lap-lanh.jpg", "ref": "library/effects-tong-tai/tia-set.png" },
+      { "target": "films/tong-tai-tap-01/out/thumbnail.png", "ref": "characters/ha-my + characters/minh-luan + library/props/ly-ca-phe.png", "note": "Thumbnail YouTube 16:9 (1280x720) bắt mắt không chữ vỡ" }
+    ]
+  }
+}
+

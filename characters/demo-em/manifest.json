@@ -1,0 +1,33 @@
+{
+  "id": "demo-em",
+  "name": "demo-em",
+  "poses": {
+    "dung": {
+      "canvas": [
+        1516,
+        2734
+      ],
+      "anchor": [
+        757,
+        2694
+      ],
+      "height": 2259,
+      "width": 1201,
+      "expressions": {
+        "binh-thuong": {
+          "closed": "parts/dung__binh-thuong.png",
+          "open": "parts/dung__binh-thuong__mo-mieng.png",
+          "blink": "parts/dung__binh-thuong__nham-mat.png"
+        },
+        "gian": {
+          "closed": "parts/dung__gian.png",
+          "open": "parts/dung__gian__mo-mieng.png"
+        },
+        "vui": {
+          "closed": "parts/dung__vui.png",
+          "open": "parts/dung__vui__mo-mieng.png"
+        }
+      }
+    }
+  }
+}

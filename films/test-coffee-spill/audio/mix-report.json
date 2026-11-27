@@ -1,0 +1,55 @@
+{
+  "duration_sec": 25.2667,
+  "sample_rate": 48000,
+  "channels": 2,
+  "targets": {
+    "lufs": -16.0,
+    "max_aac_tp_dbtp": -1.5,
+    "pcm_tp_target_dbtp": -1.8
+  },
+  "stems": [
+    "narration.wav",
+    "dialogue.wav",
+    "music.wav",
+    "sfx.wav",
+    "final-mix.wav"
+  ],
+  "raw_mix_stats": {
+    "input_i": "-15.17",
+    "input_tp": "-1.68",
+    "input_lra": "4.10",
+    "input_thresh": "-25.32",
+    "output_i": "-15.98",
+    "output_tp": "-2.42",
+    "output_lra": "2.70",
+    "output_thresh": "-26.11",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.02"
+  },
+  "final_mix_wav_stats": {
+    "input_i": "-16.00",
+    "input_tp": "-2.51",
+    "input_lra": "4.00",
+    "input_thresh": "-26.15",
+    "output_i": "-15.98",
+    "output_tp": "-2.41",
+    "output_lra": "2.70",
+    "output_thresh": "-26.10",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.02"
+  },
+  "muxed_mp4": "/home/mbws-admin/Downloads/skill/film-kit/films/test-coffee-spill/out/test-coffee-spill-final-master.mp4",
+  "post_aac_stats": {
+    "input_i": "-16.03",
+    "input_tp": "-2.44",
+    "input_lra": "4.10",
+    "input_thresh": "-26.18",
+    "output_i": "-15.97",
+    "output_tp": "-2.39",
+    "output_lra": "2.70",
+    "output_thresh": "-26.10",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.03"
+  },
+  "duration_delta_sec": 0.0007
+}

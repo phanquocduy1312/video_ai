@@ -1,0 +1,73 @@
+{
+  "id": "demo",
+  "title": "Demo engine",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "captions": {
+    "mode": "burn",
+    "uppercase": true
+  },
+  "titleCard": {
+    "text": "Trợ Lý Của Tổng Tài",
+    "subtitle": "Tập demo",
+    "seconds": 2.5
+  },
+  "music": {
+    "file": "library/music/demo-nhe-nhang.wav",
+    "volume": 0.2,
+    "duck": 0.45
+  },
+  "cast": {
+    "demo-anh": "characters/demo-anh",
+    "demo-em": "characters/demo-em"
+  },
+  "defaults": {
+    "camera": "push-in",
+    "blur": 3,
+    "transition": "fade"
+  },
+  "scenes": {
+    "van-phong": {
+      "background": "library/backgrounds/demo-van-phong.png",
+      "atmosphere": "bokeh",
+      "actors": [
+        {
+          "id": "demo-anh",
+          "x": 0.3,
+          "facing": "right",
+          "enter": "slide"
+        },
+        {
+          "id": "demo-em",
+          "x": 0.72,
+          "facing": "left",
+          "enter": "pop"
+        }
+      ]
+    },
+    "cong-vien": {
+      "background": "library/backgrounds/demo-cong-vien.png",
+      "atmosphere": "petals",
+      "camera": "pan-left",
+      "transition": "dip-black",
+      "actors": [
+        {
+          "id": "demo-em",
+          "x": 0.65,
+          "facing": "left",
+          "enter": "pop"
+        },
+        {
+          "id": "demo-anh",
+          "x": 0.3,
+          "facing": "right",
+          "hidden": true,
+          "enter": "slide"
+        }
+      ]
+    }
+  }
+}

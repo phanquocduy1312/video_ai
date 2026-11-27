@@ -1,0 +1,5185 @@
+{
+  "id": "tong-tai-movie-01",
+  "title": "Trợ Lý Bất Đắc Dĩ Của Tổng Tài — Ly Cà Phê Mười Tỷ Và Bản Hôn Ước Bí Mật",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "captions": {
+    "mode": "none"
+  },
+  "music": {
+    "file": "library/music/score-tong-tai-movie-01-cc0.wav",
+    "volume": 0.14,
+    "duck": 0.35
+  },
+  "library": {
+    "effects": "library/effects-tong-tai",
+    "sfx": "library/sfx"
+  },
+  "cast": {
+    "ha-my": "characters/ha-my",
+    "minh-luan": "characters/minh-luan",
+    "thao-vy": "characters/thao-vy"
+  },
+  "actingProfiles": {
+    "ha-my": "heiress-lively",
+    "minh-luan": "ceo-calm",
+    "thao-vy": "rival-sharp"
+  },
+  "defaults": {
+    "camera": "push-in",
+    "blur": 2,
+    "transition": "none",
+    "vignette": 0.22,
+    "lighting": "morning-sun"
+  },
+  "scenes": {
+    "m01-hook-spill": {
+      "shot": "insert",
+      "location": "sanh-tap-doan",
+      "background": "library/backgrounds/insert-sanh-blur.png",
+      "blur": 0,
+      "camera": "static",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-sanh",
+        "volume": 0.14
+      },
+      "actors": [],
+      "safeZone": false,
+      "props": [
+        {
+          "id": "m01-hoso",
+          "file": "library/props/ho-so-hop-dong.png",
+          "z": 2,
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.59,
+              "y": 0.67,
+              "size": 0.62,
+              "rotate": -6,
+              "opacity": 1
+            },
+            {
+              "at": 0.95,
+              "x": 0.61,
+              "y": 0.71,
+              "size": 0.64,
+              "rotate": 4,
+              "ease": "back-out"
+            },
+            {
+              "at": 9.05,
+              "x": 0.6,
+              "y": 0.69,
+              "size": 0.64,
+              "rotate": 2,
+              "ease": "smooth"
+            }
+          ]
+        },
+        {
+          "id": "m01-ly",
+          "file": "library/props/ly-ca-phe.png",
+          "z": 6,
+          "motionBlur": true,
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.18,
+              "y": 0.26,
+              "size": 0.44,
+              "rotate": -10,
+              "opacity": 0.96
+            },
+            {
+              "at": 0.65,
+              "x": 0.36,
+              "y": 0.34,
+              "size": 0.49,
+              "rotate": 106,
+              "opacity": 1,
+              "ease": "expo-out"
+            },
+            {
+              "at": 9.05,
+              "x": 0.45,
+              "y": 0.43,
+              "size": 0.47,
+              "rotate": 132,
+              "opacity": 1,
+              "ease": "smooth"
+            }
+          ]
+        },
+        {
+          "id": "m01-splash",
+          "file": "library/props/vet-ca-phe-vang.png",
+          "z": 8,
+          "motionBlur": true,
+          "keyframes": [
+            {
+              "at": 0.52,
+              "x": 0.43,
+              "y": 0.4,
+              "size": 0.16,
+              "scaleX": 0.35,
+              "scaleY": 0.35,
+              "rotate": -12,
+              "opacity": 0
+            },
+            {
+              "at": 1.0,
+              "x": 0.54,
+              "y": 0.56,
+              "size": 0.66,
+              "scaleX": 1.12,
+              "scaleY": 1.06,
+              "rotate": 12,
+              "opacity": 1,
+              "ease": "back-out"
+            },
+            {
+              "at": 9.05,
+              "x": 0.58,
+              "y": 0.61,
+              "size": 0.72,
+              "scaleX": 1.14,
+              "scaleY": 1.05,
+              "rotate": 18,
+              "opacity": 0.98,
+              "ease": "smooth"
+            }
+          ]
+        },
+        {
+          "id": "m01-giay",
+          "file": "library/props/giay-bay.png",
+          "z": 12,
+          "motionBlur": true,
+          "keyframes": [
+            {
+              "at": 0.2,
+              "x": 0.8,
+              "y": 0.42,
+              "size": 0.32,
+              "rotate": -12,
+              "opacity": 0,
+              "blur": 1.2
+            },
+            {
+              "at": 1.2,
+              "x": 0.84,
+              "y": 0.24,
+              "size": 0.4,
+              "rotate": 16,
+              "opacity": 1.0,
+              "blur": 1.4,
+              "ease": "ease-out"
+            },
+            {
+              "at": 9.05,
+              "x": 0.88,
+              "y": 0.14,
+              "size": 0.44,
+              "rotate": 32,
+              "opacity": 0.9,
+              "blur": 2.0,
+              "ease": "smooth"
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "giay-bay",
+          "at": 0.14,
+          "volume": 0.62,
+          "pan": 0.2
+        },
+        {
+          "name": "ca-phe-do",
+          "at": 0.55,
+          "volume": 0.85
+        }
+      ],
+      "cameraKeyframes": [
+        {
+          "at": 0.0,
+          "x": 0.48,
+          "y": 0.5,
+          "zoom": 1.0,
+          "rotate": -2.0
+        },
+        {
+          "at": 0.95,
+          "x": 0.52,
+          "y": 0.52,
+          "zoom": 1.12,
+          "rotate": 1.4,
+          "ease": "expo-out"
+        },
+        {
+          "at": 8.61,
+          "x": 0.54,
+          "y": 0.53,
+          "zoom": 1.2,
+          "rotate": 2.1,
+          "ease": "smooth"
+        }
+      ],
+      "impacts": [
+        {
+          "at": 0.68,
+          "frames": 2,
+          "style": "flash"
+        }
+      ],
+      "speedLines": [
+        {
+          "at": 0.12,
+          "duration": 2.0,
+          "style": "horizontal",
+          "intensity": 0.7
+        }
+      ],
+      "shakes": [
+        {
+          "at": 0.68,
+          "strength": 1.2
+        }
+      ]
+    },
+    "m02-flashback-arrive": {
+      "shot": "establishing",
+      "location": "sanh-tap-doan",
+      "background": "library/backgrounds/sanh-tap-doan.png",
+      "blur": 1,
+      "camera": "reveal-up",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "fade",
+      "ambience": {
+        "name": "room-sanh",
+        "volume": 0.15
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "di-bo-ca-phe",
+          "expression": "binh-thuong",
+          "x": 0.14,
+          "y": 0.95,
+          "size": 0.64,
+          "facing": "right",
+          "z": 5,
+          "enter": "none",
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.1,
+              "y": 0.95,
+              "pose": "di-bo-ca-phe"
+            },
+            {
+              "at": 4.2,
+              "x": 0.4,
+              "y": 0.95,
+              "pose": "di-bo-ca-phe",
+              "ease": "linear"
+            },
+            {
+              "at": 4.3,
+              "x": 0.4,
+              "y": 0.95,
+              "pose": "dung",
+              "expression": "vui"
+            },
+            {
+              "at": 10.5,
+              "x": 0.42,
+              "y": 0.95,
+              "pose": "dung",
+              "expression": "vui",
+              "ease": "smooth"
+            }
+          ]
+        }
+      ],
+      "transitionSeconds": 0.45,
+      "foreground": "library/backgrounds/sanh-foreground.png",
+      "foregroundBlur": 3,
+      "foregroundOpacity": 0.86,
+      "sfx": [
+        {
+          "name": "chuyen-canh-nhe",
+          "at": 0.0,
+          "volume": 0.45
+        },
+        {
+          "name": "cua-mo",
+          "at": 0.35,
+          "volume": 0.55,
+          "pan": -0.5
+        },
+        {
+          "name": "buoc-chan",
+          "at": 1.2,
+          "volume": 0.45,
+          "pan": -0.5
+        },
+        {
+          "name": "buoc-chan",
+          "at": 1.8,
+          "volume": 0.48,
+          "pan": -0.35
+        },
+        {
+          "name": "buoc-chan",
+          "at": 2.4,
+          "volume": 0.48,
+          "pan": -0.2
+        }
+      ]
+    },
+    "m03-pov-walk-folder": {
+      "shot": "pov",
+      "location": "sanh-tap-doan",
+      "background": "library/backgrounds/sanh-tap-doan.png",
+      "blur": 3,
+      "camera": "push-in",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-sanh",
+        "volume": 0.15
+      },
+      "actors": [
+        {
+          "id": "minh-luan",
+          "pose": "cam-ho-so",
+          "expression": "binh-thuong",
+          "x": 0.68,
+          "y": 0.94,
+          "size": 0.56,
+          "facing": "left",
+          "z": 4,
+          "enter": "none",
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.78,
+              "y": 0.94,
+              "size": 0.48
+            },
+            {
+              "at": 5.3,
+              "x": 0.58,
+              "y": 0.96,
+              "size": 0.72,
+              "ease": "linear"
+            }
+          ]
+        }
+      ],
+      "foreground": "library/backgrounds/sanh-foreground.png",
+      "foregroundBlur": 3,
+      "foregroundOpacity": 0.86,
+      "props": [
+        {
+          "id": "m03-hoso-pov",
+          "file": "library/props/ho-so-hop-dong.png",
+          "z": 12,
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.34,
+              "y": 0.86,
+              "size": 0.42,
+              "rotate": -8,
+              "opacity": 0.96
+            },
+            {
+              "at": 2.6,
+              "x": 0.36,
+              "y": 0.82,
+              "size": 0.45,
+              "rotate": -4,
+              "opacity": 0.98,
+              "ease": "smooth"
+            },
+            {
+              "at": 6.05,
+              "x": 0.38,
+              "y": 0.85,
+              "size": 0.46,
+              "rotate": -6,
+              "opacity": 0.96,
+              "ease": "smooth"
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "buoc-chan",
+          "at": 0.4,
+          "volume": 0.5
+        },
+        {
+          "name": "lat-giay",
+          "at": 1.1,
+          "volume": 0.55
+        },
+        {
+          "name": "buoc-chan",
+          "at": 1.8,
+          "volume": 0.52
+        }
+      ]
+    },
+    "m04-walk-collision": {
+      "shot": "wide",
+      "location": "sanh-tap-doan",
+      "background": "library/backgrounds/sanh-tap-doan.png",
+      "blur": 2,
+      "camera": "track-right",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-sanh",
+        "volume": 0.15
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "di-bo-ca-phe",
+          "expression": "binh-thuong",
+          "x": 0.14,
+          "y": 0.95,
+          "size": 0.65,
+          "facing": "right",
+          "z": 5,
+          "enter": "none",
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.14,
+              "y": 0.95,
+              "pose": "di-bo-ca-phe"
+            },
+            {
+              "at": 2.34,
+              "x": 0.495,
+              "y": 0.95,
+              "pose": "di-bo-ca-phe",
+              "ease": "linear"
+            },
+            {
+              "at": 2.36,
+              "x": 0.485,
+              "y": 0.95,
+              "pose": "om-ho-so",
+              "expression": "so"
+            },
+            {
+              "at": 3.3,
+              "x": 0.35,
+              "y": 0.95,
+              "pose": "om-ho-so",
+              "expression": "so",
+              "ease": "ease-out"
+            }
+          ],
+          "actions": [
+            {
+              "at": 2.35,
+              "duration": 0.78,
+              "kind": "stumble",
+              "strength": 1.05
+            }
+          ]
+        },
+        {
+          "id": "minh-luan",
+          "pose": "cam-ho-so",
+          "expression": "binh-thuong",
+          "x": 0.9,
+          "y": 0.95,
+          "size": 0.7,
+          "facing": "left",
+          "z": 4,
+          "enter": "none",
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.9,
+              "y": 0.95,
+              "pose": "cam-ho-so"
+            },
+            {
+              "at": 2.34,
+              "x": 0.595,
+              "y": 0.95,
+              "pose": "cam-ho-so",
+              "ease": "smooth"
+            },
+            {
+              "at": 2.36,
+              "x": 0.605,
+              "y": 0.95,
+              "pose": "dung",
+              "expression": "ngac-nhien"
+            },
+            {
+              "at": 3.35,
+              "x": 0.69,
+              "y": 0.95,
+              "pose": "dung",
+              "expression": "ngac-nhien",
+              "ease": "ease-out"
+            }
+          ],
+          "actions": [
+            {
+              "at": 2.35,
+              "duration": 0.65,
+              "kind": "bump",
+              "strength": 0.85
+            }
+          ]
+        }
+      ],
+      "foreground": "library/backgrounds/sanh-foreground.png",
+      "foregroundBlur": 3,
+      "foregroundOpacity": 0.86,
+      "props": [
+        {
+          "id": "m04-ly-vang",
+          "file": "library/props/ly-ca-phe.png",
+          "z": 10,
+          "motionBlur": true,
+          "attachTo": {
+            "actor": "ha-my",
+            "anchor": "hand-front",
+            "offsetX": 0.05,
+            "offsetY": -0.02,
+            "from": 2.28,
+            "to": 2.35
+          },
+          "keyframes": [
+            {
+              "at": 2.28,
+              "x": 0.51,
+              "y": 0.65,
+              "size": 0.12,
+              "rotate": 12,
+              "opacity": 0
+            },
+            {
+              "at": 2.36,
+              "x": 0.525,
+              "y": 0.62,
+              "size": 0.15,
+              "rotate": 38,
+              "opacity": 1.0,
+              "ease": "expo-out"
+            },
+            {
+              "at": 2.8,
+              "x": 0.585,
+              "y": 0.54,
+              "size": 0.16,
+              "rotate": 108,
+              "opacity": 1.0,
+              "ease": "ease-out"
+            },
+            {
+              "at": 3.45,
+              "x": 0.61,
+              "y": 0.66,
+              "size": 0.15,
+              "rotate": 142,
+              "opacity": 0.0,
+              "ease": "smooth"
+            }
+          ]
+        },
+        {
+          "id": "m04-giay",
+          "file": "library/props/giay-bay.png",
+          "z": 12,
+          "motionBlur": true,
+          "keyframes": [
+            {
+              "at": 2.35,
+              "x": 0.53,
+              "y": 0.54,
+              "size": 0.12,
+              "rotate": -22,
+              "opacity": 0
+            },
+            {
+              "at": 2.65,
+              "x": 0.52,
+              "y": 0.22,
+              "size": 0.25,
+              "rotate": 12,
+              "opacity": 0.92,
+              "ease": "expo-out"
+            },
+            {
+              "at": 4.0,
+              "x": 0.5,
+              "y": 0.06,
+              "size": 0.27,
+              "rotate": 34,
+              "opacity": 0.0,
+              "ease": "smooth"
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "buoc-chan",
+          "at": 0.25,
+          "volume": 0.5,
+          "pan": -0.5
+        },
+        {
+          "name": "buoc-chan",
+          "at": 0.75,
+          "volume": 0.52,
+          "pan": -0.35
+        },
+        {
+          "name": "buoc-chan",
+          "at": 1.25,
+          "volume": 0.55,
+          "pan": -0.2
+        },
+        {
+          "name": "buoc-chan",
+          "at": 1.75,
+          "volume": 0.58,
+          "pan": -0.05
+        },
+        {
+          "name": "va-cham",
+          "at": 2.35,
+          "volume": 0.88,
+          "pan": 0.0
+        },
+        {
+          "name": "giay-bay",
+          "at": 2.45,
+          "volume": 0.7,
+          "pan": 0.1
+        }
+      ],
+      "impacts": [
+        {
+          "at": 2.35,
+          "frames": 3,
+          "style": "comic-burst"
+        }
+      ],
+      "speedLines": [
+        {
+          "at": 2.35,
+          "duration": 0.75,
+          "style": "radial",
+          "intensity": 0.82
+        }
+      ],
+      "shakes": [
+        {
+          "at": 2.35,
+          "strength": "strong"
+        }
+      ]
+    },
+    "m05-insert-spill": {
+      "shot": "insert",
+      "location": "sanh-tap-doan",
+      "background": "library/backgrounds/insert-sanh-blur.png",
+      "blur": 0,
+      "camera": "static",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-sanh",
+        "volume": 0.14
+      },
+      "actors": [],
+      "safeZone": false,
+      "props": [
+        {
+          "id": "m05-hoso",
+          "file": "library/props/ho-so-hop-dong.png",
+          "z": 2,
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.58,
+              "y": 0.68,
+              "size": 0.62,
+              "rotate": -5,
+              "opacity": 1
+            },
+            {
+              "at": 5.18,
+              "x": 0.6,
+              "y": 0.7,
+              "size": 0.64,
+              "rotate": 3,
+              "ease": "smooth"
+            }
+          ]
+        },
+        {
+          "id": "m05-ly",
+          "file": "library/props/ly-ca-phe.png",
+          "z": 6,
+          "motionBlur": true,
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.26,
+              "y": 0.28,
+              "size": 0.46,
+              "rotate": 68,
+              "opacity": 1
+            },
+            {
+              "at": 0.75,
+              "x": 0.4,
+              "y": 0.36,
+              "size": 0.48,
+              "rotate": 122,
+              "opacity": 1,
+              "ease": "expo-out"
+            },
+            {
+              "at": 5.18,
+              "x": 0.44,
+              "y": 0.42,
+              "size": 0.47,
+              "rotate": 136,
+              "opacity": 1,
+              "ease": "smooth"
+            }
+          ]
+        },
+        {
+          "id": "m05-splash",
+          "file": "library/props/vet-ca-phe-vang.png",
+          "z": 8,
+          "motionBlur": true,
+          "keyframes": [
+            {
+              "at": 0.35,
+              "x": 0.45,
+              "y": 0.44,
+              "size": 0.2,
+              "opacity": 0
+            },
+            {
+              "at": 0.85,
+              "x": 0.56,
+              "y": 0.58,
+              "size": 0.68,
+              "rotate": 14,
+              "opacity": 1,
+              "ease": "back-out"
+            },
+            {
+              "at": 5.18,
+              "x": 0.59,
+              "y": 0.62,
+              "size": 0.72,
+              "rotate": 20,
+              "opacity": 0.98,
+              "ease": "smooth"
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "ca-phe-do",
+          "at": 0.45,
+          "volume": 0.86
+        }
+      ],
+      "cameraKeyframes": [
+        {
+          "at": 0.0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.02,
+          "rotate": -1.5
+        },
+        {
+          "at": 0.85,
+          "x": 0.53,
+          "y": 0.52,
+          "zoom": 1.15,
+          "rotate": 1.8,
+          "ease": "expo-out"
+        },
+        {
+          "at": 4.72,
+          "x": 0.55,
+          "y": 0.54,
+          "zoom": 1.2,
+          "rotate": 2.2,
+          "ease": "smooth"
+        }
+      ]
+    },
+    "m06-cu-ceo-angry": {
+      "shot": "close-up",
+      "location": "sanh-tap-doan",
+      "background": "library/backgrounds/sanh-tap-doan.png",
+      "blur": 6,
+      "camera": "dolly-zoom",
+      "lighting": "cold-office",
+      "atmosphere": "aura-cold",
+      "vignette": 0.32,
+      "transition": "none",
+      "ambience": {
+        "name": "room-sanh",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "gian",
+          "x": 0.5,
+          "y": 1.56,
+          "size": 1.38,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m07-ots-ha-my-sorry": {
+      "shot": "ots",
+      "location": "sanh-tap-doan",
+      "background": "library/backgrounds/sanh-tap-doan.png",
+      "blur": 3,
+      "camera": "handheld",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-sanh",
+        "volume": 0.14
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "om-ho-so",
+          "expression": "so",
+          "x": 0.34,
+          "y": 1.22,
+          "size": 0.96,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "nhin-tu-sau",
+          "expression": "binh-thuong",
+          "x": 0.84,
+          "y": 1.66,
+          "size": 1.55,
+          "facing": "left",
+          "z": 20,
+          "enter": "none",
+          "blur": 6,
+          "parallax": 1.35
+        }
+      ]
+    },
+    "m08-reveal-ceo": {
+      "shot": "reveal",
+      "location": "sanh-tap-doan",
+      "background": "library/backgrounds/sanh-tap-doan.png",
+      "blur": 2,
+      "camera": "pull-out",
+      "lighting": "dramatic-rim",
+      "atmosphere": "dust",
+      "vignette": 0.28,
+      "transition": "none",
+      "ambience": {
+        "name": "room-sanh",
+        "volume": 0.14
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "om-ho-so",
+          "expression": "so",
+          "x": 0.28,
+          "y": 0.95,
+          "size": 0.65,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "lanh-lung",
+          "x": 0.68,
+          "y": 0.95,
+          "size": 0.7,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ],
+      "foreground": "library/backgrounds/sanh-foreground.png",
+      "foregroundBlur": 3,
+      "foregroundOpacity": 0.86
+    },
+    "m09-wipe-sleeve": {
+      "shot": "medium",
+      "location": "sanh-tap-doan",
+      "background": "library/backgrounds/sanh-tap-doan.png",
+      "blur": 3,
+      "camera": "push-in",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-sanh",
+        "volume": 0.14
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "om-ho-so",
+          "expression": "so",
+          "x": 0.34,
+          "y": 1.02,
+          "size": 0.74,
+          "facing": "right",
+          "z": 5,
+          "enter": "none",
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.34,
+              "y": 1.02
+            },
+            {
+              "at": 2.2,
+              "x": 0.44,
+              "y": 1.02,
+              "ease": "ease-out"
+            },
+            {
+              "at": 5.5,
+              "x": 0.46,
+              "y": 1.02,
+              "ease": "smooth"
+            }
+          ]
+        },
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "ngac-nhien",
+          "x": 0.65,
+          "y": 1.02,
+          "size": 0.78,
+          "facing": "left",
+          "z": 4,
+          "enter": "none",
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.65,
+              "y": 1.02
+            },
+            {
+              "at": 4.0,
+              "x": 0.68,
+              "y": 1.02,
+              "expression": "gian",
+              "ease": "ease-out"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "m09-khan",
+          "file": "library/props/khan-giay-lau.png",
+          "z": 12,
+          "attachTo": {
+            "actor": "ha-my",
+            "anchor": "hand-front",
+            "offsetX": 0.08,
+            "offsetY": -0.02,
+            "from": 0.2,
+            "to": 7.0
+          },
+          "keyframes": [
+            {
+              "at": 0.2,
+              "x": 0.45,
+              "y": 0.68,
+              "size": 0.14,
+              "rotate": -15,
+              "opacity": 0.0
+            },
+            {
+              "at": 0.6,
+              "x": 0.48,
+              "y": 0.66,
+              "size": 0.16,
+              "rotate": 12,
+              "opacity": 1.0,
+              "ease": "ease-out"
+            },
+            {
+              "at": 3.6,
+              "x": 0.54,
+              "y": 0.64,
+              "size": 0.17,
+              "rotate": -18,
+              "opacity": 1.0,
+              "ease": "smooth"
+            },
+            {
+              "at": 5.6,
+              "x": 0.56,
+              "y": 0.67,
+              "size": 0.17,
+              "rotate": 22,
+              "opacity": 1.0,
+              "ease": "smooth"
+            },
+            {
+              "at": 7.0,
+              "x": 0.52,
+              "y": 0.7,
+              "size": 0.15,
+              "rotate": 8,
+              "opacity": 0.0,
+              "ease": "smooth"
+            }
+          ]
+        }
+      ]
+    },
+    "m10-lobby-ultimatum": {
+      "shot": "medium",
+      "location": "sanh-tap-doan",
+      "background": "library/backgrounds/sanh-tap-doan.png",
+      "blur": 2,
+      "camera": "static",
+      "lighting": "cold-office",
+      "atmosphere": "dust",
+      "vignette": 0.26,
+      "transition": "none",
+      "ambience": {
+        "name": "room-sanh",
+        "volume": 0.14
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "om-ho-so",
+          "expression": "phung-phiu",
+          "x": 0.3,
+          "y": 0.98,
+          "size": 0.7,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "lanh-lung",
+          "x": 0.67,
+          "y": 0.98,
+          "size": 0.74,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ],
+      "foreground": "library/backgrounds/sanh-foreground.png",
+      "foregroundBlur": 3,
+      "foregroundOpacity": 0.86
+    },
+    "m11-office-enter": {
+      "shot": "wide",
+      "location": "van-phong-ngay",
+      "background": "library/backgrounds/van-phong-ngay.png",
+      "blur": 1,
+      "camera": "reveal-up",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "fade",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.13
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "om-ho-so",
+          "expression": "so",
+          "x": 0.2,
+          "y": 0.95,
+          "size": 0.64,
+          "facing": "right",
+          "z": 5,
+          "enter": "slide",
+          "keyframes": [
+            {
+              "at": 0.2,
+              "x": 0.2,
+              "y": 0.95
+            },
+            {
+              "at": 2.2,
+              "x": 0.3,
+              "y": 0.95,
+              "ease": "ease-out"
+            }
+          ]
+        },
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "lanh-lung",
+          "x": 0.7,
+          "y": 0.95,
+          "size": 0.68,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ],
+      "transitionSeconds": 0.5,
+      "sfx": [
+        {
+          "name": "cua-mo",
+          "at": 0.15,
+          "volume": 0.58,
+          "pan": -0.4
+        },
+        {
+          "name": "buoc-chan",
+          "at": 0.85,
+          "volume": 0.46,
+          "pan": -0.3
+        }
+      ]
+    },
+    "m12-office-interrogate": {
+      "shot": "medium",
+      "location": "van-phong-ngay",
+      "background": "library/backgrounds/van-phong-ngay-ghe.png",
+      "blur": 2,
+      "camera": "push-in",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "om-ho-so",
+          "expression": "binh-thuong",
+          "x": 0.31,
+          "y": 1.0,
+          "size": 0.72,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "lanh-lung",
+          "x": 0.68,
+          "y": 1.0,
+          "size": 0.76,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ]
+    },
+    "m13-office-penalty-cu": {
+      "shot": "close-up",
+      "location": "van-phong-ngay",
+      "background": "library/backgrounds/van-phong-ngay.png",
+      "blur": 5,
+      "camera": "dolly-zoom",
+      "lighting": "cold-office",
+      "atmosphere": "aura-cold",
+      "vignette": 0.28,
+      "transition": "none",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "nhech-mep",
+          "x": 0.58,
+          "y": 1.48,
+          "size": 1.28,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "id": "m13-hoso",
+          "file": "library/props/ho-so-hop-dong.png",
+          "z": 10,
+          "keyframes": [
+            {
+              "at": 0.1,
+              "x": 0.24,
+              "y": 0.86,
+              "size": 0.34,
+              "rotate": -10,
+              "opacity": 0
+            },
+            {
+              "at": 0.65,
+              "x": 0.24,
+              "y": 0.74,
+              "size": 0.38,
+              "rotate": -4,
+              "opacity": 1.0,
+              "ease": "back-out"
+            },
+            {
+              "at": 10.18,
+              "x": 0.24,
+              "y": 0.74,
+              "size": 0.38,
+              "rotate": -4,
+              "opacity": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    "m14-office-pout": {
+      "shot": "reaction",
+      "location": "van-phong-ngay",
+      "background": "library/backgrounds/van-phong-ngay.png",
+      "blur": 4,
+      "camera": "handheld",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "om-ho-so",
+          "expression": "phung-phiu",
+          "x": 0.5,
+          "y": 1.32,
+          "size": 1.12,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m15-office-standoff": {
+      "shot": "medium",
+      "location": "van-phong-ngay",
+      "background": "library/backgrounds/van-phong-ngay.png",
+      "blur": 2,
+      "camera": "static",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "om-ho-so",
+          "expression": "phung-phiu",
+          "x": 0.31,
+          "y": 1.0,
+          "size": 0.72,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "nhech-mep",
+          "x": 0.68,
+          "y": 1.0,
+          "size": 0.76,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ]
+    },
+    "m16-montage-typing": {
+      "shot": "medium",
+      "location": "khu-lam-viec",
+      "background": "library/backgrounds/khu-lam-viec.png",
+      "blur": 2,
+      "camera": "push-in",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "fade",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.13
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "ngoi-lam-viec",
+          "expression": "binh-thuong",
+          "x": 0.42,
+          "y": 0.96,
+          "size": 0.74,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ],
+      "transitionSeconds": 0.35,
+      "props": [
+        {
+          "id": "m16-laptop",
+          "file": "library/props/laptop-hop-dong.png",
+          "z": 10,
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.6,
+              "y": 0.74,
+              "size": 0.34,
+              "opacity": 1.0
+            },
+            {
+              "at": 5.32,
+              "x": 0.6,
+              "y": 0.74,
+              "size": 0.35,
+              "opacity": 1.0
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "keo-ghe",
+          "at": 0.1,
+          "volume": 0.5
+        },
+        {
+          "name": "go-ban-phim",
+          "at": 0.9,
+          "volume": 0.6
+        }
+      ]
+    },
+    "m17-montage-clock-docs": {
+      "shot": "insert",
+      "location": "khu-lam-viec",
+      "background": "library/backgrounds/khu-lam-viec.png",
+      "blur": 4,
+      "camera": "pan-right",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.12
+      },
+      "actors": [],
+      "safeZone": false,
+      "props": [
+        {
+          "id": "m17-clock",
+          "file": "library/props/dong-ho-van-phong.png",
+          "z": 8,
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.25,
+              "y": 0.34,
+              "size": 0.32,
+              "rotate": -4,
+              "opacity": 0.0
+            },
+            {
+              "at": 0.45,
+              "x": 0.27,
+              "y": 0.34,
+              "size": 0.34,
+              "rotate": 0,
+              "opacity": 1.0,
+              "ease": "back-out"
+            },
+            {
+              "at": 5.18,
+              "x": 0.29,
+              "y": 0.34,
+              "size": 0.35,
+              "rotate": 6,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "id": "m17-laptop",
+          "file": "library/props/laptop-hop-dong.png",
+          "z": 10,
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.65,
+              "y": 0.62,
+              "size": 0.46,
+              "opacity": 1.0
+            },
+            {
+              "at": 5.18,
+              "x": 0.63,
+              "y": 0.6,
+              "size": 0.49,
+              "opacity": 1.0,
+              "ease": "smooth"
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "dong-ho-tich-tac",
+          "at": 0.1,
+          "volume": 0.62,
+          "pan": -0.3
+        },
+        {
+          "name": "go-ban-phim",
+          "at": 1.2,
+          "volume": 0.58,
+          "pan": 0.2
+        },
+        {
+          "name": "lat-giay",
+          "at": 3.0,
+          "volume": 0.6
+        }
+      ]
+    },
+    "m18-montage-tired-watch": {
+      "shot": "wide",
+      "location": "khu-lam-viec",
+      "background": "library/backgrounds/khu-lam-viec.png",
+      "blur": 2,
+      "camera": "pull-out",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "ngoi-lam-viec",
+          "expression": "binh-thuong",
+          "x": 0.34,
+          "y": 0.96,
+          "size": 0.68,
+          "facing": "right",
+          "z": 6,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "tram-tu",
+          "x": 0.78,
+          "y": 0.9,
+          "size": 0.56,
+          "facing": "left",
+          "z": 3,
+          "enter": "none",
+          "blur": 2
+        }
+      ]
+    },
+    "m18b-ceo-silent-observe": {
+      "shot": "close-up",
+      "location": "khu-lam-viec",
+      "background": "library/backgrounds/khu-lam-viec.png",
+      "blur": 5,
+      "camera": "push-in",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "tram-tu",
+          "x": 0.52,
+          "y": 1.48,
+          "size": 1.3,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m19-insert-clause4-spot": {
+      "shot": "medium",
+      "location": "khu-lam-viec",
+      "background": "library/backgrounds/khu-lam-viec.png",
+      "blur": 3,
+      "camera": "push-in",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "tram-tu",
+          "x": 0.34,
+          "y": 1.06,
+          "size": 0.8,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "id": "m19-hoso",
+          "file": "library/props/hop-dong-danh-dau.png",
+          "z": 10,
+          "keyframes": [
+            {
+              "at": 0.1,
+              "x": 0.66,
+              "y": 0.72,
+              "size": 0.34,
+              "rotate": -6,
+              "opacity": 0
+            },
+            {
+              "at": 0.6,
+              "x": 0.64,
+              "y": 0.68,
+              "size": 0.38,
+              "rotate": 0,
+              "opacity": 1.0,
+              "ease": "back-out"
+            },
+            {
+              "at": 5.98,
+              "x": 0.64,
+              "y": 0.68,
+              "size": 0.4,
+              "rotate": 2,
+              "opacity": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    "m20-flag-sticky-note": {
+      "shot": "insert",
+      "location": "khu-lam-viec",
+      "background": "library/backgrounds/khu-lam-viec.png",
+      "blur": 5,
+      "camera": "push-in",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.11
+      },
+      "actors": [],
+      "safeZone": false,
+      "props": [
+        {
+          "id": "m20-hoso",
+          "file": "library/props/hop-dong-danh-dau.png",
+          "z": 8,
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.5,
+              "y": 0.55,
+              "size": 0.64,
+              "rotate": -4,
+              "opacity": 1.0
+            },
+            {
+              "at": 6.02,
+              "x": 0.5,
+              "y": 0.53,
+              "size": 0.7,
+              "rotate": 2,
+              "opacity": 1.0,
+              "ease": "smooth"
+            }
+          ]
+        },
+        {
+          "id": "m20-but",
+          "file": "library/props/but-ky-hop-dong.png",
+          "z": 10,
+          "keyframes": [
+            {
+              "at": 0.4,
+              "x": 0.7,
+              "y": 0.44,
+              "size": 0.24,
+              "rotate": -25,
+              "opacity": 0.0
+            },
+            {
+              "at": 1.1,
+              "x": 0.58,
+              "y": 0.52,
+              "size": 0.25,
+              "rotate": -15,
+              "opacity": 1.0,
+              "ease": "ease-out"
+            },
+            {
+              "at": 6.02,
+              "x": 0.62,
+              "y": 0.5,
+              "size": 0.25,
+              "rotate": -10,
+              "opacity": 1.0,
+              "ease": "smooth"
+            }
+          ]
+        }
+      ]
+    },
+    "m21-finish-work-breath": {
+      "shot": "medium",
+      "location": "khu-lam-viec",
+      "background": "library/backgrounds/khu-lam-viec.png",
+      "blur": 2,
+      "camera": "pull-out",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.5,
+          "y": 1.04,
+          "size": 0.78,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m22-rival-entrance": {
+      "shot": "wide",
+      "location": "van-phong-ngay",
+      "background": "library/backgrounds/van-phong-ngay.png",
+      "blur": 2,
+      "camera": "pan-right",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "fade",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "binh-thuong",
+          "x": 0.22,
+          "y": 0.95,
+          "size": 0.64,
+          "facing": "right",
+          "z": 4,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "lanh-lung",
+          "x": 0.52,
+          "y": 0.95,
+          "size": 0.68,
+          "facing": "left",
+          "z": 3,
+          "enter": "none"
+        },
+        {
+          "id": "thao-vy",
+          "pose": "dung",
+          "expression": "nhech-mep",
+          "x": 0.8,
+          "y": 0.95,
+          "size": 0.65,
+          "facing": "left",
+          "z": 5,
+          "enter": "slide"
+        }
+      ],
+      "transitionSeconds": 0.45,
+      "sfx": [
+        {
+          "name": "cua-mo",
+          "at": 0.05,
+          "volume": 0.58,
+          "pan": 0.55
+        },
+        {
+          "name": "buoc-chan",
+          "at": 0.55,
+          "volume": 0.48,
+          "pan": 0.45
+        }
+      ]
+    },
+    "m23-rival-propose-fire": {
+      "shot": "medium",
+      "location": "van-phong-ngay",
+      "background": "library/backgrounds/van-phong-ngay.png",
+      "blur": 3,
+      "camera": "push-in",
+      "lighting": "cold-office",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "gian",
+          "x": 0.25,
+          "y": 1.0,
+          "size": 0.7,
+          "facing": "right",
+          "z": 4,
+          "enter": "none"
+        },
+        {
+          "id": "thao-vy",
+          "pose": "dung",
+          "expression": "nhech-mep",
+          "x": 0.74,
+          "y": 1.0,
+          "size": 0.72,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m23b-rival-pressure": {
+      "shot": "close-up",
+      "location": "van-phong-ngay",
+      "background": "library/backgrounds/van-phong-ngay.png",
+      "blur": 5,
+      "camera": "push-in",
+      "lighting": "cold-office",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "thao-vy",
+          "pose": "dung",
+          "expression": "nhech-mep",
+          "x": 0.52,
+          "y": 1.48,
+          "size": 1.3,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m24-ha-my-rebut": {
+      "shot": "medium",
+      "location": "van-phong-ngay",
+      "background": "library/backgrounds/van-phong-ngay.png",
+      "blur": 3,
+      "camera": "push-in",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "gian",
+          "x": 0.3,
+          "y": 1.02,
+          "size": 0.74,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "tram-tu",
+          "x": 0.7,
+          "y": 1.0,
+          "size": 0.72,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ]
+    },
+    "m25-rival-snap": {
+      "shot": "close-up",
+      "location": "van-phong-ngay",
+      "background": "library/backgrounds/van-phong-ngay.png",
+      "blur": 5,
+      "camera": "handheld",
+      "lighting": "cold-office",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "thao-vy",
+          "pose": "dung",
+          "expression": "gian",
+          "x": 0.52,
+          "y": 1.48,
+          "size": 1.3,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m26-ceo-shutdown-cu": {
+      "shot": "close-up",
+      "location": "van-phong-ngay",
+      "background": "library/backgrounds/van-phong-ngay.png",
+      "blur": 6,
+      "camera": "dolly-zoom",
+      "lighting": "dramatic-rim",
+      "atmosphere": "aura-cold",
+      "vignette": 0.32,
+      "transition": "none",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "lanh-lung",
+          "x": 0.5,
+          "y": 1.52,
+          "size": 1.34,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m26b-ceo-assess": {
+      "shot": "medium",
+      "location": "van-phong-ngay",
+      "background": "library/backgrounds/van-phong-ngay.png",
+      "blur": 2,
+      "camera": "push-in",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "ngac-nhien",
+          "x": 0.28,
+          "y": 0.98,
+          "size": 0.7,
+          "facing": "right",
+          "z": 4,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "binh-thuong",
+          "x": 0.68,
+          "y": 0.98,
+          "size": 0.74,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m27-ceo-promote": {
+      "shot": "reveal",
+      "location": "van-phong-ngay",
+      "background": "library/backgrounds/van-phong-ngay.png",
+      "blur": 2,
+      "camera": "pull-out",
+      "lighting": "dramatic-rim",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "ngac-nhien",
+          "x": 0.23,
+          "y": 0.95,
+          "size": 0.65,
+          "facing": "right",
+          "z": 4,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "nhech-mep",
+          "x": 0.52,
+          "y": 0.95,
+          "size": 0.69,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "thao-vy",
+          "pose": "dung",
+          "expression": "ngac-nhien",
+          "x": 0.8,
+          "y": 0.95,
+          "size": 0.66,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ]
+    },
+    "m28-rival-shock": {
+      "shot": "reaction",
+      "location": "van-phong-ngay",
+      "background": "library/backgrounds/van-phong-ngay.png",
+      "blur": 4,
+      "camera": "handheld",
+      "lighting": "cold-office",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "thao-vy",
+          "pose": "dung",
+          "expression": "gian",
+          "x": 0.54,
+          "y": 1.36,
+          "size": 1.18,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m29-rival-glare-folder": {
+      "shot": "medium",
+      "location": "hanh-lang-thang-may",
+      "background": "library/backgrounds/hanh-lang-thang-may.png",
+      "blur": 2,
+      "camera": "pan-right",
+      "lighting": "cold-office",
+      "atmosphere": "dust",
+      "vignette": 0.28,
+      "transition": "none",
+      "ambience": {
+        "name": "room-hanh-lang",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "thao-vy",
+          "pose": "dung",
+          "expression": "nhech-mep",
+          "x": 0.66,
+          "y": 1.02,
+          "size": 0.76,
+          "facing": "left",
+          "z": 5,
+          "enter": "none",
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.62,
+              "y": 1.02,
+              "facing": "right"
+            },
+            {
+              "at": 2.4,
+              "x": 0.72,
+              "y": 1.02,
+              "facing": "left",
+              "ease": "smooth"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "m29-hoso-focus",
+          "file": "library/props/ho-so-hop-dong.png",
+          "z": 8,
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.26,
+              "y": 0.76,
+              "size": 0.28,
+              "opacity": 0.95
+            },
+            {
+              "at": 7.18,
+              "x": 0.26,
+              "y": 0.74,
+              "size": 0.32,
+              "opacity": 1.0,
+              "ease": "smooth"
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "buoc-chan",
+          "at": 0.4,
+          "volume": 0.48,
+          "pan": 0.2
+        },
+        {
+          "name": "buoc-chan",
+          "at": 1.1,
+          "volume": 0.45,
+          "pan": 0.45
+        }
+      ]
+    },
+    "m30-assistant-shock": {
+      "shot": "reaction",
+      "location": "van-phong-ngay",
+      "background": "library/backgrounds/van-phong-ngay.png",
+      "blur": 4,
+      "camera": "push-in",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "ngac-nhien",
+          "x": 0.48,
+          "y": 1.28,
+          "size": 1.06,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m31-office-comic-banter": {
+      "shot": "medium",
+      "location": "van-phong-ngay",
+      "background": "library/backgrounds/van-phong-ngay.png",
+      "blur": 2,
+      "camera": "static",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-van-phong",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "phung-phiu",
+          "x": 0.31,
+          "y": 1.0,
+          "size": 0.72,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "nhech-mep",
+          "x": 0.68,
+          "y": 1.0,
+          "size": 0.76,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ]
+    },
+    "m32-cafe-establish": {
+      "shot": "establishing",
+      "location": "quan-ca-phe",
+      "background": "library/backgrounds/quan-ca-phe.png",
+      "blur": 1,
+      "camera": "pan-right",
+      "lighting": "golden-hour",
+      "atmosphere": "petals",
+      "vignette": 0.18,
+      "transition": "fade",
+      "ambience": {
+        "name": "room-ca-phe",
+        "volume": 0.16
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "binh-thuong",
+          "x": 0.36,
+          "y": 0.96,
+          "size": 0.66,
+          "facing": "right",
+          "z": 5,
+          "enter": "fade"
+        }
+      ],
+      "transitionSeconds": 0.5,
+      "foreground": "library/backgrounds/quan-ca-phe-foreground.png",
+      "foregroundBlur": 3,
+      "foregroundOpacity": 0.86,
+      "sfx": [
+        {
+          "name": "tieng-chuong-cua",
+          "at": 0.25,
+          "volume": 0.58,
+          "pan": 0.35
+        }
+      ]
+    },
+    "m33-cafe-mutter": {
+      "shot": "medium",
+      "location": "quan-ca-phe",
+      "background": "library/backgrounds/quan-ca-phe.png",
+      "blur": 2,
+      "camera": "push-in",
+      "lighting": "golden-hour",
+      "atmosphere": "petals",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-ca-phe",
+        "volume": 0.16
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "phung-phiu",
+          "x": 0.38,
+          "y": 1.0,
+          "size": 0.74,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ],
+      "foreground": "library/backgrounds/quan-ca-phe-foreground.png",
+      "foregroundBlur": 3,
+      "foregroundOpacity": 0.86,
+      "props": [
+        {
+          "id": "m33-cup",
+          "file": "library/props/ly-ca-phe.png",
+          "z": 10,
+          "attachTo": {
+            "actor": "ha-my",
+            "anchor": "hand-front",
+            "offsetX": 0.04,
+            "offsetY": -0.02
+          },
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.45,
+              "y": 0.68,
+              "size": 0.16,
+              "rotate": -4,
+              "opacity": 1.0
+            },
+            {
+              "at": 4.58,
+              "x": 0.45,
+              "y": 0.68,
+              "size": 0.16,
+              "rotate": 4,
+              "opacity": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    "m34-cafe-ceo-reveal": {
+      "shot": "reveal",
+      "location": "quan-ca-phe",
+      "background": "library/backgrounds/quan-ca-phe.png",
+      "blur": 2,
+      "camera": "pull-out",
+      "lighting": "golden-hour",
+      "atmosphere": "petals",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-ca-phe",
+        "volume": 0.16
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "phung-phiu",
+          "x": 0.32,
+          "y": 0.98,
+          "size": 0.7,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "nhech-mep",
+          "x": 0.68,
+          "y": 0.98,
+          "size": 0.74,
+          "facing": "left",
+          "z": 4,
+          "enter": "slide",
+          "hidden": true
+        }
+      ],
+      "foreground": "library/backgrounds/quan-ca-phe-foreground.png",
+      "foregroundBlur": 3,
+      "foregroundOpacity": 0.86,
+      "props": [
+        {
+          "id": "m34-cup",
+          "file": "library/props/ly-ca-phe.png",
+          "z": 10,
+          "attachTo": {
+            "actor": "ha-my",
+            "anchor": "hand-front",
+            "offsetX": 0.04,
+            "offsetY": -0.02
+          },
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.44,
+              "y": 0.68,
+              "size": 0.15,
+              "opacity": 1.0
+            },
+            {
+              "at": 3.5,
+              "x": 0.44,
+              "y": 0.68,
+              "size": 0.15,
+              "opacity": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    "m35-cafe-panic": {
+      "shot": "reaction",
+      "location": "quan-ca-phe",
+      "background": "library/backgrounds/quan-ca-phe.png",
+      "blur": 4,
+      "camera": "handheld",
+      "lighting": "golden-hour",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-ca-phe",
+        "volume": 0.15
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "ngac-nhien",
+          "x": 0.46,
+          "y": 1.28,
+          "size": 1.08,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m35b-cafe-comic-excuse": {
+      "shot": "medium",
+      "location": "quan-ca-phe",
+      "background": "library/backgrounds/quan-ca-phe.png",
+      "blur": 2,
+      "camera": "static",
+      "lighting": "golden-hour",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-ca-phe",
+        "volume": 0.15
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "om-ho-so",
+          "expression": "so",
+          "x": 0.31,
+          "y": 1.0,
+          "size": 0.72,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "nhech-mep",
+          "x": 0.68,
+          "y": 1.0,
+          "size": 0.76,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ]
+    },
+    "m36-cafe-contract-insert": {
+      "shot": "medium",
+      "location": "quan-ca-phe",
+      "background": "library/backgrounds/quan-ca-phe.png",
+      "blur": 3,
+      "camera": "push-in",
+      "lighting": "golden-hour",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-ca-phe",
+        "volume": 0.15
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.26,
+          "y": 1.0,
+          "size": 0.72,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "cam-ho-so",
+          "expression": "binh-thuong",
+          "x": 0.74,
+          "y": 1.0,
+          "size": 0.76,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "id": "m36-hoso",
+          "file": "library/props/hop-dong-danh-dau.png",
+          "z": 12,
+          "keyframes": [
+            {
+              "at": 0.15,
+              "x": 0.5,
+              "y": 0.86,
+              "size": 0.26,
+              "rotate": -6,
+              "opacity": 0
+            },
+            {
+              "at": 0.75,
+              "x": 0.5,
+              "y": 0.74,
+              "size": 0.34,
+              "rotate": 0,
+              "opacity": 1.0,
+              "ease": "back-out"
+            },
+            {
+              "at": 10.98,
+              "x": 0.5,
+              "y": 0.74,
+              "size": 0.34,
+              "rotate": 2,
+              "opacity": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    "m37-cafe-praise-cu": {
+      "shot": "close-up",
+      "location": "quan-ca-phe",
+      "background": "library/backgrounds/quan-ca-phe.png",
+      "blur": 6,
+      "camera": "push-in",
+      "lighting": "golden-hour",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-ca-phe",
+        "volume": 0.14
+      },
+      "actors": [
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.5,
+          "y": 1.54,
+          "size": 1.36,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m38-cafe-postpone-sign": {
+      "shot": "medium",
+      "location": "quan-ca-phe",
+      "background": "library/backgrounds/quan-ca-phe.png",
+      "blur": 2,
+      "camera": "static",
+      "lighting": "golden-hour",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-ca-phe",
+        "volume": 0.15
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "binh-thuong",
+          "x": 0.31,
+          "y": 1.0,
+          "size": 0.72,
+          "facing": "right",
+          "z": 4,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "binh-thuong",
+          "x": 0.68,
+          "y": 1.0,
+          "size": 0.76,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m38b-cafe-natural-chat": {
+      "shot": "ots",
+      "location": "quan-ca-phe",
+      "background": "library/backgrounds/quan-ca-phe.png",
+      "blur": 3,
+      "camera": "push-in",
+      "lighting": "golden-hour",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-ca-phe",
+        "volume": 0.15
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.34,
+          "y": 1.2,
+          "size": 0.94,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "nhin-tu-sau",
+          "expression": "binh-thuong",
+          "x": 0.84,
+          "y": 1.66,
+          "size": 1.55,
+          "facing": "left",
+          "z": 20,
+          "enter": "none",
+          "blur": 6,
+          "parallax": 1.35
+        }
+      ]
+    },
+    "m39-cafe-blush-cu": {
+      "shot": "close-up",
+      "location": "quan-ca-phe",
+      "background": "library/backgrounds/quan-ca-phe.png",
+      "blur": 6,
+      "camera": "handheld",
+      "lighting": "golden-hour",
+      "atmosphere": "dust",
+      "vignette": 0.18,
+      "transition": "none",
+      "ambience": {
+        "name": "room-ca-phe",
+        "volume": 0.14
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "do-mat",
+          "x": 0.5,
+          "y": 1.48,
+          "size": 1.3,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m40-cafe-smile-moment": {
+      "shot": "close-up",
+      "location": "quan-ca-phe",
+      "background": "library/backgrounds/quan-ca-phe.png",
+      "blur": 6,
+      "camera": "push-in",
+      "lighting": "golden-hour",
+      "atmosphere": "petals",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-ca-phe",
+        "volume": 0.14
+      },
+      "actors": [
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "vui",
+          "x": 0.5,
+          "y": 1.54,
+          "size": 1.36,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m41-cafe-departure": {
+      "shot": "wide",
+      "location": "quan-ca-phe",
+      "background": "library/backgrounds/quan-ca-phe.png",
+      "blur": 2,
+      "camera": "pan-right",
+      "lighting": "golden-hour",
+      "atmosphere": "petals",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-ca-phe",
+        "volume": 0.16
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "do-mat",
+          "x": 0.32,
+          "y": 0.95,
+          "size": 0.66,
+          "facing": "right",
+          "z": 4,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.64,
+          "y": 0.95,
+          "size": 0.7,
+          "facing": "right",
+          "z": 5,
+          "enter": "none",
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.64,
+              "y": 0.95,
+              "facing": "left",
+              "opacity": 1.0
+            },
+            {
+              "at": 0.65,
+              "x": 0.66,
+              "y": 0.95,
+              "facing": "right",
+              "opacity": 1.0
+            },
+            {
+              "at": 3.5,
+              "x": 1.08,
+              "y": 0.95,
+              "facing": "right",
+              "opacity": 0.0,
+              "ease": "smooth"
+            }
+          ]
+        }
+      ],
+      "foreground": "library/backgrounds/quan-ca-phe-foreground.png",
+      "foregroundBlur": 3,
+      "foregroundOpacity": 0.86,
+      "props": [
+        {
+          "id": "m41-cup",
+          "file": "library/props/ly-ca-phe.png",
+          "z": 10,
+          "attachTo": {
+            "actor": "minh-luan",
+            "anchor": "hand-front",
+            "offsetX": 0.04,
+            "offsetY": -0.02
+          },
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.65,
+              "y": 0.68,
+              "size": 0.15,
+              "opacity": 1.0
+            },
+            {
+              "at": 4.2,
+              "x": 0.98,
+              "y": 0.68,
+              "size": 0.15,
+              "opacity": 0.0
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "buoc-chan",
+          "at": 1.1,
+          "volume": 0.45,
+          "pan": 0.25
+        },
+        {
+          "name": "buoc-chan",
+          "at": 1.7,
+          "volume": 0.42,
+          "pan": 0.45
+        },
+        {
+          "name": "tieng-chuong-cua",
+          "at": 2.9,
+          "volume": 0.52,
+          "pan": 0.65
+        }
+      ]
+    },
+    "m42-night-overtime": {
+      "shot": "establishing",
+      "location": "van-phong-dem",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 2,
+      "camera": "push-in",
+      "lighting": "night-city",
+      "atmosphere": "bokeh",
+      "vignette": 0.26,
+      "transition": "fade",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "ngoi-lam-viec",
+          "expression": "binh-thuong",
+          "x": 0.44,
+          "y": 0.98,
+          "size": 0.72,
+          "facing": "right",
+          "z": 5,
+          "enter": "fade"
+        }
+      ],
+      "transitionSeconds": 0.55,
+      "sfx": [
+        {
+          "name": "lat-giay",
+          "at": 2.1,
+          "volume": 0.55
+        },
+        {
+          "name": "tieng-suyt",
+          "at": 3.5,
+          "volume": 0.7
+        }
+      ]
+    },
+    "m43-night-papercut": {
+      "shot": "close-up",
+      "location": "van-phong-dem",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 5,
+      "camera": "handheld",
+      "lighting": "night-city",
+      "atmosphere": "bokeh",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "om-ho-so",
+          "expression": "phung-phiu",
+          "x": 0.48,
+          "y": 1.38,
+          "size": 1.18,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m44-night-tray-place": {
+      "shot": "medium",
+      "location": "van-phong-dem",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 3,
+      "camera": "push-in",
+      "lighting": "night-city",
+      "atmosphere": "bokeh",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "ngac-nhien",
+          "x": 0.28,
+          "y": 1.0,
+          "size": 0.72,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "binh-thuong",
+          "x": 0.72,
+          "y": 1.0,
+          "size": 0.76,
+          "facing": "left",
+          "z": 4,
+          "enter": "slide"
+        }
+      ],
+      "props": [
+        {
+          "id": "m44-tray",
+          "file": "library/props/ca-cao-banh-dau.png",
+          "z": 12,
+          "keyframes": [
+            {
+              "at": 0.2,
+              "x": 0.62,
+              "y": 0.68,
+              "size": 0.24,
+              "rotate": -6,
+              "opacity": 0.0
+            },
+            {
+              "at": 1.1,
+              "x": 0.5,
+              "y": 0.78,
+              "size": 0.3,
+              "rotate": 0,
+              "opacity": 1.0,
+              "ease": "back-out"
+            },
+            {
+              "at": 4.88,
+              "x": 0.5,
+              "y": 0.78,
+              "size": 0.3,
+              "rotate": 0,
+              "opacity": 1.0
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "dat-ly",
+          "at": 1.1,
+          "volume": 0.72,
+          "pan": 0.05
+        }
+      ]
+    },
+    "m45-night-tray-insert": {
+      "shot": "insert",
+      "location": "van-phong-dem",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 6,
+      "camera": "push-in",
+      "lighting": "night-city",
+      "atmosphere": "bokeh",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.1
+      },
+      "actors": [],
+      "safeZone": false,
+      "props": [
+        {
+          "id": "m45-tray-cu",
+          "file": "library/props/ca-cao-banh-dau.png",
+          "z": 10,
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.5,
+              "y": 0.54,
+              "size": 0.66,
+              "rotate": -2,
+              "opacity": 1.0
+            },
+            {
+              "at": 5.05,
+              "x": 0.5,
+              "y": 0.52,
+              "size": 0.72,
+              "rotate": 1,
+              "opacity": 1.0,
+              "ease": "smooth"
+            }
+          ]
+        }
+      ]
+    },
+    "m46-night-blush-ceo": {
+      "shot": "medium",
+      "location": "van-phong-dem",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 3,
+      "camera": "push-in",
+      "lighting": "night-city",
+      "atmosphere": "bokeh",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.3,
+          "y": 1.02,
+          "size": 0.74,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "do-mat",
+          "x": 0.69,
+          "y": 1.02,
+          "size": 0.78,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "id": "m46-tray",
+          "file": "library/props/ca-cao-banh-dau.png",
+          "z": 10,
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.5,
+              "y": 0.85,
+              "size": 0.22,
+              "opacity": 0.95
+            },
+            {
+              "at": 10.45,
+              "x": 0.5,
+              "y": 0.85,
+              "size": 0.22,
+              "opacity": 0.95
+            }
+          ]
+        }
+      ]
+    },
+    "m47-night-warmth": {
+      "shot": "ots",
+      "location": "van-phong-dem",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 4,
+      "camera": "push-in",
+      "lighting": "night-city",
+      "atmosphere": "bokeh",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.34,
+          "y": 1.2,
+          "size": 0.94,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "nhin-tu-sau",
+          "expression": "binh-thuong",
+          "x": 0.84,
+          "y": 1.66,
+          "size": 1.55,
+          "facing": "left",
+          "z": 20,
+          "enter": "none",
+          "blur": 6,
+          "parallax": 1.35
+        }
+      ],
+      "sfx": [
+        {
+          "name": "cua-bat-tung",
+          "at": 8.65,
+          "volume": 0.9,
+          "pan": 0.45
+        }
+      ],
+      "shakes": [
+        {
+          "at": 8.65,
+          "strength": "strong"
+        }
+      ]
+    },
+    "m48-night-burst-reveal": {
+      "shot": "wide",
+      "location": "van-phong-dem",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 2,
+      "camera": "handheld",
+      "lighting": "dramatic-rim",
+      "atmosphere": "aura-dark",
+      "vignette": 0.34,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "ngac-nhien",
+          "x": 0.24,
+          "y": 0.95,
+          "size": 0.65,
+          "facing": "right",
+          "z": 4,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "lanh-lung",
+          "x": 0.5,
+          "y": 0.95,
+          "size": 0.69,
+          "facing": "left",
+          "z": 3,
+          "enter": "none"
+        },
+        {
+          "id": "thao-vy",
+          "pose": "dung",
+          "expression": "nhech-mep",
+          "x": 0.8,
+          "y": 0.95,
+          "size": 0.66,
+          "facing": "left",
+          "z": 5,
+          "enter": "slide"
+        }
+      ],
+      "impacts": [
+        {
+          "at": 0.05,
+          "frames": 2,
+          "style": "flash"
+        }
+      ]
+    },
+    "m49-ceo-calm-truth": {
+      "shot": "close-up",
+      "location": "van-phong-dem",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 5,
+      "camera": "dolly-zoom",
+      "lighting": "spotlight",
+      "atmosphere": "bokeh",
+      "vignette": 0.3,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.1
+      },
+      "actors": [
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "lanh-lung",
+          "x": 0.5,
+          "y": 1.52,
+          "size": 1.34,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m50-ha-my-stunned": {
+      "shot": "reaction",
+      "location": "van-phong-dem",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 5,
+      "camera": "push-in",
+      "lighting": "night-city",
+      "atmosphere": "bokeh",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.1
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "ngac-nhien",
+          "x": 0.48,
+          "y": 1.4,
+          "size": 1.22,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m50b-rival-disbelief": {
+      "shot": "reaction",
+      "location": "van-phong-dem",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 5,
+      "camera": "push-in",
+      "lighting": "cold-office",
+      "atmosphere": "bokeh",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.1
+      },
+      "actors": [
+        {
+          "id": "thao-vy",
+          "pose": "dung",
+          "expression": "ngac-nhien",
+          "x": 0.52,
+          "y": 1.4,
+          "size": 1.22,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m51-legal-phone-alert": {
+      "shot": "insert",
+      "location": "van-phong-dem",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 5,
+      "camera": "push-in",
+      "lighting": "cold-office",
+      "atmosphere": "aura-dark",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.1
+      },
+      "actors": [],
+      "safeZone": false,
+      "props": [
+        {
+          "id": "m51-phone",
+          "file": "library/props/dien-thoai-thong-bao.png",
+          "z": 10,
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.5,
+              "y": 0.54,
+              "size": 0.52,
+              "rotate": -4,
+              "opacity": 1.0
+            },
+            {
+              "at": 0.35,
+              "x": 0.51,
+              "y": 0.54,
+              "size": 0.54,
+              "rotate": 4,
+              "opacity": 1.0
+            },
+            {
+              "at": 0.7,
+              "x": 0.49,
+              "y": 0.54,
+              "size": 0.54,
+              "rotate": -4,
+              "opacity": 1.0
+            },
+            {
+              "at": 5.58,
+              "x": 0.5,
+              "y": 0.53,
+              "size": 0.56,
+              "rotate": 0,
+              "opacity": 1.0,
+              "ease": "smooth"
+            }
+          ]
+        }
+      ]
+    },
+    "m52-tamper-shock": {
+      "shot": "close-up",
+      "location": "van-phong-dem",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 5,
+      "camera": "dolly-zoom",
+      "lighting": "dramatic-rim",
+      "atmosphere": "aura-cold",
+      "vignette": 0.34,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.1
+      },
+      "actors": [
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "gian",
+          "x": 0.5,
+          "y": 1.54,
+          "size": 1.36,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m53-rival-accuse-tamper": {
+      "shot": "medium",
+      "location": "van-phong-dem",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 3,
+      "camera": "push-in",
+      "lighting": "dramatic-rim",
+      "atmosphere": "aura-dark",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "ngac-nhien",
+          "x": 0.28,
+          "y": 1.0,
+          "size": 0.72,
+          "facing": "right",
+          "z": 4,
+          "enter": "none"
+        },
+        {
+          "id": "thao-vy",
+          "pose": "dung",
+          "expression": "gian",
+          "x": 0.72,
+          "y": 1.0,
+          "size": 0.74,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m54-ha-my-cornered": {
+      "shot": "close-up",
+      "location": "van-phong-dem",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 5,
+      "camera": "handheld",
+      "lighting": "cold-office",
+      "atmosphere": "bokeh",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.1
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "ngac-nhien",
+          "x": 0.48,
+          "y": 1.38,
+          "size": 1.2,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m55-ceo-fair-judge": {
+      "shot": "wide",
+      "location": "van-phong-dem",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 2,
+      "camera": "push-in",
+      "lighting": "cold-office",
+      "atmosphere": "bokeh",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "tram-tu",
+          "x": 0.23,
+          "y": 0.95,
+          "size": 0.65,
+          "facing": "right",
+          "z": 4,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "lanh-lung",
+          "x": 0.51,
+          "y": 0.95,
+          "size": 0.69,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "thao-vy",
+          "pose": "dung",
+          "expression": "lo-lang",
+          "x": 0.79,
+          "y": 0.95,
+          "size": 0.66,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ]
+    },
+    "m56-ha-my-recall-clue": {
+      "shot": "close-up",
+      "location": "van-phong-dem",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 5,
+      "camera": "push-in",
+      "lighting": "spotlight",
+      "atmosphere": "bokeh",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.1
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "tram-tu",
+          "x": 0.48,
+          "y": 1.44,
+          "size": 1.26,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m57-inv-montage-docs": {
+      "shot": "medium",
+      "location": "khu-lam-viec",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 2,
+      "camera": "track-right",
+      "lighting": "night-city",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "fade",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "ngoi-lam-viec",
+          "expression": "binh-thuong",
+          "x": 0.36,
+          "y": 0.98,
+          "size": 0.74,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ],
+      "transitionSeconds": 0.35,
+      "props": [
+        {
+          "id": "m57-hoso",
+          "file": "library/props/hop-dong-danh-dau.png",
+          "z": 10,
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.66,
+              "y": 0.72,
+              "size": 0.36,
+              "rotate": -6,
+              "opacity": 1.0
+            },
+            {
+              "at": 6.52,
+              "x": 0.62,
+              "y": 0.68,
+              "size": 0.4,
+              "rotate": 2,
+              "opacity": 1.0,
+              "ease": "smooth"
+            }
+          ]
+        }
+      ]
+    },
+    "m57b-inv-mismatch-detail": {
+      "shot": "insert",
+      "location": "khu-lam-viec",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 5,
+      "camera": "push-in",
+      "lighting": "night-city",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.1
+      },
+      "actors": [],
+      "safeZone": false,
+      "props": [
+        {
+          "id": "m57b-orig",
+          "file": "library/props/hop-dong-danh-dau.png",
+          "z": 8,
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.32,
+              "y": 0.56,
+              "size": 0.52,
+              "rotate": -6,
+              "opacity": 1.0
+            },
+            {
+              "at": 7.38,
+              "x": 0.34,
+              "y": 0.54,
+              "size": 0.55,
+              "rotate": -4,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "id": "m57b-alt",
+          "file": "library/props/ho-so-hop-dong.png",
+          "z": 9,
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.68,
+              "y": 0.56,
+              "size": 0.52,
+              "rotate": 6,
+              "opacity": 1.0
+            },
+            {
+              "at": 7.38,
+              "x": 0.66,
+              "y": 0.54,
+              "size": 0.55,
+              "rotate": 4,
+              "opacity": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    "m58-inv-montage-screen": {
+      "shot": "insert",
+      "location": "khu-lam-viec",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 5,
+      "camera": "push-in",
+      "lighting": "night-city",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.1
+      },
+      "actors": [],
+      "safeZone": false,
+      "props": [
+        {
+          "id": "m58-laptop",
+          "file": "library/props/laptop-hop-dong.png",
+          "z": 10,
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.5,
+              "y": 0.55,
+              "size": 0.68,
+              "opacity": 1.0
+            },
+            {
+              "at": 6.88,
+              "x": 0.5,
+              "y": 0.52,
+              "size": 0.76,
+              "opacity": 1.0,
+              "ease": "smooth"
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "go-ban-phim",
+          "at": 0.1,
+          "volume": 0.5
+        }
+      ]
+    },
+    "m59-inv-montage-clock": {
+      "shot": "insert",
+      "location": "khu-lam-viec",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 5,
+      "camera": "static",
+      "lighting": "night-city",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.1
+      },
+      "actors": [],
+      "safeZone": false,
+      "props": [
+        {
+          "id": "m59-clock",
+          "file": "library/props/dong-ho-van-phong.png",
+          "z": 10,
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.5,
+              "y": 0.5,
+              "size": 0.52,
+              "rotate": 0,
+              "opacity": 1.0
+            },
+            {
+              "at": 6.35,
+              "x": 0.5,
+              "y": 0.5,
+              "size": 0.58,
+              "rotate": 4,
+              "opacity": 1.0,
+              "ease": "smooth"
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "dong-ho-tich-tac",
+          "at": 0.1,
+          "volume": 0.68
+        }
+      ]
+    },
+    "m60-inv-minh-luan-listen": {
+      "shot": "medium",
+      "location": "van-phong-dem",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 3,
+      "camera": "push-in",
+      "lighting": "night-city",
+      "atmosphere": "bokeh",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "tram-tu",
+          "x": 0.31,
+          "y": 1.0,
+          "size": 0.72,
+          "facing": "right",
+          "z": 4,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "tram-tu",
+          "x": 0.68,
+          "y": 1.0,
+          "size": 0.76,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m61-inv-rival-nervous": {
+      "shot": "medium",
+      "location": "hanh-lang-thang-may",
+      "background": "library/backgrounds/hanh-lang-thang-may.png",
+      "blur": 3,
+      "camera": "handheld",
+      "lighting": "night-city",
+      "atmosphere": "aura-dark",
+      "vignette": 0.32,
+      "transition": "none",
+      "ambience": {
+        "name": "room-hanh-lang",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "thao-vy",
+          "pose": "dung",
+          "expression": "lo-lang",
+          "x": 0.54,
+          "y": 1.06,
+          "size": 0.8,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "id": "m61-phone",
+          "file": "library/props/dien-thoai-thong-bao.png",
+          "z": 10,
+          "attachTo": {
+            "actor": "thao-vy",
+            "anchor": "hand-front",
+            "offsetX": 0.03,
+            "offsetY": -0.02
+          },
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.56,
+              "y": 0.68,
+              "size": 0.14,
+              "opacity": 1.0
+            },
+            {
+              "at": 6.35,
+              "x": 0.56,
+              "y": 0.68,
+              "size": 0.14,
+              "opacity": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    "m61b-inv-rival-whisper": {
+      "shot": "close-up",
+      "location": "hanh-lang-thang-may",
+      "background": "library/backgrounds/hanh-lang-thang-may.png",
+      "blur": 5,
+      "camera": "push-in",
+      "lighting": "night-city",
+      "atmosphere": "aura-dark",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-hanh-lang",
+        "volume": 0.1
+      },
+      "actors": [
+        {
+          "id": "thao-vy",
+          "pose": "dung",
+          "expression": "lo-lang",
+          "x": 0.52,
+          "y": 1.48,
+          "size": 1.3,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m62-inv-ha-my-think": {
+      "shot": "close-up",
+      "location": "khu-lam-viec",
+      "background": "library/backgrounds/van-phong-dem.png",
+      "blur": 5,
+      "camera": "push-in",
+      "lighting": "night-city",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.1
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "tram-tu",
+          "x": 0.48,
+          "y": 1.44,
+          "size": 1.26,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m63-inv-aha-resolve": {
+      "shot": "close-up",
+      "location": "khu-lam-viec",
+      "background": "library/backgrounds/khu-lam-viec.png",
+      "blur": 5,
+      "camera": "dolly-zoom",
+      "lighting": "spotlight",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-dem",
+        "volume": 0.1
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.5,
+          "y": 1.46,
+          "size": 1.28,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m64-boardroom-establish": {
+      "shot": "establishing",
+      "location": "phong-hop",
+      "background": "library/backgrounds/phong-hop.png",
+      "blur": 1,
+      "camera": "reveal-up",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "fade",
+      "ambience": {
+        "name": "room-phong-hop",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "lanh-lung",
+          "x": 0.52,
+          "y": 0.94,
+          "size": 0.64,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        },
+        {
+          "id": "thao-vy",
+          "pose": "dung",
+          "expression": "nhech-mep",
+          "x": 0.78,
+          "y": 0.95,
+          "size": 0.65,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ],
+      "transitionSeconds": 0.55,
+      "sfx": [
+        {
+          "name": "keo-ghe",
+          "at": 0.9,
+          "volume": 0.45,
+          "pan": -0.3
+        }
+      ]
+    },
+    "m65-boardroom-rival-attack": {
+      "shot": "medium",
+      "location": "phong-hop",
+      "background": "library/backgrounds/phong-hop.png",
+      "blur": 3,
+      "camera": "push-in",
+      "lighting": "cold-office",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-phong-hop",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "tram-tu",
+          "x": 0.34,
+          "y": 0.98,
+          "size": 0.7,
+          "facing": "right",
+          "z": 4,
+          "enter": "none"
+        },
+        {
+          "id": "thao-vy",
+          "pose": "dung",
+          "expression": "nhech-mep",
+          "x": 0.68,
+          "y": 1.0,
+          "size": 0.74,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m66-boardroom-ha-my-enter": {
+      "shot": "wide",
+      "location": "phong-hop",
+      "background": "library/backgrounds/phong-hop.png",
+      "blur": 2,
+      "camera": "pan-left",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-phong-hop",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "om-ho-so",
+          "expression": "binh-thuong",
+          "x": 0.22,
+          "y": 0.95,
+          "size": 0.66,
+          "facing": "right",
+          "z": 5,
+          "enter": "slide"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "binh-thuong",
+          "x": 0.52,
+          "y": 0.95,
+          "size": 0.68,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        },
+        {
+          "id": "thao-vy",
+          "pose": "dung",
+          "expression": "nhech-mep",
+          "x": 0.8,
+          "y": 0.95,
+          "size": 0.66,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "buoc-chan",
+          "at": 0.8,
+          "volume": 0.48,
+          "pan": -0.45
+        },
+        {
+          "name": "buoc-chan",
+          "at": 1.4,
+          "volume": 0.48,
+          "pan": -0.3
+        }
+      ]
+    },
+    "m67-boardroom-ev1-draft": {
+      "shot": "medium",
+      "location": "phong-hop",
+      "background": "library/backgrounds/phong-hop.png",
+      "blur": 3,
+      "camera": "push-in",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-phong-hop",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "binh-thuong",
+          "x": 0.34,
+          "y": 1.04,
+          "size": 0.78,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "id": "m67-orig",
+          "file": "library/props/hop-dong-danh-dau.png",
+          "z": 10,
+          "keyframes": [
+            {
+              "at": 0.2,
+              "x": 0.66,
+              "y": 0.74,
+              "size": 0.32,
+              "opacity": 0.0
+            },
+            {
+              "at": 0.8,
+              "x": 0.64,
+              "y": 0.7,
+              "size": 0.36,
+              "opacity": 1.0,
+              "ease": "back-out"
+            },
+            {
+              "at": 8.15,
+              "x": 0.64,
+              "y": 0.7,
+              "size": 0.36,
+              "opacity": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    "m68-boardroom-ev2-altered": {
+      "shot": "insert",
+      "location": "phong-hop",
+      "background": "library/backgrounds/phong-hop.png",
+      "blur": 5,
+      "camera": "push-in",
+      "lighting": "cold-office",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-phong-hop",
+        "volume": 0.1
+      },
+      "actors": [],
+      "safeZone": false,
+      "props": [
+        {
+          "id": "m68-laptop",
+          "file": "library/props/laptop-hop-dong.png",
+          "z": 10,
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.5,
+              "y": 0.54,
+              "size": 0.66,
+              "opacity": 1.0
+            },
+            {
+              "at": 6.02,
+              "x": 0.5,
+              "y": 0.52,
+              "size": 0.74,
+              "opacity": 1.0,
+              "ease": "smooth"
+            }
+          ]
+        }
+      ]
+    },
+    "m69-boardroom-ev3-time": {
+      "shot": "medium",
+      "location": "phong-hop",
+      "background": "library/backgrounds/phong-hop.png",
+      "blur": 3,
+      "camera": "push-in",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-phong-hop",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.3,
+          "y": 1.0,
+          "size": 0.74,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "binh-thuong",
+          "x": 0.7,
+          "y": 1.0,
+          "size": 0.74,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ]
+    },
+    "m69b-boardroom-receipt-proof": {
+      "shot": "close-up",
+      "location": "phong-hop",
+      "background": "library/backgrounds/phong-hop.png",
+      "blur": 5,
+      "camera": "push-in",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-phong-hop",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "binh-thuong",
+          "x": 0.48,
+          "y": 1.42,
+          "size": 1.22,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m70-boardroom-rival-panic": {
+      "shot": "reaction",
+      "location": "phong-hop",
+      "background": "library/backgrounds/phong-hop.png",
+      "blur": 5,
+      "camera": "handheld",
+      "lighting": "cold-office",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-phong-hop",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "thao-vy",
+          "pose": "dung",
+          "expression": "lo-lang",
+          "x": 0.52,
+          "y": 1.42,
+          "size": 1.24,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m71-boardroom-ev4-legal": {
+      "shot": "close-up",
+      "location": "phong-hop",
+      "background": "library/backgrounds/phong-hop.png",
+      "blur": 6,
+      "camera": "dolly-zoom",
+      "lighting": "dramatic-rim",
+      "atmosphere": "aura-cold",
+      "vignette": 0.32,
+      "transition": "none",
+      "ambience": {
+        "name": "room-phong-hop",
+        "volume": 0.1
+      },
+      "actors": [
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "lanh-lung",
+          "x": 0.5,
+          "y": 1.52,
+          "size": 1.34,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m72-boardroom-truth-exposed": {
+      "shot": "wide",
+      "location": "phong-hop",
+      "background": "library/backgrounds/phong-hop.png",
+      "blur": 2,
+      "camera": "pull-out",
+      "lighting": "dramatic-rim",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-phong-hop",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "binh-thuong",
+          "x": 0.22,
+          "y": 0.95,
+          "size": 0.65,
+          "facing": "right",
+          "z": 4,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "lanh-lung",
+          "x": 0.5,
+          "y": 0.95,
+          "size": 0.69,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "thao-vy",
+          "pose": "dung",
+          "expression": "lo-lang",
+          "x": 0.8,
+          "y": 0.95,
+          "size": 0.66,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ]
+    },
+    "m73-boardroom-rival-defeat": {
+      "shot": "close-up",
+      "location": "phong-hop",
+      "background": "library/backgrounds/phong-hop.png",
+      "blur": 5,
+      "camera": "handheld",
+      "lighting": "cold-office",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-phong-hop",
+        "volume": 0.1
+      },
+      "actors": [
+        {
+          "id": "thao-vy",
+          "pose": "dung",
+          "expression": "ngac-nhien",
+          "x": 0.52,
+          "y": 1.44,
+          "size": 1.24,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m74-boardroom-ceo-verdict": {
+      "shot": "medium",
+      "location": "phong-hop",
+      "background": "library/backgrounds/phong-hop.png",
+      "blur": 2,
+      "camera": "static",
+      "lighting": "cold-office",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-phong-hop",
+        "volume": 0.11
+      },
+      "actors": [
+        {
+          "id": "minh-luan",
+          "pose": "khoanh-tay",
+          "expression": "lanh-lung",
+          "x": 0.44,
+          "y": 1.0,
+          "size": 0.76,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "thao-vy",
+          "pose": "dung",
+          "expression": "ngac-nhien",
+          "x": 0.78,
+          "y": 1.0,
+          "size": 0.7,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ]
+    },
+    "m75-boardroom-recognition": {
+      "shot": "medium",
+      "location": "phong-hop",
+      "background": "library/backgrounds/phong-hop.png",
+      "blur": 2,
+      "camera": "push-in",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-phong-hop",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.3,
+          "y": 1.0,
+          "size": 0.74,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.68,
+          "y": 1.0,
+          "size": 0.76,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ]
+    },
+    "m75b-boardroom-ha-my-proud": {
+      "shot": "close-up",
+      "location": "phong-hop",
+      "background": "library/backgrounds/phong-hop.png",
+      "blur": 5,
+      "camera": "push-in",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-phong-hop",
+        "volume": 0.12
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.48,
+          "y": 1.44,
+          "size": 1.24,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m76-boardroom-signing": {
+      "shot": "insert",
+      "location": "phong-hop",
+      "background": "library/backgrounds/phong-hop.png",
+      "blur": 5,
+      "camera": "push-in",
+      "lighting": "morning-sun",
+      "atmosphere": "dust",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-phong-hop",
+        "volume": 0.12
+      },
+      "actors": [],
+      "safeZone": false,
+      "props": [
+        {
+          "id": "m76-hoso",
+          "file": "library/props/ho-so-hop-dong.png",
+          "z": 8,
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.48,
+              "y": 0.56,
+              "size": 0.62,
+              "rotate": -3,
+              "opacity": 1.0
+            },
+            {
+              "at": 7.22,
+              "x": 0.48,
+              "y": 0.54,
+              "size": 0.68,
+              "rotate": 0,
+              "opacity": 1.0,
+              "ease": "smooth"
+            }
+          ]
+        },
+        {
+          "id": "m76-but",
+          "file": "library/props/but-ky-hop-dong.png",
+          "z": 10,
+          "keyframes": [
+            {
+              "at": 0.3,
+              "x": 0.66,
+              "y": 0.48,
+              "size": 0.28,
+              "rotate": -20,
+              "opacity": 0.0
+            },
+            {
+              "at": 0.9,
+              "x": 0.56,
+              "y": 0.56,
+              "size": 0.28,
+              "rotate": -12,
+              "opacity": 1.0,
+              "ease": "ease-out"
+            },
+            {
+              "at": 2.4,
+              "x": 0.62,
+              "y": 0.54,
+              "size": 0.28,
+              "rotate": -5,
+              "opacity": 1.0,
+              "ease": "smooth"
+            },
+            {
+              "at": 7.22,
+              "x": 0.66,
+              "y": 0.5,
+              "size": 0.28,
+              "rotate": 0,
+              "opacity": 0.95
+            }
+          ]
+        }
+      ]
+    },
+    "m77-rooftop-establish": {
+      "shot": "establishing",
+      "location": "san-thuong",
+      "background": "library/backgrounds/san-thuong.png",
+      "blur": 1,
+      "camera": "reveal-up",
+      "lighting": "golden-hour",
+      "atmosphere": "petals",
+      "vignette": 0.16,
+      "transition": "fade",
+      "ambience": {
+        "name": "room-san-thuong",
+        "volume": 0.15
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "tram-tu",
+          "x": 0.34,
+          "y": 0.96,
+          "size": 0.68,
+          "facing": "right",
+          "z": 4,
+          "enter": "fade"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "binh-thuong",
+          "x": 0.72,
+          "y": 0.96,
+          "size": 0.72,
+          "facing": "left",
+          "z": 5,
+          "enter": "slide"
+        }
+      ],
+      "transitionSeconds": 0.65,
+      "sfx": [
+        {
+          "name": "buoc-chan",
+          "at": 4.2,
+          "volume": 0.42,
+          "pan": 0.45
+        },
+        {
+          "name": "buoc-chan",
+          "at": 4.8,
+          "volume": 0.45,
+          "pan": 0.3
+        }
+      ]
+    },
+    "m78-rooftop-ask-fiance": {
+      "shot": "medium",
+      "location": "san-thuong",
+      "background": "library/backgrounds/san-thuong.png",
+      "blur": 2,
+      "camera": "push-in",
+      "lighting": "golden-hour",
+      "atmosphere": "petals",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-san-thuong",
+        "volume": 0.15
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "tram-tu",
+          "x": 0.32,
+          "y": 1.0,
+          "size": 0.74,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "binh-thuong",
+          "x": 0.68,
+          "y": 1.0,
+          "size": 0.76,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ]
+    },
+    "m79-rooftop-ceo-admit": {
+      "shot": "ots",
+      "location": "san-thuong",
+      "background": "library/backgrounds/san-thuong.png",
+      "blur": 3,
+      "camera": "push-in",
+      "lighting": "golden-hour",
+      "atmosphere": "petals",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-san-thuong",
+        "volume": 0.14
+      },
+      "actors": [
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "binh-thuong",
+          "x": 0.66,
+          "y": 1.2,
+          "size": 0.96,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "tram-tu",
+          "x": 0.18,
+          "y": 1.62,
+          "size": 1.48,
+          "facing": "right",
+          "z": 20,
+          "enter": "none",
+          "blur": 6,
+          "parallax": 1.35
+        }
+      ]
+    },
+    "m79b-rooftop-ceo-honest": {
+      "shot": "close-up",
+      "location": "san-thuong",
+      "background": "library/backgrounds/san-thuong.png",
+      "blur": 5,
+      "camera": "push-in",
+      "lighting": "golden-hour",
+      "atmosphere": "petals",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-san-thuong",
+        "volume": 0.14
+      },
+      "actors": [
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.52,
+          "y": 1.48,
+          "size": 1.32,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m80-rooftop-ha-my-stance": {
+      "shot": "close-up",
+      "location": "san-thuong",
+      "background": "library/backgrounds/san-thuong.png",
+      "blur": 5,
+      "camera": "push-in",
+      "lighting": "golden-hour",
+      "atmosphere": "petals",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-san-thuong",
+        "volume": 0.14
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "binh-thuong",
+          "x": 0.48,
+          "y": 1.44,
+          "size": 1.24,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m81-rooftop-ceo-smile-cu": {
+      "shot": "extreme-close-up",
+      "location": "san-thuong",
+      "background": "library/backgrounds/san-thuong.png",
+      "blur": 6,
+      "camera": "push-in",
+      "lighting": "golden-hour",
+      "atmosphere": "bokeh",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-san-thuong",
+        "volume": 0.13
+      },
+      "actors": [
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.5,
+          "y": 1.72,
+          "size": 1.56,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ],
+      "safeZone": false
+    },
+    "m82-rooftop-confess": {
+      "shot": "medium",
+      "location": "san-thuong",
+      "background": "library/backgrounds/san-thuong.png",
+      "blur": 2,
+      "camera": "push-in",
+      "lighting": "golden-hour",
+      "atmosphere": "petals",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-san-thuong",
+        "volume": 0.14
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "do-mat",
+          "x": 0.32,
+          "y": 1.0,
+          "size": 0.74,
+          "facing": "right",
+          "z": 4,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.66,
+          "y": 1.0,
+          "size": 0.76,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m83-rooftop-ha-my-blush": {
+      "shot": "close-up",
+      "location": "san-thuong",
+      "background": "library/backgrounds/san-thuong.png",
+      "blur": 5,
+      "camera": "handheld",
+      "lighting": "golden-hour",
+      "atmosphere": "petals",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-san-thuong",
+        "volume": 0.14
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "do-mat",
+          "x": 0.48,
+          "y": 1.46,
+          "size": 1.26,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ]
+    },
+    "m84-rooftop-laugh": {
+      "shot": "wide",
+      "location": "san-thuong",
+      "background": "library/backgrounds/san-thuong.png",
+      "blur": 2,
+      "camera": "pull-out",
+      "lighting": "golden-hour",
+      "atmosphere": "petals",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-san-thuong",
+        "volume": 0.15
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.34,
+          "y": 0.96,
+          "size": 0.7,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.64,
+          "y": 0.96,
+          "size": 0.74,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ]
+    },
+    "m85-rooftop-coffee-handoff": {
+      "shot": "medium",
+      "location": "san-thuong",
+      "background": "library/backgrounds/san-thuong.png",
+      "blur": 3,
+      "camera": "push-in",
+      "lighting": "golden-hour",
+      "atmosphere": "petals",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-san-thuong",
+        "volume": 0.14
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.34,
+          "y": 1.0,
+          "size": 0.74,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.62,
+          "y": 1.0,
+          "size": 0.76,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "id": "m85-cup-handoff",
+          "file": "library/props/ly-ca-phe.png",
+          "z": 12,
+          "attachTo": {
+            "actor": "minh-luan",
+            "anchor": "hand-front",
+            "offsetX": 0.04,
+            "offsetY": -0.02,
+            "from": 0.0,
+            "to": 1.6
+          },
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.56,
+              "y": 0.68,
+              "size": 0.16,
+              "rotate": 0,
+              "opacity": 1.0
+            },
+            {
+              "at": 1.65,
+              "x": 0.54,
+              "y": 0.68,
+              "size": 0.16,
+              "rotate": -3,
+              "opacity": 1.0
+            },
+            {
+              "at": 2.9,
+              "x": 0.44,
+              "y": 0.68,
+              "size": 0.16,
+              "rotate": 3,
+              "opacity": 1.0,
+              "ease": "smooth"
+            },
+            {
+              "at": 5.02,
+              "x": 0.43,
+              "y": 0.68,
+              "size": 0.16,
+              "rotate": 0,
+              "opacity": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    "m86-rooftop-joke": {
+      "shot": "close-up",
+      "location": "san-thuong",
+      "background": "library/backgrounds/san-thuong.png",
+      "blur": 5,
+      "camera": "push-in",
+      "lighting": "golden-hour",
+      "atmosphere": "petals",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-san-thuong",
+        "volume": 0.14
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.46,
+          "y": 1.44,
+          "size": 1.24,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "id": "m86-cup",
+          "file": "library/props/ly-ca-phe.png",
+          "z": 10,
+          "attachTo": {
+            "actor": "ha-my",
+            "anchor": "hand-front",
+            "offsetX": 0.02,
+            "offsetY": -0.17
+          },
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.56,
+              "y": 0.8,
+              "size": 0.22,
+              "opacity": 1.0
+            },
+            {
+              "at": 2.2,
+              "x": 0.56,
+              "y": 0.8,
+              "size": 0.22,
+              "opacity": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    "m87-rooftop-priceless": {
+      "shot": "medium",
+      "location": "san-thuong",
+      "background": "library/backgrounds/san-thuong.png",
+      "blur": 2,
+      "camera": "push-in",
+      "lighting": "golden-hour",
+      "atmosphere": "petals",
+      "vignette": 0.22,
+      "transition": "none",
+      "ambience": {
+        "name": "room-san-thuong",
+        "volume": 0.14
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "do-mat",
+          "x": 0.35,
+          "y": 1.0,
+          "size": 0.74,
+          "facing": "right",
+          "z": 4,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.63,
+          "y": 1.0,
+          "size": 0.76,
+          "facing": "left",
+          "z": 5,
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "id": "m87-cup",
+          "file": "library/props/ly-ca-phe.png",
+          "z": 10,
+          "attachTo": {
+            "actor": "ha-my",
+            "anchor": "hand-front",
+            "offsetX": 0.04,
+            "offsetY": -0.02
+          },
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.43,
+              "y": 0.68,
+              "size": 0.16,
+              "opacity": 1.0
+            },
+            {
+              "at": 3.5,
+              "x": 0.43,
+              "y": 0.68,
+              "size": 0.16,
+              "opacity": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    "m88-ending-sunset": {
+      "shot": "wide",
+      "location": "san-thuong",
+      "background": "library/backgrounds/san-thuong.png",
+      "blur": 1,
+      "camera": "pull-out",
+      "lighting": "golden-hour",
+      "atmosphere": "petals",
+      "vignette": 0.2,
+      "transition": "none",
+      "ambience": {
+        "name": "room-san-thuong",
+        "volume": 0.15
+      },
+      "actors": [
+        {
+          "id": "ha-my",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.37,
+          "y": 0.96,
+          "size": 0.68,
+          "facing": "right",
+          "z": 5,
+          "enter": "none"
+        },
+        {
+          "id": "minh-luan",
+          "pose": "dung",
+          "expression": "vui",
+          "x": 0.61,
+          "y": 0.96,
+          "size": 0.72,
+          "facing": "left",
+          "z": 4,
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "id": "m88-cup",
+          "file": "library/props/ly-ca-phe.png",
+          "z": 10,
+          "attachTo": {
+            "actor": "ha-my",
+            "anchor": "hand-front",
+            "offsetX": 0.04,
+            "offsetY": -0.02
+          },
+          "keyframes": [
+            {
+              "at": 0.0,
+              "x": 0.44,
+              "y": 0.69,
+              "size": 0.15,
+              "opacity": 1.0
+            },
+            {
+              "at": 11.72,
+              "x": 0.44,
+              "y": 0.69,
+              "size": 0.15,
+              "opacity": 1.0
+            }
+          ]
+        }
+      ],
+      "atmosphereExtra": [
+        "bokeh"
+      ]
+    }
+  }
+}

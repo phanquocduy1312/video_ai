@@ -1,0 +1,64 @@
+{
+  "fps": 30,
+  "lines": [
+    {
+      "scene": "s01-establishing",
+      "speaker": "narrator",
+      "pause_before": 0.7,
+      "text": "Tám giờ sáng ngày đầu đi làm tại Tập đoàn Trần Thị."
+    },
+    {
+      "scene": "s02-walk-bump",
+      "speaker": "narrator",
+      "text": "Vội ôm hồ sơ chạy qua sảnh, tôi bất ngờ đâm sầm vào một người mặc vest."
+    },
+    {
+      "scene": "s03-insert-spill",
+      "speaker": "narrator",
+      "text": "Ly cà phê nghiêng nhào, đổ thẳng xuống hợp đồng mười tỷ."
+    },
+    {
+      "scene": "s04-cu-minh-luan",
+      "speaker": "narrator",
+      "character": "minh-luan",
+      "emotion": "gian",
+      "text": "Cô mắt để trên trán à? Nhìn tập hồ sơ này xem!",
+      "effects": [{"name": "tia-set", "size": 0.15}],
+      "shake": true,
+      "speedLines": {"style": "radial", "intensity": 0.85, "duration": 1.1},
+      "actions": {"minh-luan": "lean-in"},
+      "sfx": ["whoosh"]
+    },
+    {
+      "scene": "s05-ots-ha-my",
+      "speaker": "narrator",
+      "character": "ha-my",
+      "emotion": "so",
+      "text": "Ái chà! Tôi xin lỗi, tôi không cố ý! Để tôi lau ngay cho anh!",
+      "effects": [{"name": "giot-mo-hoi", "size": 0.13}],
+      "actions": {"ha-my": "startle"}
+    },
+    {
+      "scene": "s06-reveal-ultimatum",
+      "speaker": "narrator",
+      "character": "minh-luan",
+      "emotion": "lanh-lung",
+      "text": "Bỏ tay ra. Cầm đống giấy ướt này lên phòng tôi ngay.",
+      "focus": "speaker",
+      "zoom": 1.14,
+      "reactions": {"ha-my": "phung-phiu"},
+      "actions": {"ha-my": "bow"}
+    },
+    {
+      "scene": "s07-tag-ending",
+      "speaker": "narrator",
+      "character": "ha-my",
+      "emotion": "so",
+      "text": "Mới năm phút đầu, tôi đã đắc tội với tổng giám đốc rồi!",
+      "effects": [{"name": "dau-than", "size": 0.14}],
+      "speedLines": {"style": "radial", "intensity": 0.65, "duration": 0.8},
+      "actions": {"ha-my": "recoil"},
+      "sfx": ["ding"]
+    }
+  ]
+}

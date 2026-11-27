@@ -1,0 +1,41 @@
+{
+  "duration_sec": 258.1,
+  "sample_rate": 48000,
+  "channels": 2,
+  "targets": {
+    "lufs": -16.0,
+    "max_aac_tp_dbtp": -1.5,
+    "pcm_tp_target_dbtp": -1.8
+  },
+  "stems": [
+    "narration.wav",
+    "dialogue.wav",
+    "music.wav",
+    "sfx.wav",
+    "final-mix.wav"
+  ],
+  "raw_mix_stats": {
+    "input_i": "-15.89",
+    "input_tp": "-0.34",
+    "input_lra": "1.80",
+    "input_thresh": "-26.32",
+    "output_i": "-16.08",
+    "output_tp": "-1.80",
+    "output_lra": "1.70",
+    "output_thresh": "-26.48",
+    "normalization_type": "dynamic",
+    "target_offset": "0.08"
+  },
+  "final_mix_wav_stats": {
+    "input_i": "-16.01",
+    "input_tp": "-1.80",
+    "input_lra": "1.80",
+    "input_thresh": "-26.45",
+    "output_i": "-15.86",
+    "output_tp": "-1.80",
+    "output_lra": "1.70",
+    "output_thresh": "-26.27",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.14"
+  }
+}

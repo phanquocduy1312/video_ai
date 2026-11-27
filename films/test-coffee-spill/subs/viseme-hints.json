@@ -1,0 +1,155 @@
+{
+  "timeline_sha256": "118318426b24b8e609789b1c394a02246d2ce1e680ae6fe73695e49e95a6fb68",
+  "method": "vietnamese-ipa-phoneme-viseme-hints (energy-gated by sync_voice.py; NOT CTC acoustic forced alignment)",
+  "lines": {
+    "1": {
+      "speaker": "narrator",
+      "start": 0.95,
+      "end": 3.44,
+      "actual_speech": 2.33,
+      "syllable_visemes": [
+        "A",
+        "E",
+        "A",
+        "A",
+        "E",
+        "E",
+        "A",
+        "A",
+        "E",
+        "A",
+        "E",
+        "E"
+      ]
+    },
+    "2": {
+      "speaker": "narrator",
+      "start": 3.7,
+      "end": 7.38,
+      "actual_speech": 3.52,
+      "syllable_visemes": [
+        "O",
+        "O",
+        "O",
+        "E",
+        "A",
+        "A",
+        "E",
+        "O",
+        "E",
+        "E",
+        "E",
+        "E",
+        "A",
+        "O",
+        "E",
+        "A",
+        "A"
+      ]
+    },
+    "3": {
+      "speaker": "narrator",
+      "start": 7.64,
+      "end": 10.36,
+      "actual_speech": 2.56,
+      "syllable_visemes": [
+        "E",
+        "A",
+        "E",
+        "A",
+        "A",
+        "O",
+        "A",
+        "O",
+        "E",
+        "O",
+        "E",
+        "E"
+      ]
+    },
+    "4": {
+      "speaker": "narrator",
+      "start": 10.62,
+      "end": 13.39,
+      "actual_speech": 2.61,
+      "syllable_visemes": [
+        "O",
+        "A",
+        "E",
+        "E",
+        "A",
+        "A",
+        "E",
+        "E",
+        "O",
+        "E",
+        "A",
+        "A"
+      ]
+    },
+    "5": {
+      "speaker": "narrator",
+      "start": 13.65,
+      "end": 17.34,
+      "actual_speech": 3.53,
+      "syllable_visemes": [
+        "A",
+        "A",
+        "O",
+        "E",
+        "O",
+        "O",
+        "O",
+        "O",
+        "E",
+        "E",
+        "O",
+        "A",
+        "A",
+        "A",
+        "E"
+      ]
+    },
+    "6": {
+      "speaker": "narrator",
+      "start": 17.6,
+      "end": 20.74,
+      "actual_speech": 2.98,
+      "syllable_visemes": [
+        "A",
+        "A",
+        "A",
+        "E",
+        "O",
+        "E",
+        "E",
+        "A",
+        "E",
+        "A",
+        "O",
+        "A"
+      ]
+    },
+    "7": {
+      "speaker": "narrator",
+      "start": 21.0,
+      "end": 24.09,
+      "actual_speech": 2.93,
+      "syllable_visemes": [
+        "E",
+        "A",
+        "O",
+        "E",
+        "O",
+        "A",
+        "A",
+        "O",
+        "E",
+        "O",
+        "A",
+        "O",
+        "O"
+      ]
+    }
+  }
+}

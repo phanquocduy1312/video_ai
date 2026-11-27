@@ -1,0 +1,109 @@
+{
+  "id": "minh-luan",
+  "name": "Trần Minh Luân",
+  "poses": {
+    "cam-ho-so": {
+      "canvas": [
+        737,
+        1526
+      ],
+      "anchor": [
+        368,
+        1486
+      ],
+      "height": 1178,
+      "width": 500,
+      "expressions": {
+        "binh-thuong": {
+          "closed": "parts/cam-ho-so__binh-thuong.png"
+        }
+      }
+    },
+    "dung": {
+      "canvas": [
+        737,
+        1526
+      ],
+      "anchor": [
+        368,
+        1486
+      ],
+      "height": 1178,
+      "width": 500,
+      "expressions": {
+        "binh-thuong": {
+          "closed": "parts/dung__binh-thuong.png"
+        },
+        "gian": {
+          "closed": "parts/dung__gian.png",
+          "open": "parts/dung__gian__mo-mieng.png",
+          "wide": "parts/dung__gian__mo-rong.png"
+        },
+        "ngac-nhien": {
+          "closed": "parts/dung__ngac-nhien.png"
+        },
+        "nhech-mep": {
+          "closed": "parts/dung__nhech-mep.png"
+        },
+        "tram-tu": {
+          "closed": "parts/dung__tram-tu.png"
+        },
+        "vui": {
+          "closed": "parts/dung__vui.png"
+        }
+      }
+    },
+    "khoanh-tay": {
+      "canvas": [
+        737,
+        1526
+      ],
+      "anchor": [
+        368,
+        1486
+      ],
+      "height": 1178,
+      "width": 500,
+      "expressions": {
+        "binh-thuong": {
+          "closed": "parts/khoanh-tay__binh-thuong.png"
+        },
+        "do-mat": {
+          "closed": "parts/khoanh-tay__do-mat.png"
+        },
+        "lanh-lung": {
+          "closed": "parts/khoanh-tay__lanh-lung.png",
+          "open": "parts/khoanh-tay__lanh-lung__mo-mieng.png",
+          "blink": "parts/khoanh-tay__lanh-lung__nham-mat.png"
+        },
+        "nhech-mep": {
+          "closed": "parts/khoanh-tay__nhech-mep.png",
+          "open": "parts/khoanh-tay__nhech-mep__mo-mieng.png"
+        },
+        "tram-tu": {
+          "closed": "parts/khoanh-tay__tram-tu.png"
+        },
+        "vui": {
+          "closed": "parts/khoanh-tay__vui.png"
+        }
+      }
+    },
+    "nhin-tu-sau": {
+      "canvas": [
+        734,
+        1510
+      ],
+      "anchor": [
+        366,
+        1470
+      ],
+      "height": 1164,
+      "width": 497,
+      "expressions": {
+        "binh-thuong": {
+          "closed": "parts/nhin-tu-sau__binh-thuong.png"
+        }
+      }
+    }
+  }
+}

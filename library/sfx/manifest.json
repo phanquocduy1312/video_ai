@@ -1,0 +1,139 @@
+{
+  "whoosh": {
+    "tags": [
+      "chuyển cảnh",
+      "giận",
+      "bất ngờ"
+    ],
+    "license": "tạo bằng code cho phim mẫu"
+  },
+  "ding": {
+    "tags": [
+      "ý tưởng",
+      "dễ thương",
+      "thích"
+    ],
+    "license": "tạo bằng code cho phim mẫu"
+  },
+  "buoc-chan": {
+    "tags": [
+      "đi bộ",
+      "chạy",
+      "hành động"
+    ],
+    "license": "tự tổng hợp cục bộ bằng code cho bộ kit"
+  },
+  "va-cham": {
+    "tags": [
+      "va chạm",
+      "đụng người",
+      "hài",
+      "sốc"
+    ],
+    "license": "tự tổng hợp cục bộ bằng code cho bộ kit"
+  },
+  "ca-phe-do": {
+    "tags": [
+      "cà phê đổ",
+      "nước bắn",
+      "đạo cụ"
+    ],
+    "license": "tự tổng hợp cục bộ bằng code cho bộ kit"
+  },
+  "giay-bay": {
+    "tags": [
+      "giấy bay",
+      "hồ sơ",
+      "hành động"
+    ],
+    "license": "tự tổng hợp cục bộ bằng code cho bộ kit"
+  },
+  "cua-mo": {
+    "tags": [
+      "cửa mở",
+      "sảnh",
+      "vào cảnh"
+    ],
+    "license": "tự tổng hợp cục bộ bằng code cho bộ kit"
+  },
+  "room-sanh.wav": {
+    "license": "CC0 / self-synthesized procedural",
+    "use": "Lobby room tone (10s loop)"
+  },
+  "room-van-phong.wav": {
+    "license": "CC0 / self-synthesized procedural",
+    "use": "Day office room tone (10s loop)"
+  },
+  "room-ca-phe.wav": {
+    "license": "CC0 / self-synthesized procedural",
+    "use": "Warm street cafe ambience (10s loop)"
+  },
+  "room-dem.wav": {
+    "license": "CC0 / self-synthesized procedural",
+    "use": "Quiet night office room tone (10s loop)"
+  },
+  "cua-bat-tung.wav": {
+    "license": "CC0 / self-synthesized procedural",
+    "use": "Office door bursting open"
+  },
+  "dat-ly.wav": {
+    "license": "CC0 / self-synthesized procedural",
+    "use": "Placing hot cocoa mug & cake tray on wooden desk"
+  },
+  "lat-giay.wav": {
+    "license": "CC0 / self-synthesized procedural",
+    "use": "Flipping contract folder pages"
+  },
+  "tieng-chuong-cua.wav": {
+    "license": "CC0 / self-synthesized procedural",
+    "use": "Cafe brass entrance door chime"
+  },
+  "tieng-suyt.wav": {
+    "license": "CC0 / self-synthesized procedural",
+    "use": "Paper edge cut crisp snip"
+  },
+  "room-hanh-lang.wav": {
+    "license": "CC0 / self-synthesized procedural",
+    "use": "Corridor & elevator room tone (10s loop)"
+  },
+  "room-phong-hop.wav": {
+    "license": "CC0 / self-synthesized procedural",
+    "use": "Executive boardroom room tone (10s loop)"
+  },
+  "room-san-thuong.wav": {
+    "license": "CC0 / self-synthesized procedural",
+    "use": "Warm sunset rooftop terrace breeze (10s loop)"
+  },
+  "go-ban-phim.wav": {
+    "license": "CC0 / self-synthesized procedural",
+    "use": "Office keyboard typing montage"
+  },
+  "chuong-dien-thoai.wav": {
+    "license": "CC0 / self-synthesized procedural",
+    "use": "Executive desk phone urgent ring"
+  },
+  "keo-ghe.wav": {
+    "license": "CC0 / self-synthesized procedural",
+    "use": "Boardroom chair slide"
+  },
+  "tieng-but.wav": {
+    "license": "CC0 / self-synthesized procedural",
+    "use": "Fountain pen contract signing"
+  },
+  "dong-ho-tich-tac.wav": {
+    "license": "CC0 / self-synthesized procedural",
+    "use": "Wall clock ticking montage"
+  },
+  "thong-bao-he-thong.wav": {
+    "license": "CC0 / self-synthesized procedural",
+    "use": "Audit log system alert ping"
+  },
+  "chuyen-canh-nhe.wav": {
+    "license": "CC0 / self-synthesized procedural",
+    "use": "Soft cinematic transition swell"
+  },
+  "vo-tay.wav": {
+    "license": "CC0 / self-synthesized procedural",
+    "use": "Polite executive boardroom applause"
+  }
+}

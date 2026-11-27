@@ -1,0 +1,14 @@
+# Demo — chỉ thử máy
+- [x] Dữ liệu demo: 10 dòng, 3 lượt cảnh, 2 nhân vật tạm, 30 fps.
+- [x] Build SRT bằng hồ sơ giả lập và prepare strict được kiểm tra offline (`python3 tools/self-test.py` PASS 9/9).
+- [x] Kiểm tra âm thanh tổng hợp và guard của pipeline (không phải giọng CapCut).
+- [x] Cài dependencies Node/Python trên máy:
+  - Node v26.13.1, npm 11.20.0 (`npm ci` 249 packages trong `engine/`).
+  - Python 3.12.16 trong `.venv` tạo bằng `uv` (do Python 3.14 hệ thống thiếu `python3.14-venv`/`ensurepip`, đồng thời `rembg` khuyến nghị 3.11/3.12); đã cài `rembg==2.0.88`, `onnxruntime==1.32.0`, `pillow==13.0.0`, `numpy`, `scipy`.
+  - FFmpeg & FFprobe 7.0.2-static; Google Chrome `/usr/bin/google-chrome`.
+- [x] Sửa lỗi typecheck thực tế phát hiện ở `engine/src/components/TitleCard.tsx` dòng 5 (thiếu destructuring biến `W` gây lỗi `TS2304: Cannot find name 'W'`).
+- [x] Chạy `python3 tools/bootstrap.py --render-demo --browser /usr/bin/google-chrome` thành công (exit code 0):
+  - `npm run typecheck` PASS (0 lỗi).
+  - QA: xuất và kiểm tra trực tiếp 15/15 ảnh trong `films/demo/qa/` (dấu tiếng Việt sắc nét, zoom, rung, mấp máy miệng, chớp mắt, bokeh, cánh hoa, chuyển cảnh dip-black, fade-out sạch).
+  - Video: `films/demo/out/demo-nhap.mp4` (960×540 draft 50%, 30 fps, 1044 frame, 34,8 giây, H.264 + AAC 48 kHz stereo, mean -37,5 dB / peak -9,9 dB, khớp `demo-nhap.mp4.probe.json`). Đã xem trực tiếp toàn bộ video và kiểm tra âm thanh.
+- [ ] Hiệu chỉnh giọng CapCut thật (`profiles/calib/calib.srt` đã tạo sẵn để người dùng lồng giọng nữ nhẹ cho phim sản xuất).

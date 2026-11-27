@@ -1,0 +1,480 @@
+{
+  "schema": "film-kit-asset-registry/3.0",
+  "film_id": "tong-tai-movie-01",
+  "duration_sec": 600.0,
+  "total_frames": 18000,
+  "total_shots": 99,
+  "backgrounds": [
+    {
+      "file": "library/backgrounds/hanh-lang-thang-may.png",
+      "exists": true
+    },
+    {
+      "file": "library/backgrounds/insert-sanh-blur.png",
+      "exists": true
+    },
+    {
+      "file": "library/backgrounds/khu-lam-viec.png",
+      "exists": true
+    },
+    {
+      "file": "library/backgrounds/phong-hop.png",
+      "exists": true
+    },
+    {
+      "file": "library/backgrounds/quan-ca-phe.png",
+      "exists": true
+    },
+    {
+      "file": "library/backgrounds/san-thuong.png",
+      "exists": true
+    },
+    {
+      "file": "library/backgrounds/sanh-tap-doan.png",
+      "exists": true
+    },
+    {
+      "file": "library/backgrounds/van-phong-dem.png",
+      "exists": true
+    },
+    {
+      "file": "library/backgrounds/van-phong-ngay-ghe.png",
+      "exists": true
+    },
+    {
+      "file": "library/backgrounds/van-phong-ngay.png",
+      "exists": true
+    },
+    {
+      "file": "library/backgrounds/quan-ca-phe-foreground.png",
+      "exists": true
+    },
+    {
+      "file": "library/backgrounds/sanh-foreground.png",
+      "exists": true
+    }
+  ],
+  "props": [
+    {
+      "file": "library/props/but-ky-hop-dong.png",
+      "exists": true
+    },
+    {
+      "file": "library/props/ca-cao-banh-dau.png",
+      "exists": true
+    },
+    {
+      "file": "library/props/dien-thoai-thong-bao.png",
+      "exists": true
+    },
+    {
+      "file": "library/props/dong-ho-van-phong.png",
+      "exists": true
+    },
+    {
+      "file": "library/props/giay-bay.png",
+      "exists": true
+    },
+    {
+      "file": "library/props/ho-so-hop-dong.png",
+      "exists": true
+    },
+    {
+      "file": "library/props/hop-dong-danh-dau.png",
+      "exists": true
+    },
+    {
+      "file": "library/props/khan-giay-lau.png",
+      "exists": true
+    },
+    {
+      "file": "library/props/laptop-hop-dong.png",
+      "exists": true
+    },
+    {
+      "file": "library/props/ly-ca-phe.png",
+      "exists": true
+    },
+    {
+      "file": "library/props/vet-ca-phe-vang.png",
+      "exists": true
+    }
+  ],
+  "sfx_and_ambience": [
+    {
+      "name": "buoc-chan",
+      "exists": true
+    },
+    {
+      "name": "ca-phe-do",
+      "exists": true
+    },
+    {
+      "name": "chuong-dien-thoai",
+      "exists": true
+    },
+    {
+      "name": "chuyen-canh-nhe",
+      "exists": true
+    },
+    {
+      "name": "cua-bat-tung",
+      "exists": true
+    },
+    {
+      "name": "cua-mo",
+      "exists": true
+    },
+    {
+      "name": "dat-ly",
+      "exists": true
+    },
+    {
+      "name": "ding",
+      "exists": true
+    },
+    {
+      "name": "dong-ho-tich-tac",
+      "exists": true
+    },
+    {
+      "name": "giay-bay",
+      "exists": true
+    },
+    {
+      "name": "go-ban-phim",
+      "exists": true
+    },
+    {
+      "name": "keo-ghe",
+      "exists": true
+    },
+    {
+      "name": "lat-giay",
+      "exists": true
+    },
+    {
+      "name": "room-ca-phe",
+      "exists": true
+    },
+    {
+      "name": "room-dem",
+      "exists": true
+    },
+    {
+      "name": "room-hanh-lang",
+      "exists": true
+    },
+    {
+      "name": "room-phong-hop",
+      "exists": true
+    },
+    {
+      "name": "room-san-thuong",
+      "exists": true
+    },
+    {
+      "name": "room-sanh",
+      "exists": true
+    },
+    {
+      "name": "room-van-phong",
+      "exists": true
+    },
+    {
+      "name": "thong-bao-he-thong",
+      "exists": true
+    },
+    {
+      "name": "tieng-but",
+      "exists": true
+    },
+    {
+      "name": "tieng-chuong-cua",
+      "exists": true
+    },
+    {
+      "name": "tieng-suyt",
+      "exists": true
+    },
+    {
+      "name": "va-cham",
+      "exists": true
+    },
+    {
+      "name": "vo-tay",
+      "exists": true
+    },
+    {
+      "name": "whoosh",
+      "exists": true
+    }
+  ],
+  "music": {
+    "file": "library/music/score-tong-tai-movie-01-cc0.wav",
+    "license": "CC0 original felt-piano composition",
+    "exists": true
+  },
+  "required_new_ai_assets": [],
+  "generated_ai_assets_movie01": [
+    {
+      "kind": "background",
+      "target": "library/backgrounds/raw/khu-lam-viec.jpg",
+      "ref": "library/backgrounds/van-phong-ngay.png",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "background",
+      "target": "library/backgrounds/raw/hanh-lang-thang-may.jpg",
+      "ref": "library/backgrounds/sanh-tap-doan.png",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "background",
+      "target": "library/backgrounds/raw/phong-hop.jpg",
+      "ref": "library/backgrounds/van-phong-ngay.png",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "background",
+      "target": "library/backgrounds/raw/san-thuong.jpg",
+      "ref": "library/backgrounds/van-phong-ngay.png",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "prop",
+      "target": "library/props/raw/dong-ho-van-phong.jpg",
+      "ref": "library/props/ly-ca-phe.png",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "prop",
+      "target": "library/props/raw/laptop-hop-dong.jpg",
+      "ref": "library/props/ho-so-hop-dong.png",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "prop",
+      "target": "library/props/raw/dien-thoai-thong-bao.jpg",
+      "ref": "library/props/ly-ca-phe.png",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "prop",
+      "target": "library/props/raw/but-ky-hop-dong.jpg",
+      "ref": "library/props/ho-so-hop-dong.png",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/ha-my/raw/dung__vui.jpg",
+      "ref": "characters/ha-my/raw/dung__binh-thuong.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/ha-my/raw/dung__vui__mo-mieng.jpg",
+      "ref": "characters/ha-my/raw/dung__vui.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/ha-my/raw/dung__do-mat.jpg",
+      "ref": "characters/ha-my/raw/dung__binh-thuong.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/ha-my/raw/dung__do-mat__mo-mieng.jpg",
+      "ref": "characters/ha-my/raw/dung__do-mat.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/ha-my/raw/dung__ngac-nhien.jpg",
+      "ref": "characters/ha-my/raw/dung__binh-thuong.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/ha-my/raw/dung__gian.jpg",
+      "ref": "characters/ha-my/raw/dung__binh-thuong.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/ha-my/raw/dung__phung-phiu.jpg",
+      "ref": "characters/ha-my/raw/dung__binh-thuong.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/ha-my/raw/dung__tram-tu.jpg",
+      "ref": "characters/ha-my/raw/dung__binh-thuong.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/ha-my/raw/ngoi-lam-viec__binh-thuong.jpg",
+      "ref": "characters/ha-my/raw/dung__binh-thuong.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/ha-my/raw/dung__binh-thuong__nham-mat.jpg",
+      "ref": "characters/ha-my/raw/dung__binh-thuong.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/minh-luan/raw/khoanh-tay__nhech-mep.jpg",
+      "ref": "characters/minh-luan/raw/khoanh-tay__binh-thuong.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/minh-luan/raw/khoanh-tay__nhech-mep__mo-mieng.jpg",
+      "ref": "characters/minh-luan/raw/khoanh-tay__nhech-mep.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/minh-luan/raw/khoanh-tay__vui.jpg",
+      "ref": "characters/minh-luan/raw/khoanh-tay__binh-thuong.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/minh-luan/raw/khoanh-tay__do-mat.jpg",
+      "ref": "characters/minh-luan/raw/khoanh-tay__binh-thuong.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/minh-luan/raw/khoanh-tay__tram-tu.jpg",
+      "ref": "characters/minh-luan/raw/khoanh-tay__binh-thuong.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/minh-luan/raw/dung__nhech-mep.jpg",
+      "ref": "characters/minh-luan/raw/dung__binh-thuong.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/minh-luan/raw/dung__vui.jpg",
+      "ref": "characters/minh-luan/raw/dung__binh-thuong.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/minh-luan/raw/dung__tram-tu.jpg",
+      "ref": "characters/minh-luan/raw/dung__binh-thuong.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/thao-vy/raw/dung__nhech-mep.jpg",
+      "ref": "characters/thao-vy/raw/dung__binh-thuong.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/thao-vy/raw/dung__nhech-mep__mo-mieng.jpg",
+      "ref": "characters/thao-vy/raw/dung__nhech-mep.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/thao-vy/raw/dung__gian.jpg",
+      "ref": "characters/thao-vy/raw/dung__binh-thuong.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/thao-vy/raw/dung__lo-lang.jpg",
+      "ref": "characters/thao-vy/raw/dung__binh-thuong.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "character",
+      "target": "characters/thao-vy/raw/dung__ngac-nhien.jpg",
+      "ref": "characters/thao-vy/raw/dung__binh-thuong.jpg",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    },
+    {
+      "kind": "thumbnail",
+      "target": "films/tong-tai-movie-01/out/thumbnail-clean.png",
+      "ref": "characters/ha-my + characters/minh-luan + characters/thao-vy + library/backgrounds/sanh-tap-doan.png",
+      "exists": true,
+      "status": "GENERATED_AND_VERIFIED"
+    }
+  ],
+  "characters": {
+    "ha-my": {
+      "name": "Lê Hạ My",
+      "poses": [
+        "di-bo-ca-phe",
+        "dung",
+        "ngoi-lam-viec",
+        "om-ho-so"
+      ],
+      "sprite_count": 60,
+      "manifest": "characters/ha-my/manifest.json",
+      "sheet": "characters/ha-my/sheet.png"
+    },
+    "minh-luan": {
+      "name": "Trần Minh Luân",
+      "poses": [
+        "cam-ho-so",
+        "dung",
+        "khoanh-tay",
+        "nhin-tu-sau"
+      ],
+      "sprite_count": 57,
+      "manifest": "characters/minh-luan/manifest.json",
+      "sheet": "characters/minh-luan/sheet.png"
+    },
+    "thao-vy": {
+      "name": "Đỗ Thảo Vy",
+      "poses": [
+        "dung"
+      ],
+      "sprite_count": 18,
+      "manifest": "characters/thao-vy/manifest.json",
+      "sheet": "characters/thao-vy/sheet.png"
+    }
+  }
+}

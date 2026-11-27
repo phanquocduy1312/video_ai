@@ -1,0 +1,36 @@
+{
+  "id": "thao-vy",
+  "name": "Đỗ Thảo Vy",
+  "poses": {
+    "dung": {
+      "canvas": [
+        804,
+        1530
+      ],
+      "anchor": [
+        402,
+        1490
+      ],
+      "height": 1181,
+      "width": 556,
+      "expressions": {
+        "binh-thuong": {
+          "closed": "parts/dung__binh-thuong.png"
+        },
+        "gian": {
+          "closed": "parts/dung__gian.png"
+        },
+        "lo-lang": {
+          "closed": "parts/dung__lo-lang.png"
+        },
+        "ngac-nhien": {
+          "closed": "parts/dung__ngac-nhien.png"
+        },
+        "nhech-mep": {
+          "closed": "parts/dung__nhech-mep.png",
+          "open": "parts/dung__nhech-mep__mo-mieng.png"
+        }
+      }
+    }
+  }
+}

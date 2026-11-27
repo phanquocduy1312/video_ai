@@ -1,0 +1,116 @@
+{
+  "id": "ha-my",
+  "name": "Lê Hạ My",
+  "poses": {
+    "di-bo-ca-phe": {
+      "canvas": [
+        930,
+        1565
+      ],
+      "anchor": [
+        464,
+        1525
+      ],
+      "height": 1196,
+      "width": 637,
+      "expressions": {
+        "binh-thuong": {
+          "frames": [
+            "parts/di-bo-ca-phe__f01.png",
+            "parts/di-bo-ca-phe__f02.png",
+            "parts/di-bo-ca-phe__f03.png",
+            "parts/di-bo-ca-phe__f04.png"
+          ],
+          "closed": "parts/di-bo-ca-phe__f01.png"
+        }
+      },
+      "frames": [
+        "parts/di-bo-ca-phe__f01.png",
+        "parts/di-bo-ca-phe__f02.png",
+        "parts/di-bo-ca-phe__f03.png",
+        "parts/di-bo-ca-phe__f04.png"
+      ],
+      "cycleFps": 9.0
+    },
+    "dung": {
+      "canvas": [
+        700,
+        1576
+      ],
+      "anchor": [
+        349,
+        1536
+      ],
+      "height": 1220,
+      "width": 469,
+      "expressions": {
+        "binh-thuong": {
+          "closed": "parts/dung__binh-thuong.png",
+          "blink": "parts/dung__binh-thuong__nham-mat.png"
+        },
+        "do-mat": {
+          "closed": "parts/dung__do-mat.png",
+          "open": "parts/dung__do-mat__mo-mieng.png"
+        },
+        "gian": {
+          "closed": "parts/dung__gian.png"
+        },
+        "ngac-nhien": {
+          "closed": "parts/dung__ngac-nhien.png"
+        },
+        "phung-phiu": {
+          "closed": "parts/dung__phung-phiu.png"
+        },
+        "tram-tu": {
+          "closed": "parts/dung__tram-tu.png"
+        },
+        "vui": {
+          "closed": "parts/dung__vui.png",
+          "open": "parts/dung__vui__mo-mieng.png"
+        }
+      }
+    },
+    "ngoi-lam-viec": {
+      "canvas": [
+        779,
+        1569
+      ],
+      "anchor": [
+        389,
+        1529
+      ],
+      "height": 1214,
+      "width": 535,
+      "expressions": {
+        "binh-thuong": {
+          "closed": "parts/ngoi-lam-viec__binh-thuong.png"
+        }
+      }
+    },
+    "om-ho-so": {
+      "canvas": [
+        700,
+        1576
+      ],
+      "anchor": [
+        349,
+        1536
+      ],
+      "height": 1220,
+      "width": 469,
+      "expressions": {
+        "binh-thuong": {
+          "closed": "parts/om-ho-so__binh-thuong.png"
+        },
+        "phung-phiu": {
+          "closed": "parts/om-ho-so__phung-phiu.png"
+        },
+        "so": {
+          "closed": "parts/om-ho-so__so.png",
+          "open": "parts/om-ho-so__so__mo-mieng.png",
+          "wide": "parts/om-ho-so__so__mo-rong.png"
+        }
+      }
+    }
+  }
+}

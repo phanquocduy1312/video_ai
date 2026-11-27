@@ -1,0 +1,195 @@
+{
+  "source_sha256": "b8e4187d12dcb85bed8b3ed980c564bb365de9762eaa7c958df4b71008261ebc",
+  "fps": 30,
+  "duration": 34.781,
+  "duration_frames": 1043,
+  "speakers": {
+    "narrator": {
+      "profile": "demo-giong.json",
+      "voice": "GIỌNG DEMO (không phải giọng thật)",
+      "srt": "voice-narrator.srt"
+    },
+    "tong-tai": {
+      "profile": "demo-giong.json",
+      "voice": "GIỌNG DEMO (không phải giọng thật)",
+      "srt": "voice-tong-tai.srt"
+    },
+    "tieu-thu": {
+      "profile": "demo-giong.json",
+      "voice": "GIỌNG DEMO (không phải giọng thật)",
+      "srt": "voice-tieu-thu.srt"
+    }
+  },
+  "lines": [
+    {
+      "id": 1,
+      "speaker": "narrator",
+      "text": "Ngày đầu đi làm, tôi đã lỡ làm đổ cà phê lên hồ sơ của tổng giám đốc.",
+      "start": 3.0,
+      "end": 7.473,
+      "start_frame": 90,
+      "end_frame": 224,
+      "predicted_speech": 4.139,
+      "scene": "van-phong",
+      "source_line": 1
+    },
+    {
+      "id": 2,
+      "speaker": "tong-tai",
+      "text": "Cô có biết tập hồ sơ này quan trọng thế nào không?",
+      "start": 7.773,
+      "end": 10.652,
+      "start_frame": 233,
+      "end_frame": 320,
+      "predicted_speech": 2.635,
+      "scene": "van-phong",
+      "character": "demo-anh",
+      "emotion": "gian",
+      "effects": [
+        "tia-set"
+      ],
+      "focus": "speaker",
+      "shake": true,
+      "sfx": [
+        "whoosh"
+      ],
+      "reactions": {
+        "demo-em": "gian"
+      },
+      "source_line": 2
+    },
+    {
+      "id": 3,
+      "speaker": "tieu-thu",
+      "text": "Tôi xin lỗi, tôi sẽ in lại ngay cho anh.",
+      "start": 10.952,
+      "end": 13.645,
+      "start_frame": 329,
+      "end_frame": 409,
+      "predicted_speech": 2.459,
+      "scene": "van-phong",
+      "character": "demo-em",
+      "emotion": "binh-thuong",
+      "effects": [
+        "giot-mo-hoi"
+      ],
+      "source_line": 3
+    },
+    {
+      "id": 4,
+      "speaker": "tong-tai",
+      "text": "Không cần. Từ hôm nay, cô làm trợ lý riêng của tôi.",
+      "start": 13.945,
+      "end": 17.341,
+      "start_frame": 418,
+      "end_frame": 520,
+      "predicted_speech": 3.123,
+      "scene": "van-phong",
+      "character": "demo-anh",
+      "emotion": "binh-thuong",
+      "source_line": 4
+    },
+    {
+      "id": 5,
+      "speaker": "tieu-thu",
+      "text": "Trợ lý riêng... của anh sao?",
+      "start": 18.641,
+      "end": 20.443,
+      "start_frame": 559,
+      "end_frame": 613,
+      "predicted_speech": 1.619,
+      "scene": "van-phong",
+      "character": "demo-em",
+      "emotion": "vui",
+      "effects": [
+        "tim-hong"
+      ],
+      "focus": "speaker",
+      "sfx": [
+        "ding"
+      ],
+      "source_line": 5
+    },
+    {
+      "id": 6,
+      "speaker": "narrator",
+      "text": "Ba ngày sau, tôi gặp lại anh ở công viên gần công ty.",
+      "start": 20.743,
+      "end": 24.103,
+      "start_frame": 622,
+      "end_frame": 723,
+      "predicted_speech": 3.089,
+      "scene": "cong-vien",
+      "source_line": 6
+    },
+    {
+      "id": 7,
+      "speaker": "tieu-thu",
+      "text": "Giám đốc cũng đi dạo buổi tối sao?",
+      "start": 24.403,
+      "end": 26.392,
+      "start_frame": 732,
+      "end_frame": 792,
+      "predicted_speech": 1.795,
+      "scene": "cong-vien",
+      "character": "demo-em",
+      "emotion": "vui",
+      "enter": [
+        "demo-anh"
+      ],
+      "source_line": 7
+    },
+    {
+      "id": 8,
+      "speaker": "tong-tai",
+      "text": "Tôi đi tìm trợ lý của mình.",
+      "start": 26.692,
+      "end": 28.458,
+      "start_frame": 801,
+      "end_frame": 854,
+      "predicted_speech": 1.585,
+      "scene": "cong-vien",
+      "character": "demo-anh",
+      "emotion": "vui",
+      "effects": [
+        "lap-lanh"
+      ],
+      "reactions": {
+        "demo-em": "vui"
+      },
+      "source_line": 8
+    },
+    {
+      "id": 9,
+      "speaker": "tieu-thu",
+      "text": "Hôm nay là ngày nghỉ của tôi mà!",
+      "start": 28.758,
+      "end": 30.747,
+      "start_frame": 863,
+      "end_frame": 922,
+      "predicted_speech": 1.795,
+      "scene": "cong-vien",
+      "character": "demo-em",
+      "emotion": "gian",
+      "effects": [
+        "dau-gian"
+      ],
+      "leave": [
+        "demo-em"
+      ],
+      "source_line": 9
+    },
+    {
+      "id": 10,
+      "speaker": "narrator",
+      "text": "Và câu chuyện của chúng tôi bắt đầu từ đó.",
+      "start": 31.047,
+      "end": 33.481,
+      "start_frame": 931,
+      "end_frame": 1004,
+      "predicted_speech": 2.215,
+      "scene": "van-phong",
+      "source_line": 10
+    }
+  ]
+}

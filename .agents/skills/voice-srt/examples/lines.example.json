@@ -1,0 +1,43 @@
+{
+  "fps": 30,
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "Năm đó, tôi chuyển đến ký túc xá cũ ở cuối trường.",
+      "scene": "s01",
+      "character": "narrator"
+    },
+    {
+      "speaker": "narrator",
+      "text": "Người ta đồn rằng phòng mười ba chưa từng có ai ở quá một tuần.",
+      "scene": "s01"
+    },
+    {
+      "speaker": "minh",
+      "text": "Cậu tin mấy chuyện đó à?",
+      "scene": "s02",
+      "character": "minh",
+      "emotion": "cuoi"
+    },
+    {
+      "speaker": "lan",
+      "text": "Không tin, nhưng tối nay cậu ngủ phòng đó thử xem.",
+      "scene": "s02",
+      "character": "lan",
+      "emotion": "binh-thuong"
+    },
+    {
+      "speaker": "narrator",
+      "text": "Đêm ấy, đúng lúc đồng hồ điểm mười hai giờ, tôi nghe tiếng gõ cửa, ba tiếng chậm rãi, đều đặn, như có ai đó đã đứng chờ ngoài hành lang từ rất lâu, và rồi tiếng gõ dừng lại, chỉ còn tiếng thở rất khẽ ngay sau cánh cửa.",
+      "scene": "s03",
+      "pause_after": 1.5
+    },
+    {
+      "speaker": "lan",
+      "text": "Minh ơi... cậu còn thức không?",
+      "scene": "s04",
+      "character": "lan",
+      "emotion": "so"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "fps": 30,
+  "lines": [
+    {
+      "scene": "van-phong",
+      "speaker": "narrator",
+      "text": "Ngày đầu đi làm, tôi đã lỡ làm đổ cà phê lên hồ sơ của tổng giám đốc.",
+      "pause_before": 2.5
+    },
+    {
+      "scene": "van-phong",
+      "speaker": "tong-tai",
+      "character": "demo-anh",
+      "emotion": "gian",
+      "text": "Cô có biết tập hồ sơ này quan trọng thế nào không?",
+      "effects": [
+        "tia-set"
+      ],
+      "focus": "speaker",
+      "shake": true,
+      "sfx": [
+        "whoosh"
+      ],
+      "reactions": {
+        "demo-em": "gian"
+      }
+    },
+    {
+      "scene": "van-phong",
+      "speaker": "tieu-thu",
+      "character": "demo-em",
+      "emotion": "binh-thuong",
+      "text": "Tôi xin lỗi, tôi sẽ in lại ngay cho anh.",
+      "effects": [
+        "giot-mo-hoi"
+      ]
+    },
+    {
+      "scene": "van-phong",
+      "speaker": "tong-tai",
+      "character": "demo-anh",
+      "emotion": "binh-thuong",
+      "text": "Không cần. Từ hôm nay, cô làm trợ lý riêng của tôi.",
+      "pause_after": 1.0
+    },
+    {
+      "scene": "van-phong",
+      "speaker": "tieu-thu",
+      "character": "demo-em",
+      "emotion": "vui",
+      "text": "Trợ lý riêng... của anh sao?",
+      "effects": [
+        "tim-hong"
+      ],
+      "focus": "speaker",
+      "sfx": [
+        "ding"
+      ]
+    },
+    {
+      "scene": "cong-vien",
+      "speaker": "narrator",
+      "text": "Ba ngày sau, tôi gặp lại anh ở công viên gần công ty."
+    },
+    {
+      "scene": "cong-vien",
+      "speaker": "tieu-thu",
+      "character": "demo-em",
+      "emotion": "vui",
+      "text": "Giám đốc cũng đi dạo buổi tối sao?",
+      "enter": [
+        "demo-anh"
+      ]
+    },
+    {
+      "scene": "cong-vien",
+      "speaker": "tong-tai",
+      "character": "demo-anh",
+      "emotion": "vui",
+      "text": "Tôi đi tìm trợ lý của mình.",
+      "effects": [
+        "lap-lanh"
+      ],
+      "reactions": {
+        "demo-em": "vui"
+      }
+    },
+    {
+      "scene": "cong-vien",
+      "speaker": "tieu-thu",
+      "character": "demo-em",
+      "emotion": "gian",
+      "text": "Hôm nay là ngày nghỉ của tôi mà!",
+      "effects": [
+        "dau-gian"
+      ],
+      "leave": [
+        "demo-em"
+      ]
+    },
+    {
+      "scene": "van-phong",
+      "speaker": "narrator",
+      "text": "Và câu chuyện của chúng tôi bắt đầu từ đó."
+    }
+  ]
+}

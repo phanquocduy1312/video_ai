@@ -1,0 +1,172 @@
+{
+  "source_sha256": "fd4c6e3dbbd33f1aaada2c0083f6ba8401bb62e6f7781264cf5598765507afb1",
+  "fps": 30,
+  "duration": 25.25,
+  "duration_frames": 758,
+  "timing_source": "real-audio-measured",
+  "tts_lock": {
+    "sdk_version": "3.8.5",
+    "model_rev": "61b85e3d937fbbacb387714180e8182823512523",
+    "license": "Apache-2.0"
+  },
+  "speakers": {
+    "narrator": {
+      "profile": "vieneu-ngoc-huyen.json",
+      "voice": "VieNeu-TTS: Ngọc Huyền",
+      "srt": "all.srt"
+    }
+  },
+  "lines": [
+    {
+      "id": 1,
+      "speaker": "narrator",
+      "text": "Tám giờ sáng ngày đầu đi làm tại Tập đoàn Trần Thị.",
+      "start": 0.95,
+      "end": 3.44,
+      "start_frame": 28,
+      "end_frame": 103,
+      "predicted_speech": 2.33,
+      "actual_speech": 2.33,
+      "source_line": 1,
+      "scene": "s01-establishing"
+    },
+    {
+      "id": 2,
+      "speaker": "narrator",
+      "text": "Vội ôm hồ sơ chạy qua sảnh, tôi bất ngờ đâm sầm vào một người mặc vest.",
+      "start": 3.7,
+      "end": 7.38,
+      "start_frame": 111,
+      "end_frame": 221,
+      "predicted_speech": 3.52,
+      "actual_speech": 3.52,
+      "source_line": 2,
+      "scene": "s02-walk-bump"
+    },
+    {
+      "id": 3,
+      "speaker": "narrator",
+      "text": "Ly cà phê nghiêng nhào, đổ thẳng xuống hợp đồng mười tỷ.",
+      "start": 7.64,
+      "end": 10.36,
+      "start_frame": 229,
+      "end_frame": 311,
+      "predicted_speech": 2.56,
+      "actual_speech": 2.56,
+      "source_line": 3,
+      "scene": "s03-insert-spill"
+    },
+    {
+      "id": 4,
+      "speaker": "narrator",
+      "text": "Cô mắt để trên trán à? Nhìn tập hồ sơ này xem!",
+      "start": 10.62,
+      "end": 13.39,
+      "start_frame": 319,
+      "end_frame": 402,
+      "predicted_speech": 2.61,
+      "actual_speech": 2.61,
+      "source_line": 4,
+      "scene": "s04-cu-minh-luan",
+      "character": "minh-luan",
+      "emotion": "gian",
+      "effects": [
+        {
+          "name": "tia-set",
+          "size": 0.15
+        }
+      ],
+      "shake": true,
+      "speedLines": {
+        "style": "radial",
+        "intensity": 0.85,
+        "duration": 1.1
+      },
+      "actions": {
+        "minh-luan": "lean-in"
+      },
+      "sfx": [
+        "whoosh"
+      ]
+    },
+    {
+      "id": 5,
+      "speaker": "narrator",
+      "text": "Ái chà! Tôi xin lỗi, tôi không cố ý! Để tôi lau ngay cho anh!",
+      "start": 13.65,
+      "end": 17.34,
+      "start_frame": 410,
+      "end_frame": 520,
+      "predicted_speech": 3.53,
+      "actual_speech": 3.53,
+      "source_line": 5,
+      "scene": "s05-ots-ha-my",
+      "character": "ha-my",
+      "emotion": "so",
+      "effects": [
+        {
+          "name": "giot-mo-hoi",
+          "size": 0.13
+        }
+      ],
+      "actions": {
+        "ha-my": "startle"
+      }
+    },
+    {
+      "id": 6,
+      "speaker": "narrator",
+      "text": "Bỏ tay ra. Cầm đống giấy ướt này lên phòng tôi ngay.",
+      "start": 17.6,
+      "end": 20.74,
+      "start_frame": 528,
+      "end_frame": 622,
+      "predicted_speech": 2.98,
+      "actual_speech": 2.98,
+      "source_line": 6,
+      "scene": "s06-reveal-ultimatum",
+      "character": "minh-luan",
+      "emotion": "lanh-lung",
+      "focus": "speaker",
+      "zoom": 1.14,
+      "reactions": {
+        "ha-my": "phung-phiu"
+      },
+      "actions": {
+        "ha-my": "bow"
+      }
+    },
+    {
+      "id": 7,
+      "speaker": "narrator",
+      "text": "Mới năm phút đầu, tôi đã đắc tội với tổng giám đốc rồi!",
+      "start": 21.0,
+      "end": 24.09,
+      "start_frame": 630,
+      "end_frame": 723,
+      "predicted_speech": 2.93,
+      "actual_speech": 2.93,
+      "source_line": 7,
+      "scene": "s07-tag-ending",
+      "character": "ha-my",
+      "emotion": "so",
+      "effects": [
+        {
+          "name": "dau-than",
+          "size": 0.14
+        }
+      ],
+      "speedLines": {
+        "style": "radial",
+        "intensity": 0.65,
+        "duration": 0.8
+      },
+      "actions": {
+        "ha-my": "recoil"
+      },
+      "sfx": [
+        "ding"
+      ]
+    }
+  ]
+}

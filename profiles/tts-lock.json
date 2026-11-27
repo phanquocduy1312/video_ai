@@ -1,0 +1,38 @@
+{
+  "schema": "film-kit-voice-lock/3.0",
+  "verified_at": "2026-11-27",
+  "venv": ".venv-tts",
+  "python": "3.12.16",
+  "sdk": {
+    "package": "vieneu",
+    "version": "3.8.5",
+    "repository": "https://github.com/pnnbao97/VieNeu-TTS",
+    "license": "Apache-2.0",
+    "commercial_use": true,
+    "dependencies": {
+      "onnxruntime": "1.32.0",
+      "soundfile": "0.14.0",
+      "numpy": "2.5.5",
+      "huggingface_hub": "2.5.0"
+    }
+  },
+  "models": [
+    {
+      "repo_id": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+      "revision": "61b85e3d937fbbacb387714180e8182823512523",
+      "sample_rate": 48000,
+      "runtime": "ONNX CPU",
+      "license": "Apache-2.0",
+      "commercial_use": true,
+      "preset_voices_commercial_allowed": true,
+      "notes": "Bundled preset voices (including Ngọc Huyền) are distributed under Apache-2.0 with voice-actor consent for commercial/monetized video production. Instant voice cloning of third parties requires separate explicit consent and is disabled in Film Kit default config."
+    },
+    {
+      "repo_id": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX",
+      "revision": "ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+      "license": "Apache-2.0",
+      "commercial_use": true
+    }
+  ]
+}
+
