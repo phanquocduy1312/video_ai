@@ -479,6 +479,7 @@ runs.forEach((run, ri) => {
       ...(rawP.parallax !== undefined ? { parallax: rawP.parallax } : {}),
       ...(rawP.motionBlur ? { motionBlur: true } : {}),
       ...(attachTo ? { attachTo } : {}),
+      ...(Number.isFinite(rawP.depthY) ? { depthY: rawP.depthY } : {}),
       keyframes: rawP.keyframes
         .map((k) => ({
           frame: start + toF(k.at ?? 0),

@@ -6,12 +6,20 @@
     "jsx": "react-jsx",
     "strict": true,
     "noEmit": true,
-    "lib": ["ES2022"],
+    "lib": [
+      "ES2022"
+    ],
     "esModuleInterop": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
-    "noUnusedLocals": true
+    "noUnusedLocals": true,
+    "allowImportingTsExtensions": true
   },
-  "include": ["src"],
-  "exclude": ["remotion.config.ts"]
+  "include": [
+    "src",
+    "tests"
+  ],
+  "exclude": [
+    "remotion.config.ts"
+  ]
 }

@@ -1,0 +1,48 @@
+{
+ "fps": 30,
+ "lines": [
+  {
+   "scene": "m22-rival-entrance",
+   "speaker": "narrator",
+   "pause_before": 0.25,
+   "character": "thao-vy",
+   "emotion": "nhech-mep",
+   "text": "Tổng giám đốc, tôi nghe dưới sảnh có thực tập sinh làm hỏng hợp đồng lớn nên lên xử lý ngay.",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.0,
+     "volume": 0.5
+    }
+   ],
+   "reactions": {
+    "ha-my": "gian",
+    "minh-luan": "lanh-lung"
+   }
+  },
+  {
+   "scene": "m22-rival-entrance",
+   "speaker": "narrator",
+   "text": "Đó là chị Đỗ Thảo Vy, trưởng phòng hành chính luôn kè kè bên tổng giám đốc."
+  },
+  {
+   "scene": "m23-rival-propose-fire",
+   "speaker": "narrator",
+   "character": "thao-vy",
+   "emotion": "nhech-mep",
+   "text": "Mới ngày đầu đã hậu đậu thế này, để tôi làm thủ tục sa thải cô ta luôn nhé?",
+   "focus": "speaker",
+   "zoom": 1.13,
+   "reactions": {
+    "ha-my": "gian"
+   }
+  },
+  {
+   "scene": "m23b-rival-pressure",
+   "speaker": "narrator",
+   "character": "thao-vy",
+   "emotion": "nhech-mep",
+   "text": "Hợp đồng mười tỷ là dự án trọng điểm quý này, Tập đoàn Trần Thị không thể giữ người thiếu chuyên nghiệp như vậy được."
+  }
+ ]
+}

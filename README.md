@@ -1,3 +1,36 @@
+# FILM KIT 4.0 (đang phát triển) — Anime Production Studio
+
+> Nhánh `main` = Film Kit 4.0 đang làm dở. Bản 3.0 gốc được giữ nguyên ở tag **`v3.0-baseline`**.
+> Repo chỉ chứa **code, tài liệu và dữ liệu JSON**. Ảnh/âm thanh/video (PNG, WAV, MP4, ~2,3 GB) **không** được đẩy lên (xem `.gitignore`), cần copy riêng.
+
+## Trạng thái 4.0 (2026-11-27)
+
+| Hạng mục | Trạng thái |
+|---|---|
+| Audit phim 10 phút | Xong: `audit/MOVIE-AUDIT.md` (timestamp, bằng chứng, nguyên nhân gốc) |
+| Engine v4 lõi (`engine/src/v4/`) | Xong + 16 unit test: skeleton/FK, two-bone IK + giới hạn khớp, walk khóa chân theo quãng đường (trượt chân = 0 px), 30 clip hành động, state machine, spring tóc/váy, look-at, face (chớp mắt, viseme, phản ứng lắng nghe), crowd (seed cố định, waypoint, A*, tránh va chạm, LOD), set layout (phối cảnh, sàn, vật cản, occluder), đạo cụ + continuity |
+| Tích hợp render | Xong: `prepare_v4.mjs` (post-pass), `SceneView` v4 (floor lock, sắp xếp chiều sâu, crowd, puppet, occluder, lớp môi trường lắc), `Actor` dùng face patch |
+| Face patch cho 3 nhân vật cũ | Có (`tools/rig/face_patches.py`) — miệng nói cho mọi biểu cảm; chớp mắt chỉ ở các biểu cảm qua QA. **Lần chạy cuối bị dừng giữa chừng → chạy lại 3 nhân vật** |
+| Test so sánh A/B/C | Đã render A và B (v3 vs v4, cùng thoại/giọng/thời lượng). C mới có ảnh tĩnh |
+| Nhân vật quần chúng / thư ký / lễ tân / bảo vệ | Đang là **tech puppet procedural (KHÔNG phải art sản xuất)** để chứng minh runtime. Cần Gemini tạo art phân lớp thật |
+| Chưa làm | `audit/ARCHITECTURE-DECISION.md`, `handoff/` (CLAUDE-TO-CHATGPT, GEMINI-ASSET-REQUESTS), cập nhật skill, Motion QA script, metrics so sánh, ZIP |
+
+## Chạy nhanh
+
+```bash
+cd engine && npm ci
+npm test                                   # 16 unit test engine v4
+python3 ../tools/build_v4_tests.py         # tạo film.json cho 3 test
+node scripts/prepare.mjs --film test-v4-a-lobby --voice
+npm run prepare-v4 -- --film test-v4-a-lobby
+npx remotion render Main ../audit/compare/test-a-lobby-v4-silent.mp4 --frames=0-535 --muted
+```
+
+Tạo lại dữ liệu cần ảnh gốc: `tools/slice_film.py` (cắt phim thành test), `tools/rig/face_patches.py characters/<id>`,
+`tools/rig/make_tech_puppet.py` (extras previs), `tools/rig/cut_set_layers.py library/sets/<set>.json`.
+
+---
+
 # FILM KIT 2.0 — Chibi Story Studio
 
 Bộ dự án dùng lại cho Gemini/Antigravity: phim hoạt hình chibi tổng tài – tiểu thư, ngôn tình, hài, kinh dị. Engine Remotion cố định, agent chỉ tạo kịch bản JSON, ảnh nhân vật/bối cảnh và chỉ đạo cảnh; không phải viết lại engine cho mỗi tập. Không yêu cầu Gemini API key nếu môi trường Antigravity của bạn có công cụ tạo ảnh và lưu được file.

@@ -1,0 +1,157 @@
+{
+ "id": "san-thuong",
+ "background": "library/backgrounds/san-thuong.png",
+ "horizonY": 0.44,
+ "refY": 0.95,
+ "refSize": 0.68,
+ "floor": [
+  [
+   0.0,
+   0.66
+  ],
+  [
+   0.6,
+   0.66
+  ],
+  [
+   0.6,
+   0.69
+  ],
+  [
+   1.0,
+   0.75
+  ],
+  [
+   1.0,
+   1.0
+  ],
+  [
+   0.0,
+   1.0
+  ]
+ ],
+ "obstacles": [
+  [
+   [
+    0.75,
+    0.62
+   ],
+   [
+    1.0,
+    0.62
+   ],
+   [
+    1.0,
+    0.82
+   ],
+   [
+    0.75,
+    0.82
+   ]
+  ]
+ ],
+ "occluders": [],
+ "waypoints": {
+  "offL": [
+   -0.14,
+   0.9
+  ],
+  "a": [
+   0.3,
+   0.82
+  ],
+  "b": [
+   0.6,
+   0.84
+  ],
+  "offR": [
+   1.14,
+   0.95
+  ]
+ },
+ "edges": [
+  [
+   "offL",
+   "a"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "b",
+   "offR"
+  ]
+ ],
+ "spawns": [
+  "offL",
+  "offR"
+ ],
+ "env": [
+  {
+   "id": "planters",
+   "poly": [
+    [
+     0.6,
+     0.44
+    ],
+    [
+     0.9,
+     0.44
+    ],
+    [
+     0.9,
+     0.7
+    ],
+    [
+     0.6,
+     0.7
+    ]
+   ],
+   "kind": "sway",
+   "pivotY": 0.68,
+   "amp": 0.6,
+   "period": 3.4,
+   "src": "library/sets/layers/san-thuong__planters.png",
+   "rect": [
+    0.5992005813953488,
+    0.4381510416666667,
+    0.9004360465116279,
+    0.701171875
+   ]
+  },
+  {
+   "id": "vines",
+   "poly": [
+    [
+     0.86,
+     0.33
+    ],
+    [
+     1.0,
+     0.33
+    ],
+    [
+     1.0,
+     0.66
+    ],
+    [
+     0.86,
+     0.66
+    ]
+   ],
+   "kind": "sway",
+   "pivotY": 0.36,
+   "amp": 0.5,
+   "period": 4.1,
+   "src": "library/sets/layers/san-thuong__vines.png",
+   "rect": [
+    0.8590116279069767,
+    0.328125,
+    1.0,
+    0.6608072916666666
+   ]
+  }
+ ],
+ "notes": "Sunset rooftop. Private: no crowd by design (emotional scene needs space)."
+}

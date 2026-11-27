@@ -10,7 +10,9 @@
     "qa": "node scripts/qa.mjs",
     "render": "node scripts/render.mjs",
     "render-shots": "node scripts/render_shots.mjs",
-    "typecheck": "tsc"
+    "typecheck": "tsc",
+    "test": "node --test tests/",
+    "prepare-v4": "node scripts/prepare_v4.mjs"
   },
   "dependencies": {
     "@remotion/cli": "4.0.543",

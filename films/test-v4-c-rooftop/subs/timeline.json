@@ -1,0 +1,69 @@
+{
+ "source_sha256": "64643d2c83169a22ec4e1fcde2b69b878a662912d99bd8308a6ef910ad72480b",
+ "fps": 30,
+ "duration": 20.9,
+ "duration_frames": 627,
+ "timing_source": "real-audio-measured",
+ "tts_lock": {
+  "sdk_version": "3.8.5",
+  "model_rev": "61b85e3d937fbbacb387714180e8182823512523",
+  "license": "Apache-2.0"
+ },
+ "speakers": {
+  "narrator": {
+   "profile": "vieneu-ngoc-huyen.json",
+   "voice": "VieNeu-TTS: Ngọc Huyền",
+   "srt": "all.srt"
+  }
+ },
+ "lines": [
+  {
+   "id": 106,
+   "speaker": "narrator",
+   "text": "Đúng là hai gia đình từng mong chúng ta có dịp gặp gỡ. Bố cô sợ cô chịu thiệt nên nhờ tôi âm thầm để mắt tới cô.",
+   "start": 0.2,
+   "end": 6.33,
+   "start_frame": 6,
+   "end_frame": 190,
+   "predicted_speech": 5.99,
+   "actual_speech": 5.99,
+   "source_line": 106,
+   "scene": "m79-rooftop-ceo-admit",
+   "character": "minh-luan",
+   "emotion": "binh-thuong",
+   "actions": {
+    "minh-luan": "nod"
+   }
+  },
+  {
+   "id": 107,
+   "speaker": "narrator",
+   "text": "Nhưng lý do tôi giữ cô ở lại làm trợ lý riêng không phải vì lời dặn của bác Lê, mà vì tôi thật sự khâm phục sự thẳng thắn của cô.",
+   "start": 6.53,
+   "end": 13.2,
+   "start_frame": 196,
+   "end_frame": 396,
+   "predicted_speech": 6.53,
+   "actual_speech": 6.53,
+   "source_line": 107,
+   "scene": "m79b-rooftop-ceo-honest",
+   "character": "minh-luan",
+   "emotion": "vui"
+  },
+  {
+   "id": 108,
+   "speaker": "narrator",
+   "text": "Cảm ơn anh đã giữ bí mật và tin tưởng tôi. Nhưng tôi muốn tự quyết định tương lai của mình, chứ không muốn kết hôn vì sự sắp đặt của người lớn.",
+   "start": 13.4,
+   "end": 20.89,
+   "start_frame": 402,
+   "end_frame": 627,
+   "predicted_speech": 7.35,
+   "actual_speech": 7.35,
+   "source_line": 108,
+   "scene": "m80-rooftop-ha-my-stance",
+   "character": "ha-my",
+   "emotion": "binh-thuong"
+  }
+ ]
+}

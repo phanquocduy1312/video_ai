@@ -30,7 +30,11 @@
         "parts/di-bo-ca-phe__f03.png",
         "parts/di-bo-ca-phe__f04.png"
       ],
-      "cycleFps": 9.0
+      "cycleFps": 9.0,
+      "handAnchor": [
+        0.785,
+        0.55
+      ]
     },
     "dung": {
       "canvas": [

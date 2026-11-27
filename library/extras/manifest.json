@@ -1,0 +1,236 @@
+{
+ "version": "4.0",
+ "note": "Tier C extras pool. previs-* = procedural tech puppets (NOT production art) until Gemini delivers rig-ready extras (handoff/GEMINI-ASSET-REQUESTS.json, tier C).",
+ "extras": [
+  {
+   "id": "previs-office-m1",
+   "rig": "library/extras/previs-office-m1/rig.json",
+   "heightScale": 1.0,
+   "activities": [
+    "walk",
+    "idle",
+    "wait",
+    "phone",
+    "talk",
+    "sit",
+    "type",
+    "read",
+    "drink",
+    "look"
+   ],
+   "tags": [
+    "office",
+    "lobby"
+   ],
+   "tier": "C",
+   "provenance": "tech-puppet (not production art)"
+  },
+  {
+   "id": "previs-office-m2",
+   "rig": "library/extras/previs-office-m2/rig.json",
+   "heightScale": 0.97,
+   "activities": [
+    "walk",
+    "idle",
+    "wait",
+    "phone",
+    "talk",
+    "sit",
+    "type",
+    "read",
+    "drink",
+    "look"
+   ],
+   "tags": [
+    "office",
+    "lobby",
+    "cafe"
+   ],
+   "tier": "C",
+   "provenance": "tech-puppet (not production art)"
+  },
+  {
+   "id": "previs-office-f1",
+   "rig": "library/extras/previs-office-f1/rig.json",
+   "heightScale": 0.94,
+   "activities": [
+    "walk",
+    "idle",
+    "wait",
+    "phone",
+    "talk",
+    "sit",
+    "type",
+    "read",
+    "drink",
+    "look"
+   ],
+   "tags": [
+    "office",
+    "lobby",
+    "cafe"
+   ],
+   "tier": "C",
+   "provenance": "tech-puppet (not production art)"
+  },
+  {
+   "id": "previs-office-f2",
+   "rig": "library/extras/previs-office-f2/rig.json",
+   "heightScale": 0.92,
+   "activities": [
+    "walk",
+    "idle",
+    "wait",
+    "phone",
+    "talk",
+    "sit",
+    "type",
+    "read",
+    "drink",
+    "look"
+   ],
+   "tags": [
+    "office",
+    "lobby"
+   ],
+   "tier": "C",
+   "provenance": "tech-puppet (not production art)"
+  },
+  {
+   "id": "previs-office-m3",
+   "rig": "library/extras/previs-office-m3/rig.json",
+   "heightScale": 1.02,
+   "activities": [
+    "walk",
+    "idle",
+    "wait",
+    "phone",
+    "talk",
+    "sit",
+    "type",
+    "read",
+    "drink",
+    "look"
+   ],
+   "tags": [
+    "office",
+    "lobby",
+    "cafe"
+   ],
+   "tier": "C",
+   "provenance": "tech-puppet (not production art)"
+  },
+  {
+   "id": "previs-office-f3",
+   "rig": "library/extras/previs-office-f3/rig.json",
+   "heightScale": 0.95,
+   "activities": [
+    "walk",
+    "idle",
+    "wait",
+    "phone",
+    "talk",
+    "sit",
+    "type",
+    "read",
+    "drink",
+    "look"
+   ],
+   "tags": [
+    "office",
+    "lobby"
+   ],
+   "tier": "C",
+   "provenance": "tech-puppet (not production art)"
+  },
+  {
+   "id": "previs-security",
+   "rig": "library/extras/previs-security/rig.json",
+   "heightScale": 1.04,
+   "activities": [
+    "walk",
+    "idle",
+    "wait",
+    "phone",
+    "talk",
+    "sit",
+    "type",
+    "read",
+    "drink",
+    "look"
+   ],
+   "tags": [
+    "security"
+   ],
+   "tier": "C",
+   "provenance": "tech-puppet (not production art)"
+  },
+  {
+   "id": "previs-reception",
+   "rig": "library/extras/previs-reception/rig.json",
+   "heightScale": 0.93,
+   "activities": [
+    "walk",
+    "idle",
+    "wait",
+    "phone",
+    "talk",
+    "sit",
+    "type",
+    "read",
+    "drink",
+    "look"
+   ],
+   "tags": [
+    "reception"
+   ],
+   "tier": "C",
+   "provenance": "tech-puppet (not production art)"
+  },
+  {
+   "id": "previs-barista",
+   "rig": "library/extras/previs-barista/rig.json",
+   "heightScale": 0.95,
+   "activities": [
+    "walk",
+    "idle",
+    "wait",
+    "phone",
+    "talk",
+    "sit",
+    "type",
+    "read",
+    "drink",
+    "look"
+   ],
+   "tags": [
+    "cafe-staff"
+   ],
+   "tier": "C",
+   "provenance": "tech-puppet (not production art)"
+  },
+  {
+   "id": "previs-guest-f",
+   "rig": "library/extras/previs-guest-f/rig.json",
+   "heightScale": 0.9,
+   "activities": [
+    "walk",
+    "idle",
+    "wait",
+    "phone",
+    "talk",
+    "sit",
+    "type",
+    "read",
+    "drink",
+    "look"
+   ],
+   "tags": [
+    "cafe",
+    "lobby"
+   ],
+   "tier": "C",
+   "provenance": "tech-puppet (not production art)"
+  }
+ ]
+}

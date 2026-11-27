@@ -1,0 +1,169 @@
+{
+ "id": "van-phong-ngay",
+ "background": "library/backgrounds/van-phong-ngay.png",
+ "horizonY": 0.42,
+ "refY": 0.95,
+ "refSize": 0.66,
+ "floor": [
+  [
+   0.0,
+   0.73
+  ],
+  [
+   0.15,
+   0.62
+  ],
+  [
+   0.84,
+   0.62
+  ],
+  [
+   1.0,
+   0.73
+  ],
+  [
+   1.0,
+   1.0
+  ],
+  [
+   0.0,
+   1.0
+  ]
+ ],
+ "obstacles": [
+  [
+   [
+    0.31,
+    0.62
+   ],
+   [
+    0.695,
+    0.62
+   ],
+   [
+    0.695,
+    0.705
+   ],
+   [
+    0.31,
+    0.705
+   ]
+  ],
+  [
+   [
+    0.17,
+    0.6
+   ],
+   [
+    0.24,
+    0.6
+   ],
+   [
+    0.24,
+    0.65
+   ],
+   [
+    0.17,
+    0.65
+   ]
+  ]
+ ],
+ "occluders": [
+  {
+   "id": "ceo-desk",
+   "poly": [
+    [
+     0.31,
+     0.48
+    ],
+    [
+     0.698,
+     0.48
+    ],
+    [
+     0.698,
+     0.705
+    ],
+    [
+     0.31,
+     0.705
+    ]
+   ],
+   "frontY": 0.705,
+   "xRange": [
+    0.31,
+    0.698
+   ],
+   "src": "library/sets/layers/van-phong-ngay__ceo-desk.png",
+   "rect": [
+    0.3092296511627907,
+    0.478515625,
+    0.6984011627906976,
+    0.7057291666666666
+   ]
+  }
+ ],
+ "waypoints": {
+  "offL": [
+   -0.14,
+   0.86
+  ],
+  "offR": [
+   1.14,
+   0.88
+  ],
+  "door": [
+   0.06,
+   0.8
+  ],
+  "front": [
+   0.5,
+   0.8
+  ],
+  "deskL": [
+   0.27,
+   0.72
+  ],
+  "deskR": [
+   0.74,
+   0.72
+  ]
+ },
+ "edges": [
+  [
+   "offL",
+   "door"
+  ],
+  [
+   "door",
+   "deskL"
+  ],
+  [
+   "deskL",
+   "front"
+  ],
+  [
+   "front",
+   "deskR"
+  ],
+  [
+   "deskR",
+   "offR"
+  ]
+ ],
+ "spawns": [
+  "offL",
+  "offR"
+ ],
+ "spots": [
+  {
+   "id": "desk-front",
+   "at": [
+    0.5,
+    0.72
+   ],
+   "kind": "desk"
+  }
+ ],
+ "notes": "CEO private office. Entry from screen-left (door off-frame)."
+}

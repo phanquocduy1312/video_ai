@@ -228,6 +228,8 @@ export type PropData = {
   parallax?: number;
   motionBlur?: boolean;
   attachTo?: PropAttach;
+  /** Film Kit 4.0: ground depth (normalised foot-y) so the prop joins the depth-sorted render list */
+  depthY?: number;
   keyframes: PropKeyframe[];
 };
 

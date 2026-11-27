@@ -1,0 +1,759 @@
+{
+ "id": "previs-security",
+ "skeleton": "chibi-biped-v1",
+ "height": 1000,
+ "provenance": "tech-puppet (not production art)",
+ "views": {
+  "q-right": {
+   "parts": [
+    {
+     "id": "hairBack",
+     "bone": "hairBack",
+     "src": "hairBack.png",
+     "pivot": [
+      240,
+      60
+     ],
+     "size": [
+      470,
+      180
+     ],
+     "z": 1
+    },
+    {
+     "id": "thighF",
+     "bone": "thighF",
+     "src": "thighF.png",
+     "pivot": [
+      34,
+      34
+     ],
+     "size": [
+      68,
+      218
+     ],
+     "z": 2
+    },
+    {
+     "id": "shinF",
+     "bone": "shinF",
+     "src": "shinF.png",
+     "pivot": [
+      30,
+      30
+     ],
+     "size": [
+      60,
+      210
+     ],
+     "z": 3
+    },
+    {
+     "id": "footF",
+     "bone": "footF",
+     "src": "footF.png",
+     "pivot": [
+      30,
+      18
+     ],
+     "size": [
+      92,
+      58
+     ],
+     "z": 4
+    },
+    {
+     "id": "upperArmF",
+     "bone": "upperArmF",
+     "src": "upperArmF.png",
+     "pivot": [
+      24,
+      24
+     ],
+     "size": [
+      48,
+      140
+     ],
+     "z": 5
+    },
+    {
+     "id": "foreArmF",
+     "bone": "foreArmF",
+     "src": "foreArmF.png",
+     "pivot": [
+      21,
+      21
+     ],
+     "size": [
+      42,
+      126
+     ],
+     "z": 6
+    },
+    {
+     "id": "handF-relaxed",
+     "bone": "handF",
+     "src": "handF-relaxed.png",
+     "pivot": [
+      26,
+      20
+     ],
+     "size": [
+      52,
+      66
+     ],
+     "z": 7,
+     "group": "handF",
+     "variant": "default"
+    },
+    {
+     "id": "handF-fist",
+     "bone": "handF",
+     "src": "handF-fist.png",
+     "pivot": [
+      26,
+      20
+     ],
+     "size": [
+      52,
+      66
+     ],
+     "z": 7,
+     "group": "handF",
+     "variant": "fist"
+    },
+    {
+     "id": "handF-open",
+     "bone": "handF",
+     "src": "handF-open.png",
+     "pivot": [
+      26,
+      20
+     ],
+     "size": [
+      52,
+      66
+     ],
+     "z": 7,
+     "group": "handF",
+     "variant": "open"
+    },
+    {
+     "id": "handF-grip",
+     "bone": "handF",
+     "src": "handF-grip.png",
+     "pivot": [
+      26,
+      20
+     ],
+     "size": [
+      52,
+      66
+     ],
+     "z": 7,
+     "group": "handF",
+     "variant": "grip"
+    },
+    {
+     "id": "waist",
+     "bone": "spine",
+     "src": "waist.png",
+     "pivot": [
+      70,
+      70
+     ],
+     "size": [
+      140,
+      100
+     ],
+     "z": 8
+    },
+    {
+     "id": "hips",
+     "bone": "pelvis",
+     "src": "hips.png",
+     "pivot": [
+      75,
+      25
+     ],
+     "size": [
+      150,
+      80
+     ],
+     "z": 9
+    },
+    {
+     "id": "thighN",
+     "bone": "thighN",
+     "src": "thighN.png",
+     "pivot": [
+      34,
+      34
+     ],
+     "size": [
+      68,
+      218
+     ],
+     "z": 10
+    },
+    {
+     "id": "shinN",
+     "bone": "shinN",
+     "src": "shinN.png",
+     "pivot": [
+      30,
+      30
+     ],
+     "size": [
+      60,
+      210
+     ],
+     "z": 11
+    },
+    {
+     "id": "footN",
+     "bone": "footN",
+     "src": "footN.png",
+     "pivot": [
+      30,
+      18
+     ],
+     "size": [
+      92,
+      58
+     ],
+     "z": 12
+    },
+    {
+     "id": "torso",
+     "bone": "chest",
+     "src": "torso.png",
+     "pivot": [
+      90,
+      110
+     ],
+     "size": [
+      180,
+      235
+     ],
+     "z": 14
+    },
+    {
+     "id": "tie",
+     "bone": "tie",
+     "src": "tie.png",
+     "pivot": [
+      16,
+      10
+     ],
+     "size": [
+      32,
+      105
+     ],
+     "z": 15
+    },
+    {
+     "id": "head",
+     "bone": "head",
+     "src": "head.png",
+     "pivot": [
+      235,
+      450
+     ],
+     "size": [
+      480,
+      475
+     ],
+     "z": 16
+    },
+    {
+     "id": "hairFront",
+     "bone": "hairFront",
+     "src": "hairFront.png",
+     "pivot": [
+      245,
+      200
+     ],
+     "size": [
+      490,
+      360
+     ],
+     "z": 20
+    },
+    {
+     "id": "upperArmN",
+     "bone": "upperArmN",
+     "src": "upperArmN.png",
+     "pivot": [
+      24,
+      24
+     ],
+     "size": [
+      48,
+      140
+     ],
+     "z": 21
+    },
+    {
+     "id": "foreArmN",
+     "bone": "foreArmN",
+     "src": "foreArmN.png",
+     "pivot": [
+      21,
+      21
+     ],
+     "size": [
+      42,
+      126
+     ],
+     "z": 22
+    },
+    {
+     "id": "handN-relaxed",
+     "bone": "handN",
+     "src": "handN-relaxed.png",
+     "pivot": [
+      34,
+      24
+     ],
+     "size": [
+      74,
+      94
+     ],
+     "z": 23,
+     "group": "handN",
+     "variant": "default"
+    },
+    {
+     "id": "handN-fist",
+     "bone": "handN",
+     "src": "handN-fist.png",
+     "pivot": [
+      34,
+      24
+     ],
+     "size": [
+      74,
+      94
+     ],
+     "z": 23,
+     "group": "handN",
+     "variant": "fist"
+    },
+    {
+     "id": "handN-open",
+     "bone": "handN",
+     "src": "handN-open.png",
+     "pivot": [
+      34,
+      24
+     ],
+     "size": [
+      74,
+      94
+     ],
+     "z": 23,
+     "group": "handN",
+     "variant": "open"
+    },
+    {
+     "id": "handN-grip",
+     "bone": "handN",
+     "src": "handN-grip.png",
+     "pivot": [
+      34,
+      24
+     ],
+     "size": [
+      74,
+      94
+     ],
+     "z": 23,
+     "group": "handN",
+     "variant": "grip"
+    },
+    {
+     "id": "handN-point",
+     "bone": "handN",
+     "src": "handN-point.png",
+     "pivot": [
+      34,
+      24
+     ],
+     "size": [
+      74,
+      94
+     ],
+     "z": 23,
+     "group": "handN",
+     "variant": "point"
+    },
+    {
+     "id": "handN-phone",
+     "bone": "handN",
+     "src": "handN-phone.png",
+     "pivot": [
+      34,
+      24
+     ],
+     "size": [
+      74,
+      94
+     ],
+     "z": 23,
+     "group": "handN",
+     "variant": "phone"
+    },
+    {
+     "id": "handN-hold",
+     "bone": "handN",
+     "src": "handN-hold.png",
+     "pivot": [
+      34,
+      24
+     ],
+     "size": [
+      74,
+      94
+     ],
+     "z": 23,
+     "group": "handN",
+     "variant": "hold"
+    }
+   ],
+   "face": {
+    "bone": "head",
+    "eyes": {
+     "open": {
+      "src": "face-eyes-open.png",
+      "at": [
+       -80,
+       -245
+      ],
+      "size": [
+       205,
+       80
+      ]
+     },
+     "wide": {
+      "src": "face-eyes-wide.png",
+      "at": [
+       -80,
+       -245
+      ],
+      "size": [
+       205,
+       80
+      ]
+     },
+     "half": {
+      "src": "face-eyes-half.png",
+      "at": [
+       -80,
+       -245
+      ],
+      "size": [
+       205,
+       80
+      ]
+     },
+     "closed": {
+      "src": "face-eyes-closed.png",
+      "at": [
+       -80,
+       -245
+      ],
+      "size": [
+       205,
+       80
+      ]
+     },
+     "happy": {
+      "src": "face-eyes-happy.png",
+      "at": [
+       -80,
+       -245
+      ],
+      "size": [
+       205,
+       80
+      ]
+     },
+     "closed-soft": {
+      "src": "face-eyes-closed.png",
+      "at": [
+       -80,
+       -245
+      ],
+      "size": [
+       205,
+       80
+      ]
+     },
+     "look-down": {
+      "src": "face-eyes-half.png",
+      "at": [
+       -80,
+       -245
+      ],
+      "size": [
+       205,
+       80
+      ]
+     }
+    },
+    "brows": {
+     "neutral": {
+      "src": "face-brows-neutral.png",
+      "at": [
+       -70,
+       -296
+      ],
+      "size": [
+       180,
+       54
+      ]
+     },
+     "raised": {
+      "src": "face-brows-raised.png",
+      "at": [
+       -70,
+       -296
+      ],
+      "size": [
+       180,
+       54
+      ]
+     },
+     "angry": {
+      "src": "face-brows-angry.png",
+      "at": [
+       -70,
+       -296
+      ],
+      "size": [
+       180,
+       54
+      ]
+     },
+     "sad": {
+      "src": "face-brows-sad.png",
+      "at": [
+       -70,
+       -296
+      ],
+      "size": [
+       180,
+       54
+      ]
+     },
+     "worried": {
+      "src": "face-brows-worried.png",
+      "at": [
+       -70,
+       -296
+      ],
+      "size": [
+       180,
+       54
+      ]
+     },
+     "skeptical": {
+      "src": "face-brows-skeptical.png",
+      "at": [
+       -70,
+       -296
+      ],
+      "size": [
+       180,
+       54
+      ]
+     }
+    },
+    "mouth": {
+     "X": {
+      "src": "face-mouth-X.png",
+      "at": [
+       2,
+       -135
+      ],
+      "size": [
+       80,
+       75
+      ]
+     },
+     "MBP": {
+      "src": "face-mouth-MBP.png",
+      "at": [
+       2,
+       -135
+      ],
+      "size": [
+       80,
+       75
+      ]
+     },
+     "smile": {
+      "src": "face-mouth-smile.png",
+      "at": [
+       2,
+       -135
+      ],
+      "size": [
+       80,
+       75
+      ]
+     },
+     "smirk": {
+      "src": "face-mouth-smirk.png",
+      "at": [
+       2,
+       -135
+      ],
+      "size": [
+       80,
+       75
+      ]
+     },
+     "frown": {
+      "src": "face-mouth-frown.png",
+      "at": [
+       2,
+       -135
+      ],
+      "size": [
+       80,
+       75
+      ]
+     },
+     "pout": {
+      "src": "face-mouth-pout.png",
+      "at": [
+       2,
+       -135
+      ],
+      "size": [
+       80,
+       75
+      ]
+     },
+     "A": {
+      "src": "face-mouth-A.png",
+      "at": [
+       2,
+       -135
+      ],
+      "size": [
+       80,
+       75
+      ]
+     },
+     "E": {
+      "src": "face-mouth-E.png",
+      "at": [
+       2,
+       -135
+      ],
+      "size": [
+       80,
+       75
+      ]
+     },
+     "I": {
+      "src": "face-mouth-I.png",
+      "at": [
+       2,
+       -135
+      ],
+      "size": [
+       80,
+       75
+      ]
+     },
+     "O": {
+      "src": "face-mouth-O.png",
+      "at": [
+       2,
+       -135
+      ],
+      "size": [
+       80,
+       75
+      ]
+     },
+     "U": {
+      "src": "face-mouth-U.png",
+      "at": [
+       2,
+       -135
+      ],
+      "size": [
+       80,
+       75
+      ]
+     },
+     "FV": {
+      "src": "face-mouth-FV.png",
+      "at": [
+       2,
+       -135
+      ],
+      "size": [
+       80,
+       75
+      ]
+     },
+     "open-shock": {
+      "src": "face-mouth-open-shock.png",
+      "at": [
+       2,
+       -135
+      ],
+      "size": [
+       80,
+       75
+      ]
+     },
+     "grit": {
+      "src": "face-mouth-grit.png",
+      "at": [
+       2,
+       -135
+      ],
+      "size": [
+       80,
+       75
+      ]
+     }
+    },
+    "iris": {
+     "src": "face-iris.png",
+     "mask": "face-iris-mask.png",
+     "at": [
+      -80,
+      -245
+     ],
+     "size": [
+      205,
+      80
+     ],
+     "range": [
+      9,
+      6
+     ]
+    },
+    "blush": {
+     "src": "face-blush.png",
+     "at": [
+      -120,
+      -170
+     ],
+     "size": [
+      270,
+      60
+     ]
+    }
+   }
+  }
+ }
+}

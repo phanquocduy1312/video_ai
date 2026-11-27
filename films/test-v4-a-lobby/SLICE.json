@@ -1,0 +1,21 @@
+{
+ "source": "films/tong-tai-movie-01",
+ "t0": 19.4,
+ "t1": 37.266666666666666,
+ "frames": [
+  582,
+  1118
+ ],
+ "scenes": [
+  "m03-pov-walk-folder",
+  "m04-walk-collision",
+  "m05-insert-spill",
+  "m06-cu-ceo-angry"
+ ],
+ "line_ids": [
+  5,
+  6,
+  7,
+  8
+ ]
+}

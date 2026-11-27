@@ -1,0 +1,19 @@
+{
+ "source": "films/tong-tai-movie-01",
+ "t0": 539.9,
+ "t1": 560.8,
+ "frames": [
+  16197,
+  16824
+ ],
+ "scenes": [
+  "m79-rooftop-ceo-admit",
+  "m79b-rooftop-ceo-honest",
+  "m80-rooftop-ha-my-stance"
+ ],
+ "line_ids": [
+  106,
+  107,
+  108
+ ]
+}

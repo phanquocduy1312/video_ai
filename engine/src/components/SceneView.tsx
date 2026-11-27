@@ -18,12 +18,25 @@ import { Actor } from "./Actor";
 import { Atmosphere } from "./Atmosphere";
 import { ImpactOverlay, LightingOverlay, PropLayer, SpeedLinesOverlay } from "./CinematicOverlays";
 import { Effects } from "./Effects";
+import { crowdItems, EnvLayers, occluderItems, puppetItems, RenderItemView, type RenderItem } from "../v4/SceneLayers.tsx";
+import type { FilmData4 } from "../v4/types4.ts";
 
 type Props = { scene: SceneData; data: FilmData; f: number; hidden: boolean; W: number; H: number; fps: number };
 
 export const SceneView: React.FC<Props> = ({ scene: s, data, f, hidden, W, H, fps }) => {
   const st = sceneStyle(s, f, W);
-  const cam = cameraTransform(s, f, W, H);
+  const camRaw = cameraTransform(s, f, W, H);
+  // Film Kit 4.0 floor lock has no background overscan: keep every camera move inside the plate
+  // (transform origin is 50% 55%), so re-framing never exposes the frame edge.
+  const isFloorLocked = Boolean((data as unknown as { v4?: FilmData4 }).v4?.scenes?.[s.id]?.floorLock);
+  const cam = isFloorLocked
+    ? {
+        ...camRaw,
+        scale: Math.max(1, camRaw.scale),
+        tx: clamp(camRaw.tx, -(W * 0.5) * (Math.max(1, camRaw.scale) - 1), W * 0.5 * (Math.max(1, camRaw.scale) - 1)),
+        ty: clamp(camRaw.ty, -(H * 0.45) * (Math.max(1, camRaw.scale) - 1), H * 0.55 * (Math.max(1, camRaw.scale) - 1)),
+      }
+    : camRaw;
   const shake = shakeAt(s, f, H);
   const speedWin = speedLinesAt(s, f);
   const impact = impactAt(s, f);
@@ -61,10 +74,15 @@ export const SceneView: React.FC<Props> = ({ scene: s, data, f, hidden, W, H, fp
     }
   }
 
+  // Film Kit 4.0: scenes staged on a set layout lock the floor plate to the actors (same transform) so feet
+  // never slide over the floor during camera moves. Legacy scenes keep the 3.0 parallax (0.65x).
+  const v4 = (data as unknown as { v4?: FilmData4 }).v4;
+  const sv = v4?.scenes?.[s.id];
+  const floorLock = Boolean(sv?.floorLock);
   // Parallax da lop (background cham hon 0.65x, midground 0.85x, actor 1.0x, foreground nhanh hon 1.35x)
-  const bgTx = cam.tx * 0.65 + shake.x * 0.7;
-  const bgTy = cam.ty * 0.65 + shake.y * 0.7;
-  const bgScale = 1.04 + (cam.scale - 1) * 0.78 + (s.blur > 0 ? 0.04 : 0.02);
+  const bgTx = floorLock ? cam.tx + shake.x : cam.tx * 0.65 + shake.x * 0.7;
+  const bgTy = floorLock ? cam.ty + shake.y : cam.ty * 0.65 + shake.y * 0.7;
+  const bgScale = floorLock ? cam.scale : 1.04 + (cam.scale - 1) * 0.78 + (s.blur > 0 ? 0.04 : 0.02);
 
   const fgTx = cam.tx * 1.35 + shake.x * 1.25;
   const fgTy = cam.ty * 1.35 + shake.y * 1.25;
@@ -75,8 +93,10 @@ export const SceneView: React.FC<Props> = ({ scene: s, data, f, hidden, W, H, fp
   const line = lineAt(data.lines, f);
   const actors = [...s.actors].sort((a, b) => a.z - b.z);
   const propsList = [...(s.props ?? [])].sort((a, b) => a.z - b.z);
-  const backProps = propsList.filter((p) => p.z < 0);
-  const frontProps = propsList.filter((p) => p.z >= 0);
+  // v4: props with depthY are depth-sorted with characters/occluders instead of drawn in a fixed layer
+  const backProps = propsList.filter((p) => p.z < 0 && p.depthY === undefined);
+  const frontProps = propsList.filter((p) => p.z >= 0 && p.depthY === undefined);
+  const depthProps = propsList.filter((p) => p.depthY !== undefined);
   const atmospheres = [s.atmosphere, ...(s.atmosphereExtra ?? [])].filter((k) => k !== "none");
   const parallaxOffset = { x: cam.tx, y: cam.ty };
   const activeSpeakerId = line && line.scene === s.id ? line.speaker : null;
@@ -100,7 +120,7 @@ export const SceneView: React.FC<Props> = ({ scene: s, data, f, hidden, W, H, fp
         {/* LOP 1: Hau canh (parallax 0.65x) */}
         <AbsoluteFill
           style={{
-            transform: `translate(${bgTx}px, ${bgTy}px) rotate(${cam.rotate * 0.7}deg) scale(${bgScale})`,
+            transform: `translate(${bgTx}px, ${bgTy}px) rotate(${cam.rotate * (floorLock ? 1 : 0.7)}deg) scale(${bgScale})`,
             transformOrigin: "50% 55%",
           }}
         >
@@ -115,6 +135,11 @@ export const SceneView: React.FC<Props> = ({ scene: s, data, f, hidden, W, H, fp
                 filter: s.blur > 0 ? `blur(${s.blur}px)` : undefined,
               }}
             />
+          ) : null}
+          {sv ? (
+            <div style={{ position: "absolute", inset: 0, filter: s.blur > 0 ? `blur(${s.blur}px)` : undefined }}>
+              <EnvLayers sv={sv} f={f} fps={fps} W={W} H={H} />
+            </div>
           ) : null}
           {s.midground ? (
             <Img
@@ -155,11 +180,13 @@ export const SceneView: React.FC<Props> = ({ scene: s, data, f, hidden, W, H, fp
             />
           ) : null}
 
-          {actors.map((a) => {
+          {(() => {
+            const renderLegacy = (a: (typeof actors)[number]) => {
             const ch = data.characters[a.id];
             const voiceKey = line && line.scene === s.id && line.speaker === a.id && line.voiceRole ? line.voiceRole : a.id;
             return ch ? (
               <Actor
+                facePatches={v4?.facePatches?.[a.id]}
                 key={a.id}
                 actor={a}
                 character={ch}
@@ -174,7 +201,46 @@ export const SceneView: React.FC<Props> = ({ scene: s, data, f, hidden, W, H, fp
                 parallaxOffset={parallaxOffset}
               />
             ) : null;
-          })}
+            };
+            if (!sv || !v4) return actors.map(renderLegacy);
+            // v4: one depth-sorted list (feet lower on screen = closer = drawn later)
+            const legacyFoot: Record<string, number> = {};
+            const legacyHeads: Record<string, [number, number]> = {};
+            for (const a of actors) {
+              const ev = evaluateActor(a, stateAt(a.states, f), f);
+              legacyFoot[a.id] = ev.y;
+              legacyHeads[a.id] = [ev.x, ev.y - ev.size * 0.8];
+            }
+            const ctx = { f, fps, W, H, sceneStart: s.start, sceneEnd: s.end, v4, sv, envelope: data.mouthEnvelopes?.narrator, visemes: data.mouthVisemes?.narrator };
+            const items: Array<RenderItem | { kind: "legacy-actor"; footY: number; z: number; a: (typeof actors)[number] }> = [
+              ...actors.map((a) => ({ kind: "legacy-actor" as const, footY: legacyFoot[a.id], z: a.z, a })),
+              ...puppetItems(ctx, legacyHeads),
+              ...crowdItems(ctx, Object.values(legacyFoot)),
+              ...occluderItems(sv),
+            ];
+            const depthItems = depthProps.map((p) => ({ kind: "depth-prop" as const, footY: p.depthY as number, z: p.z, p }));
+            const all = [...items, ...depthItems].sort((p, q) => p.footY - q.footY || p.z - q.z);
+            return all.map((it) =>
+              it.kind === "legacy-actor" ? (
+                <div key={`la-${it.a.id}`}>{renderLegacy(it.a)}</div>
+              ) : it.kind === "depth-prop" ? (
+                <PropLayer
+                  key={`dp-${it.p.id}`}
+                  propsList={[{ ...it.p, z: 0 }] /* z-index would override the depth order */}
+                  actors={actors}
+                  characters={data.characters}
+                  sceneEnd={s.end}
+                  fps={fps}
+                  f={f}
+                  W={W}
+                  H={H}
+                  parallaxOffset={parallaxOffset}
+                />
+              ) : (
+                <RenderItemView key={(it as { key: string }).key} item={it as RenderItem} W={W} H={H} />
+              ),
+            );
+          })()}
 
           {frontProps.length ? (
             <PropLayer

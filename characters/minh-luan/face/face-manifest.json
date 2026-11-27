@@ -1,0 +1,617 @@
+{
+ "character": "minh-luan",
+ "method": "registered-variant patch transfer (tools/rig/face_patches.py)",
+ "patches": {
+  "blink__cam-ho-so__binh-thuong": {
+   "file": "face/blink__cam-ho-so__binh-thuong.png",
+   "offset": [
+    278,
+    595
+   ],
+   "size": [
+    284,
+    91
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.358,
+    "status": "reject"
+   }
+  },
+  "mouth-open__cam-ho-so__binh-thuong": {
+   "file": "face/mouth-open__cam-ho-so__binh-thuong.png",
+   "offset": [
+    386,
+    727
+   ],
+   "size": [
+    91,
+    62
+   ],
+   "qa": {
+    "source": "dung/gian",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "mouth-wide__cam-ho-so__binh-thuong": {
+   "file": "face/mouth-wide__cam-ho-so__binh-thuong.png",
+   "offset": [
+    382,
+    717
+   ],
+   "size": [
+    100,
+    72
+   ],
+   "qa": {
+    "source": "dung/gian",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "blink__dung__binh-thuong": {
+   "file": "face/blink__dung__binh-thuong.png",
+   "offset": [
+    278,
+    595
+   ],
+   "size": [
+    284,
+    91
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.351,
+    "status": "reject"
+   }
+  },
+  "mouth-open__dung__binh-thuong": {
+   "file": "face/mouth-open__dung__binh-thuong.png",
+   "offset": [
+    386,
+    727
+   ],
+   "size": [
+    91,
+    62
+   ],
+   "qa": {
+    "source": "dung/gian",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "mouth-wide__dung__binh-thuong": {
+   "file": "face/mouth-wide__dung__binh-thuong.png",
+   "offset": [
+    382,
+    717
+   ],
+   "size": [
+    100,
+    72
+   ],
+   "qa": {
+    "source": "dung/gian",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "blink__dung__gian": {
+   "file": "face/blink__dung__gian.png",
+   "offset": [
+    277,
+    594
+   ],
+   "size": [
+    285,
+    92
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 1.407,
+    "status": "reject"
+   }
+  },
+  "mouth-open__dung__gian": {
+   "file": "face/mouth-open__dung__gian.png",
+   "offset": [
+    386,
+    727
+   ],
+   "size": [
+    91,
+    62
+   ],
+   "qa": {
+    "source": "dung/gian",
+    "same_expression": true,
+    "status": "ok"
+   }
+  },
+  "mouth-wide__dung__gian": {
+   "file": "face/mouth-wide__dung__gian.png",
+   "offset": [
+    382,
+    717
+   ],
+   "size": [
+    100,
+    72
+   ],
+   "qa": {
+    "source": "dung/gian",
+    "same_expression": true,
+    "status": "ok"
+   }
+  },
+  "blink__dung__ngac-nhien": {
+   "file": "face/blink__dung__ngac-nhien.png",
+   "offset": [
+    280,
+    594
+   ],
+   "size": [
+    282,
+    95
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.584,
+    "status": "reject"
+   }
+  },
+  "mouth-open__dung__ngac-nhien": {
+   "file": "face/mouth-open__dung__ngac-nhien.png",
+   "offset": [
+    386,
+    727
+   ],
+   "size": [
+    91,
+    62
+   ],
+   "qa": {
+    "source": "dung/gian",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "mouth-wide__dung__ngac-nhien": {
+   "file": "face/mouth-wide__dung__ngac-nhien.png",
+   "offset": [
+    382,
+    717
+   ],
+   "size": [
+    100,
+    72
+   ],
+   "qa": {
+    "source": "dung/gian",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "blink__dung__nhech-mep": {
+   "file": "face/blink__dung__nhech-mep.png",
+   "offset": [
+    280,
+    594
+   ],
+   "size": [
+    283,
+    92
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.362,
+    "status": "reject"
+   }
+  },
+  "mouth-open__dung__nhech-mep": {
+   "file": "face/mouth-open__dung__nhech-mep.png",
+   "offset": [
+    381,
+    726
+   ],
+   "size": [
+    96,
+    42
+   ],
+   "qa": {
+    "source": "khoanh-tay/nhech-mep",
+    "same_expression": true,
+    "status": "ok"
+   }
+  },
+  "blink__dung__tram-tu": {
+   "file": "face/blink__dung__tram-tu.png",
+   "offset": [
+    280,
+    603
+   ],
+   "size": [
+    282,
+    83
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.096,
+    "status": "reject"
+   }
+  },
+  "mouth-open__dung__tram-tu": {
+   "file": "face/mouth-open__dung__tram-tu.png",
+   "offset": [
+    386,
+    727
+   ],
+   "size": [
+    91,
+    62
+   ],
+   "qa": {
+    "source": "dung/gian",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "mouth-wide__dung__tram-tu": {
+   "file": "face/mouth-wide__dung__tram-tu.png",
+   "offset": [
+    382,
+    717
+   ],
+   "size": [
+    100,
+    72
+   ],
+   "qa": {
+    "source": "dung/gian",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "blink__dung__vui": {
+   "file": "face/blink__dung__vui.png",
+   "offset": [
+    280,
+    595
+   ],
+   "size": [
+    282,
+    91
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.385,
+    "status": "reject"
+   }
+  },
+  "mouth-open__dung__vui": {
+   "file": "face/mouth-open__dung__vui.png",
+   "offset": [
+    381,
+    725
+   ],
+   "size": [
+    96,
+    43
+   ],
+   "qa": {
+    "source": "khoanh-tay/nhech-mep",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "blink__khoanh-tay__binh-thuong": {
+   "file": "face/blink__khoanh-tay__binh-thuong.png",
+   "offset": [
+    278,
+    595
+   ],
+   "size": [
+    284,
+    91
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.357,
+    "status": "reject"
+   }
+  },
+  "mouth-open__khoanh-tay__binh-thuong": {
+   "file": "face/mouth-open__khoanh-tay__binh-thuong.png",
+   "offset": [
+    386,
+    727
+   ],
+   "size": [
+    91,
+    62
+   ],
+   "qa": {
+    "source": "dung/gian",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "mouth-wide__khoanh-tay__binh-thuong": {
+   "file": "face/mouth-wide__khoanh-tay__binh-thuong.png",
+   "offset": [
+    382,
+    717
+   ],
+   "size": [
+    100,
+    72
+   ],
+   "qa": {
+    "source": "dung/gian",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "blink__khoanh-tay__do-mat": {
+   "file": "face/blink__khoanh-tay__do-mat.png",
+   "offset": [
+    280,
+    594
+   ],
+   "size": [
+    282,
+    100
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.568,
+    "status": "reject"
+   }
+  },
+  "mouth-open__khoanh-tay__do-mat": {
+   "file": "face/mouth-open__khoanh-tay__do-mat.png",
+   "offset": [
+    381,
+    725
+   ],
+   "size": [
+    96,
+    43
+   ],
+   "qa": {
+    "source": "khoanh-tay/nhech-mep",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "blink__khoanh-tay__lanh-lung": {
+   "file": "face/blink__khoanh-tay__lanh-lung.png",
+   "offset": [
+    280,
+    603
+   ],
+   "size": [
+    282,
+    83
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.0,
+    "status": "ok"
+   }
+  },
+  "mouth-open__khoanh-tay__lanh-lung": {
+   "file": "face/mouth-open__khoanh-tay__lanh-lung.png",
+   "offset": [
+    415,
+    732
+   ],
+   "size": [
+    52,
+    23
+   ],
+   "qa": {
+    "source": "khoanh-tay/lanh-lung",
+    "same_expression": true,
+    "status": "ok"
+   }
+  },
+  "blink__khoanh-tay__nhech-mep": {
+   "file": "face/blink__khoanh-tay__nhech-mep.png",
+   "offset": [
+    280,
+    594
+   ],
+   "size": [
+    283,
+    92
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.419,
+    "status": "reject"
+   }
+  },
+  "mouth-open__khoanh-tay__nhech-mep": {
+   "file": "face/mouth-open__khoanh-tay__nhech-mep.png",
+   "offset": [
+    381,
+    726
+   ],
+   "size": [
+    96,
+    42
+   ],
+   "qa": {
+    "source": "khoanh-tay/nhech-mep",
+    "same_expression": true,
+    "status": "ok"
+   }
+  },
+  "blink__khoanh-tay__tram-tu": {
+   "file": "face/blink__khoanh-tay__tram-tu.png",
+   "offset": [
+    277,
+    594
+   ],
+   "size": [
+    285,
+    92
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.234,
+    "status": "reject"
+   }
+  },
+  "mouth-open__khoanh-tay__tram-tu": {
+   "file": "face/mouth-open__khoanh-tay__tram-tu.png",
+   "offset": [
+    386,
+    727
+   ],
+   "size": [
+    91,
+    62
+   ],
+   "qa": {
+    "source": "dung/gian",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "mouth-wide__khoanh-tay__tram-tu": {
+   "file": "face/mouth-wide__khoanh-tay__tram-tu.png",
+   "offset": [
+    382,
+    717
+   ],
+   "size": [
+    100,
+    72
+   ],
+   "qa": {
+    "source": "dung/gian",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "blink__khoanh-tay__vui": {
+   "file": "face/blink__khoanh-tay__vui.png",
+   "offset": [
+    280,
+    595
+   ],
+   "size": [
+    282,
+    91
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.355,
+    "status": "reject"
+   }
+  },
+  "mouth-open__khoanh-tay__vui": {
+   "file": "face/mouth-open__khoanh-tay__vui.png",
+   "offset": [
+    381,
+    725
+   ],
+   "size": [
+    96,
+    43
+   ],
+   "qa": {
+    "source": "khoanh-tay/nhech-mep",
+    "same_expression": false,
+    "status": "ok"
+   }
+  }
+ },
+ "map": {
+  "cam-ho-so/binh-thuong": {
+   "blink": null,
+   "mouth_open": "mouth-open__cam-ho-so__binh-thuong",
+   "mouth_wide": "mouth-wide__cam-ho-so__binh-thuong"
+  },
+  "dung/binh-thuong": {
+   "blink": null,
+   "mouth_open": "mouth-open__dung__binh-thuong",
+   "mouth_wide": "mouth-wide__dung__binh-thuong"
+  },
+  "dung/gian": {
+   "blink": null,
+   "mouth_open": "mouth-open__dung__gian",
+   "mouth_wide": "mouth-wide__dung__gian"
+  },
+  "dung/ngac-nhien": {
+   "blink": null,
+   "mouth_open": "mouth-open__dung__ngac-nhien",
+   "mouth_wide": "mouth-wide__dung__ngac-nhien"
+  },
+  "dung/nhech-mep": {
+   "blink": null,
+   "mouth_open": "mouth-open__dung__nhech-mep"
+  },
+  "dung/tram-tu": {
+   "blink": null,
+   "mouth_open": "mouth-open__dung__tram-tu",
+   "mouth_wide": "mouth-wide__dung__tram-tu"
+  },
+  "dung/vui": {
+   "blink": null,
+   "mouth_open": "mouth-open__dung__vui"
+  },
+  "khoanh-tay/binh-thuong": {
+   "blink": null,
+   "mouth_open": "mouth-open__khoanh-tay__binh-thuong",
+   "mouth_wide": "mouth-wide__khoanh-tay__binh-thuong"
+  },
+  "khoanh-tay/do-mat": {
+   "blink": null,
+   "mouth_open": "mouth-open__khoanh-tay__do-mat"
+  },
+  "khoanh-tay/lanh-lung": {
+   "blink": "blink__khoanh-tay__lanh-lung",
+   "mouth_open": "mouth-open__khoanh-tay__lanh-lung"
+  },
+  "khoanh-tay/nhech-mep": {
+   "blink": null,
+   "mouth_open": "mouth-open__khoanh-tay__nhech-mep"
+  },
+  "khoanh-tay/tram-tu": {
+   "blink": null,
+   "mouth_open": "mouth-open__khoanh-tay__tram-tu",
+   "mouth_wide": "mouth-wide__khoanh-tay__tram-tu"
+  },
+  "khoanh-tay/vui": {
+   "blink": null,
+   "mouth_open": "mouth-open__khoanh-tay__vui"
+  },
+  "nhin-tu-sau/binh-thuong": {}
+ },
+ "rejected": [
+  "cam-ho-so/binh-thuong: expression differs from blink source around the eyes (ratio 0.36) — needs its own closed-eye art",
+  "dung/binh-thuong: expression differs from blink source around the eyes (ratio 0.35) — needs its own closed-eye art",
+  "dung/gian: expression differs from blink source around the eyes (ratio 1.41) — needs its own closed-eye art",
+  "dung/ngac-nhien: expression differs from blink source around the eyes (ratio 0.58) — needs its own closed-eye art",
+  "dung/nhech-mep: expression differs from blink source around the eyes (ratio 0.36) — needs its own closed-eye art",
+  "dung/tram-tu: expression differs from blink source around the eyes (ratio 0.10) — needs its own closed-eye art",
+  "dung/vui: expression differs from blink source around the eyes (ratio 0.38) — needs its own closed-eye art",
+  "khoanh-tay/binh-thuong: expression differs from blink source around the eyes (ratio 0.36) — needs its own closed-eye art",
+  "khoanh-tay/do-mat: expression differs from blink source around the eyes (ratio 0.57) — needs its own closed-eye art",
+  "khoanh-tay/nhech-mep: expression differs from blink source around the eyes (ratio 0.42) — needs its own closed-eye art",
+  "khoanh-tay/tram-tu: expression differs from blink source around the eyes (ratio 0.23) — needs its own closed-eye art",
+  "khoanh-tay/vui: expression differs from blink source around the eyes (ratio 0.35) — needs its own closed-eye art"
+ ],
+ "sources": {
+  "blink": {
+   "open": "khoanh-tay__lanh-lung.png",
+   "closed": "khoanh-tay__lanh-lung__nham-mat.png",
+   "sha": "d925375d1926715b"
+  }
+ }
+}

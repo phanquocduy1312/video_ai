@@ -1,0 +1,29 @@
+{
+ "fps": 30,
+ "lines": [
+  {
+   "scene": "m79-rooftop-ceo-admit",
+   "speaker": "narrator",
+   "character": "minh-luan",
+   "emotion": "binh-thuong",
+   "text": "Đúng là hai gia đình từng mong chúng ta có dịp gặp gỡ. Bố cô sợ cô chịu thiệt nên nhờ tôi âm thầm để mắt tới cô.",
+   "actions": {
+    "minh-luan": "nod"
+   }
+  },
+  {
+   "scene": "m79b-rooftop-ceo-honest",
+   "speaker": "narrator",
+   "character": "minh-luan",
+   "emotion": "vui",
+   "text": "Nhưng lý do tôi giữ cô ở lại làm trợ lý riêng không phải vì lời dặn của bác Lê, mà vì tôi thật sự khâm phục sự thẳng thắn của cô."
+  },
+  {
+   "scene": "m80-rooftop-ha-my-stance",
+   "speaker": "narrator",
+   "character": "ha-my",
+   "emotion": "binh-thuong",
+   "text": "Cảm ơn anh đã giữ bí mật và tin tưởng tôi. Nhưng tôi muốn tự quyết định tương lai của mình, chứ không muốn kết hôn vì sự sắp đặt của người lớn."
+  }
+ ]
+}

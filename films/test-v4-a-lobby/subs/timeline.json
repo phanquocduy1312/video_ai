@@ -1,0 +1,97 @@
+{
+ "source_sha256": "27467c1c7c8f643072f093bf69bd01b33aab3e0c181715b590b40d7f77e42170",
+ "fps": 30,
+ "duration": 17.8667,
+ "duration_frames": 536,
+ "timing_source": "real-audio-measured",
+ "tts_lock": {
+  "sdk_version": "3.8.5",
+  "model_rev": "61b85e3d937fbbacb387714180e8182823512523",
+  "license": "Apache-2.0"
+ },
+ "speakers": {
+  "narrator": {
+   "profile": "vieneu-ngoc-huyen.json",
+   "voice": "VieNeu-TTS: Ngọc Huyền",
+   "srt": "all.srt"
+  }
+ },
+ "lines": [
+  {
+   "id": 5,
+   "speaker": "narrator",
+   "text": "Vừa đi tôi vừa cúi đầu rà lại xấp hồ sơ trên tay, hoàn toàn không thấy bóng dáng phía trước đang tiến lại gần.",
+   "start": 0.21,
+   "end": 5.71,
+   "start_frame": 6,
+   "end_frame": 171,
+   "predicted_speech": 5.36,
+   "actual_speech": 5.36,
+   "source_line": 5,
+   "scene": "m03-pov-walk-folder"
+  },
+  {
+   "id": 6,
+   "speaker": "narrator",
+   "text": "Chỉ một giây lơ đãng, tôi đâm sầm thẳng vào một người đàn ông mặc vest chỉnh tề.",
+   "start": 5.91,
+   "end": 10.11,
+   "start_frame": 177,
+   "end_frame": 303,
+   "predicted_speech": 3.78,
+   "actual_speech": 3.78,
+   "source_line": 6,
+   "scene": "m04-walk-collision"
+  },
+  {
+   "id": 7,
+   "speaker": "narrator",
+   "text": "Ly cà phê đá bật khỏi tay tôi, nghiêng nhào rồi đổ ụp xuống tập hợp đồng vừa rơi xuống.",
+   "start": 10.31,
+   "end": 14.93,
+   "start_frame": 309,
+   "end_frame": 448,
+   "predicted_speech": 4.48,
+   "actual_speech": 4.48,
+   "source_line": 7,
+   "scene": "m05-insert-spill"
+  },
+  {
+   "id": 8,
+   "speaker": "narrator",
+   "text": "Cô mắt để trên trán à? Nhìn tập hồ sơ này xem!",
+   "start": 15.13,
+   "end": 17.8667,
+   "start_frame": 454,
+   "end_frame": 536,
+   "predicted_speech": 2.61,
+   "actual_speech": 2.61,
+   "source_line": 8,
+   "scene": "m06-cu-ceo-angry",
+   "character": "minh-luan",
+   "emotion": "gian",
+   "effects": [
+    {
+     "name": "tia-set",
+     "size": 0.14
+    }
+   ],
+   "shake": true,
+   "speedLines": {
+    "style": "radial",
+    "intensity": 0.78,
+    "duration": 0.9
+   },
+   "actions": {
+    "minh-luan": "lean-in"
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.0,
+     "volume": 0.6
+    }
+   ]
+  }
+ ]
+}

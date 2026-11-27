@@ -20,6 +20,9 @@ import {
   windowAt,
 } from "../logic";
 import type { ActorData, CharacterAsset } from "../types";
+import { eyeAt, scheduleBlinks } from "../v4/face.ts";
+import { profileOf } from "../v4/animator.ts";
+import type { FacePatchSet } from "../v4/types4.ts";
 
 type Props = {
   actor: ActorData;
@@ -33,6 +36,8 @@ type Props = {
   mouthEnvelope?: number[];
   mouthVisemes?: string[];
   parallaxOffset?: { x: number; y: number };
+  /** Film Kit 4.0: registered-variant face patches (blink / mouth) for this character */
+  facePatches?: FacePatchSet;
 };
 
 export const Actor: React.FC<Props> = ({
@@ -47,6 +52,7 @@ export const Actor: React.FC<Props> = ({
   mouthEnvelope,
   mouthVisemes,
   parallaxOffset,
+  facePatches,
 }) => {
   const win = windowAt(a.visible, f);
   if (!win) return null;
@@ -64,6 +70,26 @@ export const Actor: React.FC<Props> = ({
   const openMid = !visemeSrc && (mLevel === "open" || (mLevel === "wide" && !v.wide)) && Boolean(v.open);
   const isSpeakingOpen = Boolean(visemeSrc && visCode !== "X" && visCode !== "M") || openWide || openMid;
   const blink = !isSpeakingOpen && Boolean(v.blink) && isBlinking(a.id, f, fps, acting);
+  // ---- Film Kit 4.0 face patches: fill in blinks / talking mouths the pose image lacks
+  const fp = facePatches?.[`${ev.pose}/${ev.expression}`];
+  const patchMouth =
+    !visemeSrc && !v.open && fp && (mLevel === "open" || mLevel === "wide") ? (mLevel === "wide" ? fp.mouth_wide ?? fp.mouth_open : fp.mouth_open) : undefined;
+  const v4Acting = acting === "neutral" ? "neutral" : acting;
+  const patchBlink =
+    !v.blink && fp?.blink && !patchMouth && !isSpeakingOpen
+      ? (() => {
+          const blinks = scheduleBlinks(a.id, win[0], win[1], fps, profileOf(v4Acting).blinkInterval, () => 1, a.talking.map((w) => w[0]));
+          const st4 = eyeAt(blinks, f, "open");
+          return st4 === "closed" || st4 === "closed-soft" ? fp.blink : undefined;
+        })()
+      : undefined;
+  const patchImg = (pt: { src: string; offset: [number, number]; size: [number, number] } | undefined) =>
+    pt ? (
+      <Img
+        src={staticFile(pt.src)}
+        style={{ position: "absolute", left: pt.offset[0] * lay.scale, top: pt.offset[1] * lay.scale, width: pt.size[0] * lay.scale, height: pt.size[1] * lay.scale }}
+      />
+    ) : null;
 
   const lay = actorLayout(ev, ch, pose, W, H);
   const en = enterAnim(a, win, f, fps, sceneEnd, W);
@@ -254,6 +280,8 @@ export const Actor: React.FC<Props> = ({
                   {layer(v.open, openMid ? 1 : 0)}
                   {layer(v.wide, openWide ? 1 : 0)}
                   {layer(v.blink, blink ? 1 : 0)}
+                  {patchImg(patchMouth)}
+                  {patchImg(patchBlink)}
                 </>
               )}
             </>

@@ -1,0 +1,293 @@
+{
+ "id": "test-v4-c-rooftop",
+ "title": "TEST C — Sân thượng, cảnh tình cảm (Film Kit 4.0)",
+ "format": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30
+ },
+ "captions": {
+  "mode": "none"
+ },
+ "music": {
+  "file": "library/music/score-tong-tai-movie-01-cc0.wav",
+  "volume": 0.14,
+  "duck": 0.35
+ },
+ "library": {
+  "effects": "library/effects-tong-tai",
+  "sfx": "library/sfx"
+ },
+ "cast": {
+  "ha-my": "characters/ha-my",
+  "minh-luan": "characters/minh-luan",
+  "thao-vy": "characters/thao-vy"
+ },
+ "actingProfiles": {
+  "ha-my": "heiress-lively",
+  "minh-luan": "ceo-calm",
+  "thao-vy": "rival-sharp"
+ },
+ "defaults": {
+  "camera": "push-in",
+  "blur": 2,
+  "transition": "none",
+  "vignette": 0.22,
+  "lighting": "morning-sun"
+ },
+ "v4": {
+  "heightScale": {
+   "ha-my": 0.94,
+   "minh-luan": 1.04,
+   "thao-vy": 1.0
+  }
+ },
+ "scenes": {
+  "m79-rooftop-ceo-admit": {
+   "shot": "ots",
+   "location": "san-thuong",
+   "background": "library/backgrounds/san-thuong.png",
+   "blur": 3,
+   "camera": "static",
+   "lighting": "golden-hour",
+   "atmosphere": "petals",
+   "vignette": 0.22,
+   "transition": "none",
+   "ambience": {
+    "name": "room-san-thuong",
+    "volume": 0.14
+   },
+   "actors": [
+    {
+     "id": "minh-luan",
+     "pose": "dung",
+     "expression": "binh-thuong",
+     "x": 0.66,
+     "y": 1.2,
+     "size": 0.96,
+     "facing": "left",
+     "z": 5,
+     "enter": "none",
+     "actions": [
+      {
+       "at": 0.0,
+       "duration": 1.2,
+       "kind": "sigh",
+       "strength": 0.8
+      },
+      {
+       "at": 4.6,
+       "duration": 0.6,
+       "kind": "nod",
+       "strength": 0.4
+      }
+     ]
+    },
+    {
+     "id": "ha-my",
+     "pose": "dung",
+     "expression": "tram-tu",
+     "x": 0.18,
+     "y": 1.62,
+     "size": 1.48,
+     "facing": "right",
+     "z": 20,
+     "enter": "none",
+     "blur": 6,
+     "parallax": 1.35,
+     "actions": [
+      {
+       "at": 3.4,
+       "duration": 0.6,
+       "kind": "nod",
+       "strength": 0.35
+      }
+     ]
+    }
+   ],
+   "cameraKeyframes": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.5,
+     "zoom": 1.0
+    },
+    {
+     "at": 2.0,
+     "x": 0.5,
+     "y": 0.5,
+     "zoom": 1.0
+    },
+    {
+     "at": 6.3,
+     "x": 0.56,
+     "y": 0.47,
+     "zoom": 1.08,
+     "ease": "cubic-in-out"
+    }
+   ],
+   "v4": {
+    "set": "san-thuong",
+    "autoScale": false
+   }
+  },
+  "m79b-rooftop-ceo-honest": {
+   "shot": "close-up",
+   "location": "san-thuong",
+   "background": "library/backgrounds/san-thuong.png",
+   "blur": 5,
+   "camera": "static",
+   "lighting": "golden-hour",
+   "atmosphere": "petals",
+   "vignette": 0.22,
+   "transition": "none",
+   "ambience": {
+    "name": "room-san-thuong",
+    "volume": 0.14
+   },
+   "actors": [
+    {
+     "id": "minh-luan",
+     "pose": "dung",
+     "expression": "vui",
+     "x": 0.52,
+     "y": 1.48,
+     "size": 1.32,
+     "facing": "left",
+     "z": 5,
+     "enter": "none",
+     "actions": [
+      {
+       "at": 0.3,
+       "duration": 0.7,
+       "kind": "smirk-tilt",
+       "strength": 0.4
+      },
+      {
+       "at": 5.4,
+       "duration": 0.6,
+       "kind": "nod",
+       "strength": 0.4
+      }
+     ]
+    }
+   ],
+   "cameraKeyframes": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.47,
+     "zoom": 1.0
+    },
+    {
+     "at": 3.0,
+     "x": 0.5,
+     "y": 0.47,
+     "zoom": 1.0
+    },
+    {
+     "at": 6.6,
+     "x": 0.5,
+     "y": 0.44,
+     "zoom": 1.06,
+     "ease": "cubic-in-out"
+    }
+   ],
+   "v4": {
+    "set": "san-thuong",
+    "autoScale": false
+   }
+  },
+  "m80-rooftop-ha-my-stance": {
+   "shot": "close-up",
+   "location": "san-thuong",
+   "background": "library/backgrounds/san-thuong.png",
+   "blur": 5,
+   "camera": "static",
+   "lighting": "golden-hour",
+   "atmosphere": "petals",
+   "vignette": 0.22,
+   "transition": "none",
+   "ambience": {
+    "name": "room-san-thuong",
+    "volume": 0.14
+   },
+   "actors": [
+    {
+     "id": "ha-my",
+     "pose": "dung",
+     "expression": "binh-thuong",
+     "x": 0.48,
+     "y": 1.44,
+     "size": 1.24,
+     "facing": "right",
+     "z": 5,
+     "enter": "none",
+     "keyframes": [
+      {
+       "at": 0.0,
+       "expression": "tram-tu"
+      },
+      {
+       "at": 0.9,
+       "expression": "binh-thuong"
+      },
+      {
+       "at": 3.3,
+       "expression": "vui"
+      },
+      {
+       "at": 5.2,
+       "expression": "binh-thuong"
+      }
+     ],
+     "actions": [
+      {
+       "at": 0.85,
+       "duration": 0.6,
+       "kind": "nod",
+       "strength": 0.5
+      },
+      {
+       "at": 3.25,
+       "duration": 0.6,
+       "kind": "smirk-tilt",
+       "strength": 0.4
+      },
+      {
+       "at": 5.3,
+       "duration": 0.8,
+       "kind": "lean-in",
+       "strength": 0.7
+      }
+     ]
+    }
+   ],
+   "cameraKeyframes": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.5,
+     "zoom": 1.0
+    },
+    {
+     "at": 5.0,
+     "x": 0.5,
+     "y": 0.5,
+     "zoom": 1.01
+    },
+    {
+     "at": 7.4,
+     "x": 0.49,
+     "y": 0.45,
+     "zoom": 1.09,
+     "ease": "cubic-in-out"
+    }
+   ],
+   "v4": {
+    "set": "san-thuong",
+    "autoScale": false
+   }
+  }
+ }
+}

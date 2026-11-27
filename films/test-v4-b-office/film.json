@@ -1,0 +1,430 @@
+{
+ "id": "test-v4-b-office",
+ "title": "TEST B — Văn phòng nhiều nhân vật (Film Kit 4.0)",
+ "format": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30
+ },
+ "captions": {
+  "mode": "none"
+ },
+ "music": {
+  "file": "library/music/score-tong-tai-movie-01-cc0.wav",
+  "volume": 0.14,
+  "duck": 0.35
+ },
+ "library": {
+  "effects": "library/effects-tong-tai",
+  "sfx": "library/sfx"
+ },
+ "cast": {
+  "ha-my": "characters/ha-my",
+  "minh-luan": "characters/minh-luan",
+  "thao-vy": "characters/thao-vy"
+ },
+ "actingProfiles": {
+  "ha-my": "heiress-lively",
+  "minh-luan": "ceo-calm",
+  "thao-vy": "rival-sharp"
+ },
+ "defaults": {
+  "camera": "push-in",
+  "blur": 2,
+  "transition": "none",
+  "vignette": 0.22,
+  "lighting": "morning-sun"
+ },
+ "v4": {
+  "heightScale": {
+   "ha-my": 0.94,
+   "minh-luan": 1.04,
+   "thao-vy": 1.0
+  }
+ },
+ "scenes": {
+  "m22-rival-entrance": {
+   "shot": "wide",
+   "location": "van-phong-ngay",
+   "background": "library/backgrounds/van-phong-ngay.png",
+   "blur": 2,
+   "camera": "static",
+   "lighting": "morning-sun",
+   "atmosphere": "dust",
+   "vignette": 0.22,
+   "transition": "fade",
+   "ambience": {
+    "name": "room-van-phong",
+    "volume": 0.12
+   },
+   "actors": [
+    {
+     "id": "ha-my",
+     "pose": "dung",
+     "expression": "binh-thuong",
+     "x": 0.18,
+     "y": 0.92,
+     "facing": "right",
+     "z": 4,
+     "enter": "none",
+     "actions": [
+      {
+       "at": 1.6,
+       "duration": 0.5,
+       "kind": "flinch",
+       "strength": 0.6
+      }
+     ]
+    },
+    {
+     "id": "minh-luan",
+     "pose": "khoanh-tay",
+     "expression": "lanh-lung",
+     "x": 0.52,
+     "y": 0.77,
+     "facing": "right",
+     "z": 3,
+     "enter": "none",
+     "actions": [
+      {
+       "at": 5.6,
+       "duration": 0.6,
+       "kind": "nod",
+       "strength": 0.5
+      }
+     ]
+    },
+    {
+     "id": "thao-vy",
+     "pose": "dung",
+     "expression": "nhech-mep",
+     "x": 0.82,
+     "y": 0.86,
+     "facing": "left",
+     "z": 5,
+     "enter": "none",
+     "actions": [
+      {
+       "at": 0.0,
+       "duration": 0.7,
+       "kind": "step-forward",
+       "strength": 0.8
+      },
+      {
+       "at": 3.2,
+       "duration": 0.6,
+       "kind": "smirk-tilt",
+       "strength": 0.8
+      }
+     ]
+    }
+   ],
+   "transitionSeconds": 0.45,
+   "sfx": [
+    {
+     "name": "cua-mo",
+     "at": 0.05,
+     "volume": 0.58,
+     "pan": 0.55
+    },
+    {
+     "name": "buoc-chan",
+     "at": 0.55,
+     "volume": 0.48,
+     "pan": 0.45
+    }
+   ],
+   "cameraKeyframes": [
+    {
+     "at": 0,
+     "x": 0.56,
+     "y": 0.52,
+     "zoom": 1.06
+    },
+    {
+     "at": 1.2,
+     "x": 0.6,
+     "y": 0.52,
+     "zoom": 1.06,
+     "ease": "smooth"
+    },
+    {
+     "at": 5.4,
+     "x": 0.44,
+     "y": 0.53,
+     "zoom": 1.04,
+     "ease": "cubic-in-out"
+    },
+    {
+     "at": 9.2,
+     "x": 0.42,
+     "y": 0.53,
+     "zoom": 1.05,
+     "ease": "smooth"
+    }
+   ],
+   "props": [
+    {
+     "id": "m22-hoso-ban",
+     "file": "library/props/ho-so-hop-dong.png",
+     "z": 1,
+     "depthY": 0.71,
+     "keyframes": [
+      {
+       "at": 3.85,
+       "x": 0.365,
+       "y": 0.505,
+       "size": 0.075,
+       "rotate": -78,
+       "scaleY": 0.55
+      },
+      {
+       "at": 9.2,
+       "x": 0.365,
+       "y": 0.505,
+       "size": 0.075,
+       "rotate": -78,
+       "scaleY": 0.55
+      }
+     ]
+    }
+   ],
+   "v4": {
+    "set": "van-phong-ngay",
+    "puppets": [
+     {
+      "id": "secretary",
+      "rig": "library/extras/previs-office-f2/rig.json",
+      "label": "Tier B thư ký (previs)",
+      "acting": "neutral",
+      "path": [
+       {
+        "at": 0,
+        "x": -0.1,
+        "y": 0.79,
+        "facing": "right"
+       },
+       {
+        "at": 3.0,
+        "x": 0.318,
+        "y": 0.72,
+        "ease": "ease-out"
+       },
+       {
+        "at": 5.6,
+        "x": 0.318,
+        "y": 0.72,
+        "facing": "left"
+       },
+       {
+        "at": 9.0,
+        "x": -0.12,
+        "y": 0.8,
+        "ease": "ease-in"
+       }
+      ],
+      "facing": "right",
+      "actions": [
+       {
+        "clip": "put-down",
+        "at": 3.2,
+        "target": [
+         0.364,
+         0.508
+        ]
+       },
+       {
+        "clip": "bow",
+        "at": 4.4,
+        "strength": 0.8
+       }
+      ],
+      "carry": [
+       {
+        "file": "library/props/ho-so-hop-dong.png",
+        "hand": "handN",
+        "from": 0,
+        "to": 3.85,
+        "size": [
+         150,
+         150
+        ],
+        "offset": [
+         0,
+         34
+        ],
+        "rotate": -10
+       }
+      ],
+      "gaze": [
+       {
+        "at": 0,
+        "target": [
+         0.36,
+         0.5
+        ]
+       },
+       {
+        "at": 4.2,
+        "target": "minh-luan"
+       },
+       {
+        "at": 5.5,
+        "target": null
+       }
+      ],
+      "emotions": [
+       {
+        "at": 0,
+        "emotion": "neutral"
+       },
+       {
+        "at": 4.3,
+        "emotion": "nervous"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "m23-rival-propose-fire": {
+   "shot": "medium",
+   "location": "van-phong-ngay",
+   "background": "library/backgrounds/van-phong-ngay.png",
+   "blur": 3,
+   "camera": "push-in",
+   "lighting": "cold-office",
+   "atmosphere": "dust",
+   "vignette": 0.22,
+   "transition": "none",
+   "ambience": {
+    "name": "room-van-phong",
+    "volume": 0.12
+   },
+   "actors": [
+    {
+     "id": "ha-my",
+     "pose": "dung",
+     "expression": "gian",
+     "x": 0.25,
+     "y": 1.0,
+     "size": 0.7,
+     "facing": "right",
+     "z": 4,
+     "enter": "none",
+     "actions": [
+      {
+       "at": 2.2,
+       "duration": 0.5,
+       "kind": "flinch",
+       "strength": 0.8
+      }
+     ]
+    },
+    {
+     "id": "thao-vy",
+     "pose": "dung",
+     "expression": "nhech-mep",
+     "x": 0.74,
+     "y": 1.0,
+     "size": 0.72,
+     "facing": "left",
+     "z": 5,
+     "enter": "none",
+     "actions": [
+      {
+       "at": 0.4,
+       "duration": 0.6,
+       "kind": "lean-in",
+       "strength": 0.7
+      },
+      {
+       "at": 2.6,
+       "duration": 0.6,
+       "kind": "smirk-tilt",
+       "strength": 0.9
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "m23-hoso-ban",
+     "file": "library/props/ho-so-hop-dong.png",
+     "z": -1,
+     "depthY": 0.71,
+     "keyframes": [
+      {
+       "at": 0,
+       "x": 0.5,
+       "y": 0.42,
+       "size": 0.09,
+       "rotate": -78,
+       "scaleY": 0.55,
+       "blur": 2
+      },
+      {
+       "at": 4.2,
+       "x": 0.5,
+       "y": 0.42,
+       "size": 0.09,
+       "rotate": -78,
+       "scaleY": 0.55,
+       "blur": 2
+      }
+     ]
+    }
+   ],
+   "v4": {
+    "set": "van-phong-ngay",
+    "autoScale": false
+   }
+  },
+  "m23b-rival-pressure": {
+   "shot": "close-up",
+   "location": "van-phong-ngay",
+   "background": "library/backgrounds/van-phong-ngay.png",
+   "blur": 5,
+   "camera": "push-in",
+   "lighting": "cold-office",
+   "atmosphere": "dust",
+   "vignette": 0.22,
+   "transition": "none",
+   "ambience": {
+    "name": "room-van-phong",
+    "volume": 0.12
+   },
+   "actors": [
+    {
+     "id": "thao-vy",
+     "pose": "dung",
+     "expression": "nhech-mep",
+     "x": 0.52,
+     "y": 1.48,
+     "size": 1.3,
+     "facing": "left",
+     "z": 5,
+     "enter": "none",
+     "actions": [
+      {
+       "at": 0.9,
+       "duration": 0.7,
+       "kind": "smirk-tilt",
+       "strength": 0.8
+      },
+      {
+       "at": 3.6,
+       "duration": 0.7,
+       "kind": "lean-in",
+       "strength": 0.8
+      }
+     ]
+    }
+   ],
+   "v4": {
+    "set": "van-phong-ngay",
+    "autoScale": false
+   }
+  }
+ }
+}

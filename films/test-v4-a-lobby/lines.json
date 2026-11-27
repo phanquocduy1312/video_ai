@@ -1,0 +1,50 @@
+{
+ "fps": 30,
+ "lines": [
+  {
+   "scene": "m03-pov-walk-folder",
+   "speaker": "narrator",
+   "text": "Vừa đi tôi vừa cúi đầu rà lại xấp hồ sơ trên tay, hoàn toàn không thấy bóng dáng phía trước đang tiến lại gần."
+  },
+  {
+   "scene": "m04-walk-collision",
+   "speaker": "narrator",
+   "min_duration": 4.2,
+   "text": "Chỉ một giây lơ đãng, tôi đâm sầm thẳng vào một người đàn ông mặc vest chỉnh tề."
+  },
+  {
+   "scene": "m05-insert-spill",
+   "speaker": "narrator",
+   "text": "Ly cà phê đá bật khỏi tay tôi, nghiêng nhào rồi đổ ụp xuống tập hợp đồng vừa rơi xuống."
+  },
+  {
+   "scene": "m06-cu-ceo-angry",
+   "speaker": "narrator",
+   "character": "minh-luan",
+   "emotion": "gian",
+   "text": "Cô mắt để trên trán à? Nhìn tập hồ sơ này xem!",
+   "effects": [
+    {
+     "name": "tia-set",
+     "size": 0.14
+    }
+   ],
+   "shake": true,
+   "speedLines": {
+    "style": "radial",
+    "intensity": 0.78,
+    "duration": 0.9
+   },
+   "actions": {
+    "minh-luan": "lean-in"
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.0,
+     "volume": 0.6
+    }
+   ]
+  }
+ ]
+}

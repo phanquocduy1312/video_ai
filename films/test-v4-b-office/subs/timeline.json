@@ -1,0 +1,95 @@
+{
+ "source_sha256": "0e43fc0d08615ad0d3ba81ee10dd39604b60cb058b7e537d2f591b83e766a926",
+ "fps": 30,
+ "duration": 18.7,
+ "duration_frames": 561,
+ "timing_source": "real-audio-measured",
+ "tts_lock": {
+  "sdk_version": "3.8.5",
+  "model_rev": "61b85e3d937fbbacb387714180e8182823512523",
+  "license": "Apache-2.0"
+ },
+ "speakers": {
+  "narrator": {
+   "profile": "vieneu-ngoc-huyen.json",
+   "voice": "VieNeu-TTS: Ngọc Huyền",
+   "srt": "all.srt"
+  }
+ },
+ "lines": [
+  {
+   "id": 31,
+   "speaker": "narrator",
+   "text": "Tổng giám đốc, tôi nghe dưới sảnh có thực tập sinh làm hỏng hợp đồng lớn nên lên xử lý ngay.",
+   "start": 0.3133,
+   "end": 5.0933,
+   "start_frame": 9,
+   "end_frame": 153,
+   "predicted_speech": 4.64,
+   "actual_speech": 4.64,
+   "source_line": 31,
+   "scene": "m22-rival-entrance",
+   "character": "thao-vy",
+   "emotion": "nhech-mep",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.0,
+     "volume": 0.5
+    }
+   ],
+   "reactions": {
+    "ha-my": "gian",
+    "minh-luan": "lanh-lung"
+   }
+  },
+  {
+   "id": 32,
+   "speaker": "narrator",
+   "text": "Đó là chị Đỗ Thảo Vy, trưởng phòng hành chính luôn kè kè bên tổng giám đốc.",
+   "start": 5.2933,
+   "end": 9.0233,
+   "start_frame": 159,
+   "end_frame": 271,
+   "predicted_speech": 3.59,
+   "actual_speech": 3.59,
+   "source_line": 32,
+   "scene": "m22-rival-entrance"
+  },
+  {
+   "id": 33,
+   "speaker": "narrator",
+   "text": "Mới ngày đầu đã hậu đậu thế này, để tôi làm thủ tục sa thải cô ta luôn nhé?",
+   "start": 9.2233,
+   "end": 13.2433,
+   "start_frame": 277,
+   "end_frame": 397,
+   "predicted_speech": 3.88,
+   "actual_speech": 3.88,
+   "source_line": 33,
+   "scene": "m23-rival-propose-fire",
+   "character": "thao-vy",
+   "emotion": "nhech-mep",
+   "focus": "speaker",
+   "zoom": 1.13,
+   "reactions": {
+    "ha-my": "gian"
+   }
+  },
+  {
+   "id": 34,
+   "speaker": "narrator",
+   "text": "Hợp đồng mười tỷ là dự án trọng điểm quý này, Tập đoàn Trần Thị không thể giữ người thiếu chuyên nghiệp như vậy được.",
+   "start": 13.4433,
+   "end": 18.6833,
+   "start_frame": 403,
+   "end_frame": 561,
+   "predicted_speech": 5.1,
+   "actual_speech": 5.1,
+   "source_line": 34,
+   "scene": "m23b-rival-pressure",
+   "character": "thao-vy",
+   "emotion": "nhech-mep"
+  }
+ ]
+}

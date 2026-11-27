@@ -1,0 +1,338 @@
+{
+ "id": "sanh-tap-doan",
+ "background": "library/backgrounds/sanh-tap-doan.png",
+ "horizonY": 0.47,
+ "refY": 0.95,
+ "refSize": 0.62,
+ "floor": [
+  [
+   0.0,
+   0.9
+  ],
+  [
+   0.1,
+   0.78
+  ],
+  [
+   0.32,
+   0.645
+  ],
+  [
+   0.64,
+   0.635
+  ],
+  [
+   0.85,
+   0.76
+  ],
+  [
+   1.0,
+   0.9
+  ],
+  [
+   1.0,
+   1.0
+  ],
+  [
+   0.0,
+   1.0
+  ]
+ ],
+ "obstacles": [
+  [
+   [
+    0.405,
+    0.612
+   ],
+   [
+    0.6,
+    0.612
+   ],
+   [
+    0.6,
+    0.655
+   ],
+   [
+    0.405,
+    0.655
+   ]
+  ],
+  [
+   [
+    0.83,
+    0.735
+   ],
+   [
+    1.0,
+    0.79
+   ],
+   [
+    1.0,
+    0.93
+   ],
+   [
+    0.83,
+    0.83
+   ]
+  ],
+  [
+   [
+    0.0,
+    0.75
+   ],
+   [
+    0.085,
+    0.75
+   ],
+   [
+    0.085,
+    0.9
+   ],
+   [
+    0.0,
+    0.9
+   ]
+  ],
+  [
+   [
+    0.29,
+    0.6
+   ],
+   [
+    0.34,
+    0.6
+   ],
+   [
+    0.34,
+    0.66
+   ],
+   [
+    0.29,
+    0.66
+   ]
+  ],
+  [
+   [
+    0.63,
+    0.6
+   ],
+   [
+    0.7,
+    0.6
+   ],
+   [
+    0.7,
+    0.66
+   ],
+   [
+    0.63,
+    0.66
+   ]
+  ]
+ ],
+ "occluders": [
+  {
+   "id": "reception-desk",
+   "poly": [
+    [
+     0.405,
+     0.555
+    ],
+    [
+     0.598,
+     0.555
+    ],
+    [
+     0.598,
+     0.648
+    ],
+    [
+     0.405,
+     0.648
+    ]
+   ],
+   "frontY": 0.65,
+   "xRange": [
+    0.405,
+    0.6
+   ],
+   "src": "library/sets/layers/sanh-tap-doan__reception-desk.png",
+   "rect": [
+    0.40406976744186046,
+    0.5533854166666666,
+    0.5984738372093024,
+    0.6490885416666666
+   ]
+  }
+ ],
+ "waypoints": {
+  "offL": [
+   -0.12,
+   0.96
+  ],
+  "offR": [
+   1.12,
+   0.78
+  ],
+  "offBL": [
+   0.22,
+   1.18
+  ],
+  "offBR": [
+   0.78,
+   1.18
+  ],
+  "e1": [
+   0.2,
+   0.75
+  ],
+  "rL": [
+   0.37,
+   0.685
+  ],
+  "back": [
+   0.5,
+   0.675
+  ],
+  "rR": [
+   0.64,
+   0.68
+  ],
+  "door": [
+   0.78,
+   0.74
+  ],
+  "mid": [
+   0.5,
+   0.82
+  ],
+  "midL": [
+   0.3,
+   0.86
+  ],
+  "midR": [
+   0.7,
+   0.86
+  ],
+  "lowL": [
+   0.12,
+   0.95
+  ]
+ },
+ "edges": [
+  [
+   "e1",
+   "rL"
+  ],
+  [
+   "rL",
+   "back"
+  ],
+  [
+   "back",
+   "rR"
+  ],
+  [
+   "rR",
+   "door"
+  ],
+  [
+   "offBL",
+   "midL"
+  ],
+  [
+   "offBR",
+   "midR"
+  ],
+  [
+   "midL",
+   "mid"
+  ],
+  [
+   "mid",
+   "midR"
+  ],
+  [
+   "midL",
+   "rL"
+  ],
+  [
+   "midR",
+   "rR"
+  ],
+  [
+   "e1",
+   "midL"
+  ],
+  [
+   "door",
+   "midR"
+  ],
+  [
+   "offL",
+   "lowL"
+  ],
+  [
+   "lowL",
+   "e1"
+  ],
+  [
+   "lowL",
+   "midL"
+  ],
+  [
+   "offR",
+   "rR"
+  ],
+  [
+   "e1",
+   "door"
+  ]
+ ],
+ "spawns": [
+  "e1",
+  "door",
+  "offR"
+ ],
+ "spots": [
+  {
+   "id": "elevator",
+   "at": [
+    0.2,
+    0.745
+   ],
+   "kind": "elevator",
+   "facing": "left"
+  },
+  {
+   "id": "reception",
+   "at": [
+    0.5,
+    0.605
+   ],
+   "kind": "reception",
+   "facing": "right"
+  },
+  {
+   "id": "window-chat",
+   "at": [
+    0.7,
+    0.72
+   ],
+   "kind": "generic"
+  },
+  {
+   "id": "security-post",
+   "at": [
+    0.72,
+    0.7
+   ],
+   "kind": "generic"
+  }
+ ],
+ "notes": "Wide lobby plate. Extras enter/exit through the elevator (e1) and the glass doors (door) \u2014 on-screen door spawns fade in/out \u2014 or off the right edge behind the planter line. Camera-side lanes (mid*, lowL) exist for staged foreground passes only.",
+ "doorSpawns": [
+  "e1",
+  "door"
+ ]
+}

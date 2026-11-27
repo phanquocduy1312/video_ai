@@ -1,0 +1,524 @@
+{
+ "character": "ha-my",
+ "method": "registered-variant patch transfer (tools/rig/face_patches.py)",
+ "patches": {
+  "blink__dung__binh-thuong": {
+   "file": "face/blink__dung__binh-thuong.png",
+   "offset": [
+    315,
+    529
+   ],
+   "size": [
+    235,
+    84
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.0,
+    "status": "ok"
+   }
+  },
+  "mouth-open__dung__binh-thuong": {
+   "file": "face/mouth-open__dung__binh-thuong.png",
+   "offset": [
+    395,
+    646
+   ],
+   "size": [
+    82,
+    40
+   ],
+   "qa": {
+    "source": "om-ho-so/so",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "mouth-wide__dung__binh-thuong": {
+   "file": "face/mouth-wide__dung__binh-thuong.png",
+   "offset": [
+    388,
+    638
+   ],
+   "size": [
+    90,
+    55
+   ],
+   "qa": {
+    "source": "om-ho-so/so",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "blink__dung__do-mat": {
+   "file": "face/blink__dung__do-mat.png",
+   "offset": [
+    314,
+    529
+   ],
+   "size": [
+    236,
+    92
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.408,
+    "status": "reject"
+   }
+  },
+  "mouth-open__dung__do-mat": {
+   "file": "face/mouth-open__dung__do-mat.png",
+   "offset": [
+    420,
+    648
+   ],
+   "size": [
+    45,
+    34
+   ],
+   "qa": {
+    "source": "dung/do-mat",
+    "same_expression": true,
+    "status": "ok"
+   }
+  },
+  "blink__dung__gian": {
+   "file": "face/blink__dung__gian.png",
+   "offset": [
+    315,
+    525
+   ],
+   "size": [
+    235,
+    91
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.201,
+    "status": "reject"
+   }
+  },
+  "mouth-open__dung__gian": {
+   "file": "face/mouth-open__dung__gian.png",
+   "offset": [
+    395,
+    646
+   ],
+   "size": [
+    82,
+    40
+   ],
+   "qa": {
+    "source": "om-ho-so/so",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "mouth-wide__dung__gian": {
+   "file": "face/mouth-wide__dung__gian.png",
+   "offset": [
+    388,
+    638
+   ],
+   "size": [
+    90,
+    55
+   ],
+   "qa": {
+    "source": "om-ho-so/so",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "blink__dung__ngac-nhien": {
+   "file": "face/blink__dung__ngac-nhien.png",
+   "offset": [
+    314,
+    527
+   ],
+   "size": [
+    236,
+    90
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.056,
+    "status": "ok"
+   }
+  },
+  "mouth-open__dung__ngac-nhien": {
+   "file": "face/mouth-open__dung__ngac-nhien.png",
+   "offset": [
+    395,
+    646
+   ],
+   "size": [
+    82,
+    40
+   ],
+   "qa": {
+    "source": "om-ho-so/so",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "mouth-wide__dung__ngac-nhien": {
+   "file": "face/mouth-wide__dung__ngac-nhien.png",
+   "offset": [
+    388,
+    638
+   ],
+   "size": [
+    90,
+    55
+   ],
+   "qa": {
+    "source": "om-ho-so/so",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "blink__dung__phung-phiu": {
+   "file": "face/blink__dung__phung-phiu.png",
+   "offset": [
+    312,
+    520
+   ],
+   "size": [
+    238,
+    93
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.192,
+    "status": "reject"
+   }
+  },
+  "mouth-open__dung__phung-phiu": {
+   "file": "face/mouth-open__dung__phung-phiu.png",
+   "offset": [
+    395,
+    646
+   ],
+   "size": [
+    82,
+    40
+   ],
+   "qa": {
+    "source": "om-ho-so/so",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "mouth-wide__dung__phung-phiu": {
+   "file": "face/mouth-wide__dung__phung-phiu.png",
+   "offset": [
+    388,
+    638
+   ],
+   "size": [
+    90,
+    55
+   ],
+   "qa": {
+    "source": "om-ho-so/so",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "blink__dung__tram-tu": {
+   "file": "face/blink__dung__tram-tu.png",
+   "offset": [
+    310,
+    529
+   ],
+   "size": [
+    240,
+    84
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.093,
+    "status": "reject"
+   }
+  },
+  "mouth-open__dung__tram-tu": {
+   "file": "face/mouth-open__dung__tram-tu.png",
+   "offset": [
+    395,
+    646
+   ],
+   "size": [
+    82,
+    40
+   ],
+   "qa": {
+    "source": "om-ho-so/so",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "mouth-wide__dung__tram-tu": {
+   "file": "face/mouth-wide__dung__tram-tu.png",
+   "offset": [
+    388,
+    638
+   ],
+   "size": [
+    90,
+    55
+   ],
+   "qa": {
+    "source": "om-ho-so/so",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "blink__dung__vui": {
+   "file": "face/blink__dung__vui.png",
+   "offset": [
+    315,
+    529
+   ],
+   "size": [
+    235,
+    85
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.039,
+    "status": "ok"
+   }
+  },
+  "mouth-open__dung__vui": {
+   "file": "face/mouth-open__dung__vui.png",
+   "offset": [
+    406,
+    642
+   ],
+   "size": [
+    66,
+    37
+   ],
+   "qa": {
+    "source": "dung/vui",
+    "same_expression": true,
+    "status": "ok"
+   }
+  },
+  "blink__om-ho-so__binh-thuong": {
+   "file": "face/blink__om-ho-so__binh-thuong.png",
+   "offset": [
+    315,
+    529
+   ],
+   "size": [
+    235,
+    84
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.0,
+    "status": "ok"
+   }
+  },
+  "mouth-open__om-ho-so__binh-thuong": {
+   "file": "face/mouth-open__om-ho-so__binh-thuong.png",
+   "offset": [
+    395,
+    646
+   ],
+   "size": [
+    82,
+    40
+   ],
+   "qa": {
+    "source": "om-ho-so/so",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "mouth-wide__om-ho-so__binh-thuong": {
+   "file": "face/mouth-wide__om-ho-so__binh-thuong.png",
+   "offset": [
+    388,
+    638
+   ],
+   "size": [
+    90,
+    55
+   ],
+   "qa": {
+    "source": "om-ho-so/so",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "blink__om-ho-so__phung-phiu": {
+   "file": "face/blink__om-ho-so__phung-phiu.png",
+   "offset": [
+    312,
+    529
+   ],
+   "size": [
+    238,
+    92
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.355,
+    "status": "reject"
+   }
+  },
+  "mouth-open__om-ho-so__phung-phiu": {
+   "file": "face/mouth-open__om-ho-so__phung-phiu.png",
+   "offset": [
+    395,
+    646
+   ],
+   "size": [
+    82,
+    40
+   ],
+   "qa": {
+    "source": "om-ho-so/so",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "mouth-wide__om-ho-so__phung-phiu": {
+   "file": "face/mouth-wide__om-ho-so__phung-phiu.png",
+   "offset": [
+    388,
+    638
+   ],
+   "size": [
+    90,
+    55
+   ],
+   "qa": {
+    "source": "om-ho-so/so",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "blink__om-ho-so__so": {
+   "file": "face/blink__om-ho-so__so.png",
+   "offset": [
+    314,
+    525
+   ],
+   "size": [
+    236,
+    91
+   ],
+   "qa": {
+    "method": "closed-variant copy",
+    "brow_blush_change_ratio": 0.113,
+    "status": "reject"
+   }
+  },
+  "mouth-open__om-ho-so__so": {
+   "file": "face/mouth-open__om-ho-so__so.png",
+   "offset": [
+    395,
+    646
+   ],
+   "size": [
+    82,
+    40
+   ],
+   "qa": {
+    "source": "om-ho-so/so",
+    "same_expression": true,
+    "status": "ok"
+   }
+  },
+  "mouth-wide__om-ho-so__so": {
+   "file": "face/mouth-wide__om-ho-so__so.png",
+   "offset": [
+    388,
+    638
+   ],
+   "size": [
+    90,
+    55
+   ],
+   "qa": {
+    "source": "om-ho-so/so",
+    "same_expression": true,
+    "status": "ok"
+   }
+  }
+ },
+ "map": {
+  "di-bo-ca-phe/f01": {},
+  "di-bo-ca-phe/f02": {},
+  "di-bo-ca-phe/f03": {},
+  "di-bo-ca-phe/f04": {},
+  "dung/binh-thuong": {
+   "blink": "blink__dung__binh-thuong",
+   "mouth_open": "mouth-open__dung__binh-thuong",
+   "mouth_wide": "mouth-wide__dung__binh-thuong"
+  },
+  "dung/do-mat": {
+   "blink": null,
+   "mouth_open": "mouth-open__dung__do-mat"
+  },
+  "dung/gian": {
+   "blink": null,
+   "mouth_open": "mouth-open__dung__gian",
+   "mouth_wide": "mouth-wide__dung__gian"
+  },
+  "dung/ngac-nhien": {
+   "blink": "blink__dung__ngac-nhien",
+   "mouth_open": "mouth-open__dung__ngac-nhien",
+   "mouth_wide": "mouth-wide__dung__ngac-nhien"
+  },
+  "dung/phung-phiu": {
+   "blink": null,
+   "mouth_open": "mouth-open__dung__phung-phiu",
+   "mouth_wide": "mouth-wide__dung__phung-phiu"
+  },
+  "dung/tram-tu": {
+   "blink": null,
+   "mouth_open": "mouth-open__dung__tram-tu",
+   "mouth_wide": "mouth-wide__dung__tram-tu"
+  },
+  "dung/vui": {
+   "blink": "blink__dung__vui",
+   "mouth_open": "mouth-open__dung__vui"
+  },
+  "ngoi-lam-viec/binh-thuong": {},
+  "om-ho-so/binh-thuong": {
+   "blink": "blink__om-ho-so__binh-thuong",
+   "mouth_open": "mouth-open__om-ho-so__binh-thuong",
+   "mouth_wide": "mouth-wide__om-ho-so__binh-thuong"
+  },
+  "om-ho-so/phung-phiu": {
+   "blink": null,
+   "mouth_open": "mouth-open__om-ho-so__phung-phiu",
+   "mouth_wide": "mouth-wide__om-ho-so__phung-phiu"
+  },
+  "om-ho-so/so": {
+   "blink": null,
+   "mouth_open": "mouth-open__om-ho-so__so",
+   "mouth_wide": "mouth-wide__om-ho-so__so"
+  }
+ },
+ "rejected": [
+  "dung/do-mat: expression differs from blink source around the eyes (ratio 0.41) — needs its own closed-eye art",
+  "dung/gian: expression differs from blink source around the eyes (ratio 0.20) — needs its own closed-eye art",
+  "dung/phung-phiu: expression differs from blink source around the eyes (ratio 0.19) — needs its own closed-eye art",
+  "dung/tram-tu: expression differs from blink source around the eyes (ratio 0.09) — needs its own closed-eye art",
+  "om-ho-so/phung-phiu: expression differs from blink source around the eyes (ratio 0.36) — needs its own closed-eye art",
+  "om-ho-so/so: expression differs from blink source around the eyes (ratio 0.11) — needs its own closed-eye art"
+ ],
+ "sources": {
+  "blink": {
+   "open": "dung__binh-thuong.png",
+   "closed": "dung__binh-thuong__nham-mat.png",
+   "sha": "09596ccd23d4abf3"
+  }
+ }
+}

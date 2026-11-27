@@ -1,0 +1,20 @@
+{
+ "source": "films/tong-tai-movie-01",
+ "t0": 136.76666666666668,
+ "t1": 155.46666666666667,
+ "frames": [
+  4103,
+  4664
+ ],
+ "scenes": [
+  "m22-rival-entrance",
+  "m23-rival-propose-fire",
+  "m23b-rival-pressure"
+ ],
+ "line_ids": [
+  31,
+  32,
+  33,
+  34
+ ]
+}

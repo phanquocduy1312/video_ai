@@ -1,0 +1,105 @@
+{
+ "character": "thao-vy",
+ "method": "registered-variant patch transfer (tools/rig/face_patches.py)",
+ "patches": {
+  "mouth-open__dung__binh-thuong": {
+   "file": "face/mouth-open__dung__binh-thuong.png",
+   "offset": [
+    454,
+    663
+   ],
+   "size": [
+    82,
+    57
+   ],
+   "qa": {
+    "source": "dung/nhech-mep",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "mouth-open__dung__gian": {
+   "file": "face/mouth-open__dung__gian.png",
+   "offset": [
+    454,
+    663
+   ],
+   "size": [
+    82,
+    57
+   ],
+   "qa": {
+    "source": "dung/nhech-mep",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "mouth-open__dung__lo-lang": {
+   "file": "face/mouth-open__dung__lo-lang.png",
+   "offset": [
+    454,
+    663
+   ],
+   "size": [
+    82,
+    57
+   ],
+   "qa": {
+    "source": "dung/nhech-mep",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "mouth-open__dung__ngac-nhien": {
+   "file": "face/mouth-open__dung__ngac-nhien.png",
+   "offset": [
+    454,
+    663
+   ],
+   "size": [
+    82,
+    57
+   ],
+   "qa": {
+    "source": "dung/nhech-mep",
+    "same_expression": false,
+    "status": "ok"
+   }
+  },
+  "mouth-open__dung__nhech-mep": {
+   "file": "face/mouth-open__dung__nhech-mep.png",
+   "offset": [
+    454,
+    663
+   ],
+   "size": [
+    82,
+    57
+   ],
+   "qa": {
+    "source": "dung/nhech-mep",
+    "same_expression": true,
+    "status": "ok"
+   }
+  }
+ },
+ "map": {
+  "dung/binh-thuong": {
+   "mouth_open": "mouth-open__dung__binh-thuong"
+  },
+  "dung/gian": {
+   "mouth_open": "mouth-open__dung__gian"
+  },
+  "dung/lo-lang": {
+   "mouth_open": "mouth-open__dung__lo-lang"
+  },
+  "dung/ngac-nhien": {
+   "mouth_open": "mouth-open__dung__ngac-nhien"
+  },
+  "dung/nhech-mep": {
+   "mouth_open": "mouth-open__dung__nhech-mep"
+  }
+ },
+ "rejected": [],
+ "sources": {}
+}

@@ -1,0 +1,1169 @@
+{
+ "id": "test-v4-a-lobby",
+ "title": "TEST A — Sảnh tập đoàn (Film Kit 4.0)",
+ "format": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30
+ },
+ "captions": {
+  "mode": "none"
+ },
+ "music": {
+  "file": "library/music/score-tong-tai-movie-01-cc0.wav",
+  "volume": 0.14,
+  "duck": 0.35
+ },
+ "library": {
+  "effects": "library/effects-tong-tai",
+  "sfx": "library/sfx"
+ },
+ "cast": {
+  "ha-my": "characters/ha-my",
+  "minh-luan": "characters/minh-luan",
+  "thao-vy": "characters/thao-vy"
+ },
+ "actingProfiles": {
+  "ha-my": "heiress-lively",
+  "minh-luan": "ceo-calm",
+  "thao-vy": "rival-sharp"
+ },
+ "defaults": {
+  "camera": "push-in",
+  "blur": 2,
+  "transition": "none",
+  "vignette": 0.22,
+  "lighting": "morning-sun"
+ },
+ "v4": {
+  "heightScale": {
+   "ha-my": 0.94,
+   "minh-luan": 1.04,
+   "thao-vy": 1.0
+  }
+ },
+ "scenes": {
+  "m03-pov-walk-folder": {
+   "shot": "pov",
+   "location": "sanh-tap-doan",
+   "background": "library/backgrounds/sanh-tap-doan.png",
+   "blur": 3,
+   "camera": "static",
+   "lighting": "morning-sun",
+   "atmosphere": "dust",
+   "vignette": 0.22,
+   "transition": "none",
+   "ambience": {
+    "name": "room-sanh",
+    "volume": 0.15
+   },
+   "actors": [
+    {
+     "id": "minh-luan",
+     "pose": "cam-ho-so",
+     "expression": "binh-thuong",
+     "x": 0.62,
+     "y": 0.8,
+     "facing": "left",
+     "z": 4,
+     "enter": "none",
+     "actions": [
+      {
+       "at": 2.2,
+       "duration": 0.6,
+       "kind": "nod",
+       "strength": 0.6
+      }
+     ]
+    }
+   ],
+   "foreground": "library/backgrounds/sanh-foreground.png",
+   "foregroundBlur": 3,
+   "foregroundOpacity": 0.86,
+   "props": [
+    {
+     "id": "m03-hoso-pov",
+     "file": "library/props/ho-so-hop-dong.png",
+     "z": 12,
+     "keyframes": [
+      {
+       "at": 0.0,
+       "x": 0.34,
+       "y": 0.86,
+       "size": 0.42,
+       "rotate": -8,
+       "ease": "smooth"
+      },
+      {
+       "at": 0.29,
+       "x": 0.342,
+       "y": 0.872,
+       "size": 0.422,
+       "rotate": -6,
+       "ease": "smooth"
+      },
+      {
+       "at": 0.58,
+       "x": 0.34400000000000003,
+       "y": 0.86,
+       "size": 0.424,
+       "rotate": -8,
+       "ease": "smooth"
+      },
+      {
+       "at": 0.87,
+       "x": 0.34600000000000003,
+       "y": 0.872,
+       "size": 0.426,
+       "rotate": -6,
+       "ease": "smooth"
+      },
+      {
+       "at": 1.16,
+       "x": 0.34800000000000003,
+       "y": 0.86,
+       "size": 0.428,
+       "rotate": -8,
+       "ease": "smooth"
+      },
+      {
+       "at": 1.45,
+       "x": 0.35000000000000003,
+       "y": 0.872,
+       "size": 0.43,
+       "rotate": -6,
+       "ease": "smooth"
+      },
+      {
+       "at": 1.74,
+       "x": 0.35200000000000004,
+       "y": 0.86,
+       "size": 0.432,
+       "rotate": -8,
+       "ease": "smooth"
+      },
+      {
+       "at": 2.03,
+       "x": 0.35400000000000004,
+       "y": 0.872,
+       "size": 0.434,
+       "rotate": -6,
+       "ease": "smooth"
+      },
+      {
+       "at": 2.32,
+       "x": 0.35600000000000004,
+       "y": 0.86,
+       "size": 0.436,
+       "rotate": -8,
+       "ease": "smooth"
+      },
+      {
+       "at": 2.61,
+       "x": 0.35800000000000004,
+       "y": 0.872,
+       "size": 0.438,
+       "rotate": -6,
+       "ease": "smooth"
+      },
+      {
+       "at": 2.9,
+       "x": 0.36000000000000004,
+       "y": 0.86,
+       "size": 0.44,
+       "rotate": -8,
+       "ease": "smooth"
+      },
+      {
+       "at": 3.19,
+       "x": 0.36200000000000004,
+       "y": 0.872,
+       "size": 0.442,
+       "rotate": -6,
+       "ease": "smooth"
+      },
+      {
+       "at": 3.48,
+       "x": 0.36400000000000005,
+       "y": 0.86,
+       "size": 0.444,
+       "rotate": -8,
+       "ease": "smooth"
+      },
+      {
+       "at": 3.77,
+       "x": 0.36600000000000005,
+       "y": 0.872,
+       "size": 0.446,
+       "rotate": -6,
+       "ease": "smooth"
+      },
+      {
+       "at": 4.06,
+       "x": 0.36800000000000005,
+       "y": 0.86,
+       "size": 0.448,
+       "rotate": -8,
+       "ease": "smooth"
+      },
+      {
+       "at": 4.35,
+       "x": 0.37,
+       "y": 0.872,
+       "size": 0.44999999999999996,
+       "rotate": -6,
+       "ease": "smooth"
+      },
+      {
+       "at": 4.64,
+       "x": 0.372,
+       "y": 0.86,
+       "size": 0.45199999999999996,
+       "rotate": -8,
+       "ease": "smooth"
+      },
+      {
+       "at": 4.93,
+       "x": 0.374,
+       "y": 0.872,
+       "size": 0.45399999999999996,
+       "rotate": -6,
+       "ease": "smooth"
+      },
+      {
+       "at": 5.22,
+       "x": 0.376,
+       "y": 0.86,
+       "size": 0.45599999999999996,
+       "rotate": -8,
+       "ease": "smooth"
+      },
+      {
+       "at": 5.51,
+       "x": 0.378,
+       "y": 0.872,
+       "size": 0.45799999999999996,
+       "rotate": -6,
+       "ease": "smooth"
+      },
+      {
+       "at": 5.8,
+       "x": 0.38,
+       "y": 0.86,
+       "size": 0.45999999999999996,
+       "rotate": -8,
+       "ease": "smooth"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "name": "buoc-chan",
+     "at": 0.4,
+     "volume": 0.5
+    },
+    {
+     "name": "lat-giay",
+     "at": 1.1,
+     "volume": 0.55
+    },
+    {
+     "name": "buoc-chan",
+     "at": 1.8,
+     "volume": 0.52
+    }
+   ],
+   "cameraKeyframes": [
+    {
+     "at": 0.0,
+     "x": 0.5,
+     "y": 0.518,
+     "zoom": 1.0,
+     "ease": "smooth"
+    },
+    {
+     "at": 0.29,
+     "x": 0.504,
+     "y": 0.526,
+     "zoom": 1.016,
+     "ease": "smooth"
+    },
+    {
+     "at": 0.58,
+     "x": 0.508,
+     "y": 0.518,
+     "zoom": 1.032,
+     "ease": "smooth"
+    },
+    {
+     "at": 0.87,
+     "x": 0.512,
+     "y": 0.526,
+     "zoom": 1.048,
+     "ease": "smooth"
+    },
+    {
+     "at": 1.16,
+     "x": 0.516,
+     "y": 0.518,
+     "zoom": 1.064,
+     "ease": "smooth"
+    },
+    {
+     "at": 1.45,
+     "x": 0.52,
+     "y": 0.526,
+     "zoom": 1.08,
+     "ease": "smooth"
+    },
+    {
+     "at": 1.74,
+     "x": 0.524,
+     "y": 0.518,
+     "zoom": 1.096,
+     "ease": "smooth"
+    },
+    {
+     "at": 2.03,
+     "x": 0.528,
+     "y": 0.526,
+     "zoom": 1.112,
+     "ease": "smooth"
+    },
+    {
+     "at": 2.32,
+     "x": 0.532,
+     "y": 0.518,
+     "zoom": 1.1280000000000001,
+     "ease": "smooth"
+    },
+    {
+     "at": 2.61,
+     "x": 0.536,
+     "y": 0.526,
+     "zoom": 1.1440000000000001,
+     "ease": "smooth"
+    },
+    {
+     "at": 2.9,
+     "x": 0.54,
+     "y": 0.518,
+     "zoom": 1.16,
+     "ease": "smooth"
+    },
+    {
+     "at": 3.19,
+     "x": 0.544,
+     "y": 0.526,
+     "zoom": 1.176,
+     "ease": "smooth"
+    },
+    {
+     "at": 3.48,
+     "x": 0.548,
+     "y": 0.518,
+     "zoom": 1.192,
+     "ease": "smooth"
+    },
+    {
+     "at": 3.77,
+     "x": 0.552,
+     "y": 0.526,
+     "zoom": 1.208,
+     "ease": "smooth"
+    },
+    {
+     "at": 4.06,
+     "x": 0.556,
+     "y": 0.518,
+     "zoom": 1.224,
+     "ease": "smooth"
+    },
+    {
+     "at": 4.35,
+     "x": 0.56,
+     "y": 0.526,
+     "zoom": 1.24,
+     "ease": "smooth"
+    },
+    {
+     "at": 4.64,
+     "x": 0.5640000000000001,
+     "y": 0.518,
+     "zoom": 1.256,
+     "ease": "smooth"
+    },
+    {
+     "at": 4.93,
+     "x": 0.5680000000000001,
+     "y": 0.526,
+     "zoom": 1.272,
+     "ease": "smooth"
+    },
+    {
+     "at": 5.22,
+     "x": 0.5720000000000001,
+     "y": 0.518,
+     "zoom": 1.288,
+     "ease": "smooth"
+    },
+    {
+     "at": 5.51,
+     "x": 0.576,
+     "y": 0.526,
+     "zoom": 1.304,
+     "ease": "smooth"
+    },
+    {
+     "at": 5.8,
+     "x": 0.58,
+     "y": 0.518,
+     "zoom": 1.32,
+     "ease": "smooth"
+    }
+   ],
+   "v4": {
+    "set": "sanh-tap-doan",
+    "crowd": {
+     "group": "lobby",
+     "seed": 11,
+     "walkers": 5,
+     "waiters": 2,
+     "talkGroups": 1,
+     "tags": [
+      "lobby",
+      "office"
+     ],
+     "keepOut": [
+      [
+       0.42,
+       0.74,
+       0.74,
+       0.95
+      ]
+     ],
+     "speed": [
+      0.08,
+      0.13
+     ]
+    },
+    "crowdBlur": 1.6,
+    "puppets": [
+     {
+      "id": "receptionist",
+      "rig": "library/extras/previs-reception/rig.json",
+      "label": "Tier B lễ tân (previs)",
+      "path": [
+       {
+        "at": 0,
+        "x": 0.5,
+        "y": 0.618
+       }
+      ],
+      "facing": "right",
+      "acting": "neutral",
+      "actions": [
+       {
+        "clip": "type-keyboard",
+        "at": 0,
+        "hold": 30
+       }
+      ],
+      "gaze": [
+       {
+        "at": 0.5,
+        "target": [
+         0.3,
+         0.7
+        ]
+       },
+       {
+        "at": 3.0,
+        "target": null
+       }
+      ]
+     },
+     {
+      "id": "security",
+      "rig": "library/extras/previs-security/rig.json",
+      "label": "Tier B bảo vệ (previs)",
+      "path": [
+       {
+        "at": 0,
+        "x": 0.745,
+        "y": 0.705
+       }
+      ],
+      "facing": "left",
+      "acting": "ceo-calm"
+     }
+    ]
+   }
+  },
+  "m04-walk-collision": {
+   "shot": "wide",
+   "location": "sanh-tap-doan",
+   "background": "library/backgrounds/sanh-tap-doan.png",
+   "blur": 2,
+   "camera": "track-right",
+   "lighting": "morning-sun",
+   "atmosphere": "dust",
+   "vignette": 0.22,
+   "transition": "none",
+   "ambience": {
+    "name": "room-sanh",
+    "volume": 0.15
+   },
+   "actors": [
+    {
+     "id": "ha-my",
+     "pose": "di-bo-ca-phe",
+     "expression": "binh-thuong",
+     "x": 0.12,
+     "y": 0.87,
+     "facing": "right",
+     "z": 5,
+     "enter": "none",
+     "keyframes": [
+      {
+       "at": 0.0,
+       "x": 0.12,
+       "y": 0.87,
+       "pose": "di-bo-ca-phe"
+      },
+      {
+       "at": 2.34,
+       "x": 0.49,
+       "y": 0.87,
+       "pose": "di-bo-ca-phe",
+       "ease": "linear"
+      },
+      {
+       "at": 2.36,
+       "x": 0.485,
+       "y": 0.87,
+       "pose": "om-ho-so",
+       "expression": "so"
+      },
+      {
+       "at": 3.3,
+       "x": 0.38,
+       "y": 0.875,
+       "pose": "om-ho-so",
+       "expression": "so",
+       "ease": "ease-out"
+      }
+     ],
+     "actions": [
+      {
+       "at": 2.35,
+       "duration": 0.78,
+       "kind": "stumble",
+       "strength": 1.0
+      }
+     ]
+    },
+    {
+     "id": "minh-luan",
+     "pose": "cam-ho-so",
+     "expression": "binh-thuong",
+     "x": 0.6,
+     "y": 0.87,
+     "facing": "left",
+     "z": 4,
+     "enter": "none",
+     "keyframes": [
+      {
+       "at": 0.0,
+       "x": 0.6,
+       "y": 0.87,
+       "pose": "cam-ho-so"
+      },
+      {
+       "at": 2.44,
+       "x": 0.6,
+       "y": 0.87,
+       "pose": "dung",
+       "expression": "ngac-nhien"
+      },
+      {
+       "at": 3.2,
+       "x": 0.63,
+       "y": 0.87,
+       "ease": "ease-out"
+      }
+     ],
+     "actions": [
+      {
+       "at": 2.36,
+       "duration": 0.55,
+       "kind": "recoil",
+       "strength": 0.55
+      }
+     ]
+    }
+   ],
+   "foreground": "library/backgrounds/sanh-foreground.png",
+   "foregroundBlur": 3,
+   "foregroundOpacity": 0.86,
+   "props": [
+    {
+     "id": "m04-ly",
+     "file": "library/props/ly-ca-phe.png",
+     "z": 7,
+     "motionBlur": true,
+     "keyframes": [
+      {
+       "at": 2.34,
+       "x": 0.549,
+       "y": 0.605,
+       "size": 0.06,
+       "rotate": 0
+      },
+      {
+       "at": 2.6,
+       "x": 0.57,
+       "y": 0.5,
+       "size": 0.062,
+       "rotate": 130,
+       "ease": "ease-out"
+      },
+      {
+       "at": 2.98,
+       "x": 0.57,
+       "y": 0.86,
+       "size": 0.06,
+       "rotate": 205,
+       "ease": "ease-in"
+      },
+      {
+       "at": 3.15,
+       "x": 0.575,
+       "y": 0.865,
+       "size": 0.06,
+       "rotate": 255,
+       "ease": "ease-out"
+      },
+      {
+       "at": 4.6,
+       "x": 0.575,
+       "y": 0.865,
+       "size": 0.06,
+       "rotate": 255
+      }
+     ]
+    },
+    {
+     "id": "m04-vet",
+     "file": "library/props/vet-ca-phe-vang.png",
+     "z": 6,
+     "keyframes": [
+      {
+       "at": 2.98,
+       "x": 0.57,
+       "y": 0.875,
+       "size": 0.02,
+       "scaleY": 0.35,
+       "opacity": 0.0
+      },
+      {
+       "at": 3.2,
+       "x": 0.565,
+       "y": 0.878,
+       "size": 0.09,
+       "scaleY": 0.35,
+       "opacity": 0.95,
+       "ease": "expo-out"
+      },
+      {
+       "at": 4.6,
+       "x": 0.565,
+       "y": 0.878,
+       "size": 0.095,
+       "scaleY": 0.35,
+       "opacity": 0.95
+      }
+     ]
+    },
+    {
+     "id": "m04-giay",
+     "file": "library/props/giay-bay.png",
+     "z": 12,
+     "motionBlur": true,
+     "keyframes": [
+      {
+       "at": 2.35,
+       "x": 0.53,
+       "y": 0.54,
+       "size": 0.12,
+       "rotate": -22,
+       "opacity": 0
+      },
+      {
+       "at": 2.65,
+       "x": 0.52,
+       "y": 0.22,
+       "size": 0.25,
+       "rotate": 12,
+       "opacity": 0.92,
+       "ease": "expo-out"
+      },
+      {
+       "at": 4.0,
+       "x": 0.5,
+       "y": 0.06,
+       "size": 0.27,
+       "rotate": 34,
+       "opacity": 0.0,
+       "ease": "smooth"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "name": "buoc-chan",
+     "at": 0.25,
+     "volume": 0.5,
+     "pan": -0.5
+    },
+    {
+     "name": "buoc-chan",
+     "at": 0.75,
+     "volume": 0.52,
+     "pan": -0.35
+    },
+    {
+     "name": "buoc-chan",
+     "at": 1.25,
+     "volume": 0.55,
+     "pan": -0.2
+    },
+    {
+     "name": "buoc-chan",
+     "at": 1.75,
+     "volume": 0.58,
+     "pan": -0.05
+    },
+    {
+     "name": "va-cham",
+     "at": 2.35,
+     "volume": 0.88,
+     "pan": 0.0
+    },
+    {
+     "name": "giay-bay",
+     "at": 2.45,
+     "volume": 0.7,
+     "pan": 0.1
+    }
+   ],
+   "impacts": [
+    {
+     "at": 2.34,
+     "frames": 2,
+     "style": "flash"
+    }
+   ],
+   "speedLines": [
+    {
+     "at": 2.35,
+     "duration": 0.75,
+     "style": "radial",
+     "intensity": 0.82
+    }
+   ],
+   "shakes": [
+    {
+     "at": 2.34,
+     "strength": 1
+    }
+   ],
+   "v4": {
+    "set": "sanh-tap-doan",
+    "crowd": {
+     "group": "lobby",
+     "seed": 11,
+     "walkers": 5,
+     "waiters": 2,
+     "talkGroups": 1,
+     "tags": [
+      "lobby",
+      "office"
+     ],
+     "keepOut": [
+      [
+       0.42,
+       0.74,
+       0.74,
+       0.95
+      ]
+     ],
+     "speed": [
+      0.08,
+      0.13
+     ],
+     "events": [
+      {
+       "at": 2.34,
+       "pos": [
+        0.52,
+        0.8
+       ],
+       "radius": 1.2,
+       "kind": "look"
+      }
+     ]
+    },
+    "crowdBlur": 1.2,
+    "puppets": [
+     {
+      "id": "receptionist",
+      "rig": "library/extras/previs-reception/rig.json",
+      "label": "Tier B lễ tân (previs)",
+      "path": [
+       {
+        "at": 0,
+        "x": 0.5,
+        "y": 0.618
+       }
+      ],
+      "facing": "right",
+      "acting": "neutral",
+      "actions": [
+       {
+        "clip": "type-keyboard",
+        "at": 0,
+        "hold": 2.4
+       },
+       {
+        "clip": "surprise",
+        "at": 2.5,
+        "strength": 0.6
+       }
+      ],
+      "gaze": [
+       {
+        "at": 2.55,
+        "target": [
+         0.52,
+         0.7
+        ]
+       }
+      ],
+      "emotions": [
+       {
+        "at": 0,
+        "emotion": "neutral"
+       },
+       {
+        "at": 2.6,
+        "emotion": "surprised"
+       }
+      ]
+     },
+     {
+      "id": "security",
+      "rig": "library/extras/previs-security/rig.json",
+      "label": "Tier B bảo vệ (previs)",
+      "path": [
+       {
+        "at": 0,
+        "x": 0.745,
+        "y": 0.705
+       }
+      ],
+      "facing": "left",
+      "acting": "ceo-calm",
+      "gaze": [
+       {
+        "at": 2.7,
+        "target": [
+         0.52,
+         0.7
+        ]
+       }
+      ],
+      "emotions": [
+       {
+        "at": 0,
+        "emotion": "cold"
+       },
+       {
+        "at": 2.8,
+        "emotion": "surprised"
+       }
+      ],
+      "actions": [
+       {
+        "clip": "lean-in",
+        "at": 2.9,
+        "strength": 0.7
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "m05-insert-spill": {
+   "shot": "insert",
+   "location": "sanh-tap-doan",
+   "background": "library/backgrounds/insert-sanh-blur.png",
+   "blur": 0,
+   "camera": "static",
+   "lighting": "morning-sun",
+   "atmosphere": "dust",
+   "vignette": 0.22,
+   "transition": "none",
+   "ambience": {
+    "name": "room-sanh",
+    "volume": 0.14
+   },
+   "actors": [],
+   "safeZone": false,
+   "props": [
+    {
+     "id": "m05-hoso",
+     "file": "library/props/ho-so-hop-dong.png",
+     "z": 2,
+     "keyframes": [
+      {
+       "at": 0.0,
+       "x": 0.58,
+       "y": 0.68,
+       "size": 0.62,
+       "rotate": -5,
+       "opacity": 1
+      },
+      {
+       "at": 5.18,
+       "x": 0.6,
+       "y": 0.7,
+       "size": 0.64,
+       "rotate": 3,
+       "ease": "smooth"
+      }
+     ]
+    },
+    {
+     "id": "m05-ly",
+     "file": "library/props/ly-ca-phe.png",
+     "z": 6,
+     "motionBlur": true,
+     "keyframes": [
+      {
+       "at": 0.0,
+       "x": 0.26,
+       "y": 0.28,
+       "size": 0.46,
+       "rotate": 68,
+       "opacity": 1
+      },
+      {
+       "at": 0.75,
+       "x": 0.4,
+       "y": 0.36,
+       "size": 0.48,
+       "rotate": 122,
+       "opacity": 1,
+       "ease": "expo-out"
+      },
+      {
+       "at": 5.18,
+       "x": 0.44,
+       "y": 0.42,
+       "size": 0.47,
+       "rotate": 136,
+       "opacity": 1,
+       "ease": "smooth"
+      }
+     ]
+    },
+    {
+     "id": "m05-splash",
+     "file": "library/props/vet-ca-phe-vang.png",
+     "z": 8,
+     "motionBlur": true,
+     "keyframes": [
+      {
+       "at": 0.35,
+       "x": 0.45,
+       "y": 0.44,
+       "size": 0.2,
+       "opacity": 0
+      },
+      {
+       "at": 0.85,
+       "x": 0.56,
+       "y": 0.58,
+       "size": 0.68,
+       "rotate": 14,
+       "opacity": 1,
+       "ease": "back-out"
+      },
+      {
+       "at": 5.18,
+       "x": 0.59,
+       "y": 0.62,
+       "size": 0.72,
+       "rotate": 20,
+       "opacity": 0.98,
+       "ease": "smooth"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ca-phe-do",
+     "at": 0.45,
+     "volume": 0.86
+    }
+   ],
+   "cameraKeyframes": [
+    {
+     "at": 0.0,
+     "x": 0.5,
+     "y": 0.5,
+     "zoom": 1.02,
+     "rotate": -1.5
+    },
+    {
+     "at": 0.85,
+     "x": 0.53,
+     "y": 0.52,
+     "zoom": 1.15,
+     "rotate": 1.8,
+     "ease": "expo-out"
+    },
+    {
+     "at": 4.72,
+     "x": 0.55,
+     "y": 0.54,
+     "zoom": 1.2,
+     "rotate": 2.2,
+     "ease": "smooth"
+    }
+   ]
+  },
+  "m06-cu-ceo-angry": {
+   "shot": "close-up",
+   "location": "sanh-tap-doan",
+   "background": "library/backgrounds/sanh-tap-doan.png",
+   "blur": 6,
+   "camera": "dolly-zoom",
+   "lighting": "cold-office",
+   "atmosphere": "aura-cold",
+   "vignette": 0.32,
+   "transition": "none",
+   "ambience": {
+    "name": "room-sanh",
+    "volume": 0.12
+   },
+   "actors": [
+    {
+     "id": "minh-luan",
+     "pose": "dung",
+     "expression": "gian",
+     "x": 0.5,
+     "y": 1.56,
+     "size": 1.38,
+     "facing": "left",
+     "z": 5,
+     "enter": "none",
+     "actions": [
+      {
+       "at": 0.15,
+       "duration": 0.5,
+       "kind": "lean-in",
+       "strength": 0.7
+      }
+     ]
+    }
+   ],
+   "v4": {
+    "set": "sanh-tap-doan",
+    "autoScale": false,
+    "crowd": {
+     "group": "lobby",
+     "seed": 11,
+     "walkers": 5,
+     "waiters": 2,
+     "talkGroups": 1,
+     "tags": [
+      "lobby",
+      "office"
+     ],
+     "keepOut": [
+      [
+       0.42,
+       0.74,
+       0.74,
+       0.95
+      ]
+     ],
+     "speed": [
+      0.08,
+      0.13
+     ]
+    },
+    "crowdBlur": 4.0,
+    "puppets": [
+     {
+      "id": "receptionist",
+      "rig": "library/extras/previs-reception/rig.json",
+      "label": "Tier B lễ tân (previs)",
+      "path": [
+       {
+        "at": 0,
+        "x": 0.5,
+        "y": 0.618
+       }
+      ],
+      "facing": "right",
+      "acting": "neutral",
+      "actions": [
+       {
+        "clip": "type-keyboard",
+        "at": 0,
+        "hold": 30
+       }
+      ],
+      "blur": 4,
+      "gaze": [
+       {
+        "at": 0,
+        "target": [
+         0.5,
+         0.7
+        ]
+       }
+      ],
+      "emotions": [
+       {
+        "at": 0,
+        "emotion": "nervous"
+       }
+      ]
+     },
+     {
+      "id": "security",
+      "rig": "library/extras/previs-security/rig.json",
+      "label": "Tier B bảo vệ (previs)",
+      "path": [
+       {
+        "at": 0,
+        "x": 0.745,
+        "y": 0.705
+       }
+      ],
+      "facing": "left",
+      "acting": "ceo-calm",
+      "blur": 4
+     }
+    ]
+   }
+  }
+ }
+}
